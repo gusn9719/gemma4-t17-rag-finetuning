@@ -1,0 +1,62 @@
+# Secrets
+.env
+*.key
+*.pem
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Temporary working files
+working/
+tmp/
+temp/
+.cache/
+
+# Submission zip / snapshots
+FINAL_SUBMISSION_*.zip
+submission_full_assets_*/
+submission_snapshot_*/
+*_snapshot_*/
+*.zip
+
+# Intermediate checkpoints (keep final adapter only)
+submission/adapter/checkpoint-*/
+
+# Large pilot / smoke adapters (keep final adapter only)
+submission/pilot_runs/
+submission/smoke_e2b_adapter/
+submission/smoke_e4b_adapter/
+
+# Intermediate RAG result files (keep final rag_results.json only)
+submission/rag_results_*.json
+submission/rag_eval_*_report*.md
+submission/rag_eval_*.md
+
+# Judge cache (contains API usage history)
+submission/judge_cache.json
+
+# Evaluation console logs
+submission/*_console.log
+submission/final_train_console.log
+
+# Backup README
+README_backup_original.md
+
+# Large temporary assets
+submission_full_assets_*/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Build artifacts
+*.egg-info/
+dist/
+build/
+
+# Claude internal
+.claude/
