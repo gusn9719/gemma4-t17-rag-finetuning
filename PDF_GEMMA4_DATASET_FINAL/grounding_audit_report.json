@@ -1,0 +1,10 @@
+{
+  "eval_answerable_count": 79,
+  "eval_unanswerable_count": 5,
+  "answerable_grounding_issue_count": 0,
+  "unanswerable_grounding_issue_count": 0,
+  "gold_chunk_missing_count": 0,
+  "source_unit_missing_count": 0,
+  "contexts_field_count": 0,
+  "status": "PASS"
+}

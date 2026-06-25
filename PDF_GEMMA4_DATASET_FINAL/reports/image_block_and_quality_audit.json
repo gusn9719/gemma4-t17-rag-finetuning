@@ -1,0 +1,1491 @@
+{
+  "audit_target": "PDF_GEMMA4_DATASET_FINAL",
+  "overall_verdict": "NEEDS_FIX",
+  "generated_reports": [
+    "reports/image_block_and_quality_audit.md",
+    "reports/image_block_and_quality_audit.json"
+  ],
+  "counts_summary": {
+    "train_count": 360,
+    "eval_count": 84,
+    "retrieval_chunk_count": 2703,
+    "source_unit_count": 2703,
+    "image_manifest_count": 1186,
+    "actual_images_count": 801,
+    "actual_page_renders_count": 385,
+    "train_requires_image_count": 55,
+    "eval_requires_image_count": 15,
+    "sample_type_counts_train": {
+      "visual_label_qa": 55,
+      "specification_qa": 37,
+      "table_lookup_qa": 18,
+      "safety_qa": 5,
+      "maintenance_qa": 10,
+      "procedure_qa": 115,
+      "service_mode_qa": 45,
+      "component_testing_qa": 35,
+      "fault_code_qa": 35,
+      "supervisor_control_qa": 5
+    },
+    "sample_type_counts_eval": {
+      "visual_label_qa": 15,
+      "specification_qa": 10,
+      "table_lookup_qa": 8,
+      "safety_qa": 6,
+      "maintenance_qa": 8,
+      "procedure_qa": 10,
+      "service_mode_qa": 5,
+      "component_testing_qa": 5,
+      "fault_code_qa": 8,
+      "multi_hop_qa": 4,
+      "unanswerable_qa": 5
+    },
+    "question_type_counts_train": {
+      "visual_grounding": 55,
+      "fact": 42,
+      "table_lookup": 18,
+      "safety": 5,
+      "maintenance_interval": 10,
+      "procedure_step": 195,
+      "fault_diagnosis": 35
+    },
+    "question_type_counts_eval": {
+      "visual_grounding": 15,
+      "fact": 10,
+      "table_lookup": 8,
+      "safety": 6,
+      "maintenance_interval": 8,
+      "procedure_step": 20,
+      "fault_diagnosis": 8,
+      "multi_hop": 4,
+      "unanswerable": 5
+    },
+    "forbidden_vlm_files_present": []
+  },
+  "overlap_summary": {
+    "question_overlap_count": 0,
+    "answer_overlap_count": 0,
+    "question_answer_overlap_count": 0,
+    "source_unit_id_overlap_count": 0,
+    "source_unit_ids_overlap_count": 0,
+    "image_id_overlap_count": 0,
+    "image_path_overlap_count": 0,
+    "overlap_image_ids": [],
+    "overlap_image_paths": [],
+    "overlap_source_unit_ids": []
+  },
+  "image_connection_validation": {
+    "image_path_missing": 0,
+    "image_id_missing": 0,
+    "message_image_block_errors": 0,
+    "requires_image_false_with_image_block": 0,
+    "violation_counts": {},
+    "conclusion": "All requires_image=true dataset samples have image_path/image_id, existing files, manifest ids, message image blocks, and matching images/image_ids fields. requires_image=false samples have no image blocks."
+  },
+  "image_qa_spotcheck": {
+    "train_counts": {
+      "PASS": 0,
+      "WEAK": 25,
+      "FIX": 0,
+      "FAIL": 0
+    },
+    "eval_counts": {
+      "PASS": 0,
+      "WEAK": 15,
+      "FIX": 0,
+      "FAIL": 0
+    },
+    "train_samples": [
+      {
+        "sample_id": "train_000001",
+        "question": "In the machine components diagram, what does label A indicate?",
+        "answer": "In the machine components diagram, label A indicates Recovery tank.",
+        "image_path": "images/printed_p014_phys_p014_machine_components_diagram.png",
+        "source_unit_id": "p015_p014_machine_components_diagram_label_a",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000002",
+        "question": "In the machine components diagram, what does label B indicate?",
+        "answer": "In the machine components diagram, label B indicates Recovery tank cover.",
+        "image_path": "images/printed_p014_phys_p014_machine_components_diagram.png",
+        "source_unit_id": "p015_p014_machine_components_diagram_label_b",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000003",
+        "question": "In the machine components diagram, what does label C indicate?",
+        "answer": "In the machine components diagram, label C indicates Battery compartment cover.",
+        "image_path": "images/printed_p014_phys_p014_machine_components_diagram.png",
+        "source_unit_id": "p015_p014_machine_components_diagram_label_c",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000004",
+        "question": "In the machine components diagram, what does label D indicate?",
+        "answer": "In the machine components diagram, label D indicates Solution tank cover.",
+        "image_path": "images/printed_p014_phys_p014_machine_components_diagram.png",
+        "source_unit_id": "p015_p014_machine_components_diagram_label_d",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000005",
+        "question": "In the machine components diagram, what does label E indicate?",
+        "answer": "In the machine components diagram, label E indicates Solution tank.",
+        "image_path": "images/printed_p014_phys_p014_machine_components_diagram.png",
+        "source_unit_id": "p015_p014_machine_components_diagram_label_e",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000006",
+        "question": "In the machine components diagram, what does label F indicate?",
+        "answer": "In the machine components diagram, label F indicates Left shroud.",
+        "image_path": "images/printed_p014_phys_p014_machine_components_diagram.png",
+        "source_unit_id": "p015_p014_machine_components_diagram_label_f",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000007",
+        "question": "In the machine components diagram, what does label G indicate?",
+        "answer": "In the machine components diagram, label G indicates Solution tank drain hose.",
+        "image_path": "images/printed_p014_phys_p014_machine_components_diagram.png",
+        "source_unit_id": "p015_p014_machine_components_diagram_label_g",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000008",
+        "question": "In the machine components diagram, what does label H indicate?",
+        "answer": "In the machine components diagram, label H indicates Recovery tank drain hose.",
+        "image_path": "images/printed_p014_phys_p014_machine_components_diagram.png",
+        "source_unit_id": "p015_p014_machine_components_diagram_label_h",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000024",
+        "question": "In the machine components diagram, what does label X indicate?",
+        "answer": "In the machine components diagram, label X indicates High pressure washer (Option).",
+        "image_path": "images/printed_p014_phys_p014_machine_components_diagram.png",
+        "source_unit_id": "p015_p014_machine_components_diagram_label_x",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000025",
+        "question": "In the machine components diagram, what does label Y indicate?",
+        "answer": "In the machine components diagram, label Y indicates Live wand dry vacuum (Option).",
+        "image_path": "images/printed_p014_phys_p014_machine_components_diagram.png",
+        "source_unit_id": "p015_p014_machine_components_diagram_label_y",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000026",
+        "question": "In the standard touch panel diagram, what does label A indicate?",
+        "answer": "In the standard touch panel diagram, label A indicates Horn.",
+        "image_path": "images/printed_p018_phys_p018_standard_touch_panel_diagram.png",
+        "source_unit_id": "p019_p018_standard_touch_panel_diagram_label_a",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000027",
+        "question": "In the standard touch panel diagram, what does label B indicate?",
+        "answer": "In the standard touch panel diagram, label B indicates Fault/Alert indicator light.",
+        "image_path": "images/printed_p018_phys_p018_standard_touch_panel_diagram.png",
+        "source_unit_id": "p019_p018_standard_touch_panel_diagram_label_b",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000028",
+        "question": "In the standard touch panel diagram, what does label C indicate?",
+        "answer": "In the standard touch panel diagram, label C indicates Contrast control button.",
+        "image_path": "images/printed_p018_phys_p018_standard_touch_panel_diagram.png",
+        "source_unit_id": "p019_p018_standard_touch_panel_diagram_label_c",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000029",
+        "question": "In the standard touch panel diagram, what does label D indicate?",
+        "answer": "In the standard touch panel diagram, label D indicates Battery discharge indicator.",
+        "image_path": "images/printed_p018_phys_p018_standard_touch_panel_diagram.png",
+        "source_unit_id": "p019_p018_standard_touch_panel_diagram_label_d",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000030",
+        "question": "In the standard touch panel diagram, what does label E indicate?",
+        "answer": "In the standard touch panel diagram, label E indicates Hour meter.",
+        "image_path": "images/printed_p018_phys_p018_standard_touch_panel_diagram.png",
+        "source_unit_id": "p019_p018_standard_touch_panel_diagram_label_e",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000031",
+        "question": "In the standard touch panel diagram, what does label F indicate?",
+        "answer": "In the standard touch panel diagram, label F indicates Solution tank indicator.",
+        "image_path": "images/printed_p018_phys_p018_standard_touch_panel_diagram.png",
+        "source_unit_id": "p019_p018_standard_touch_panel_diagram_label_f",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000051",
+        "question": "In the Pro-Panel controls diagram, what does label E indicate?",
+        "answer": "In the Pro-Panel controls diagram, label E indicates Machine status button.",
+        "image_path": "images/printed_p020_phys_p020_pro_panel_controls_diagram.png",
+        "source_unit_id": "p021_p020_pro_panel_controls_diagram_label_e",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000052",
+        "question": "In the Pro-Panel controls diagram, what does label F indicate?",
+        "answer": "In the Pro-Panel controls diagram, label F indicates Help button.",
+        "image_path": "images/printed_p020_phys_p020_pro_panel_controls_diagram.png",
+        "source_unit_id": "p021_p020_pro_panel_controls_diagram_label_f",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000053",
+        "question": "In the Pro-Panel controls diagram, what does label G indicate?",
+        "answer": "In the Pro-Panel controls diagram, label G indicates Main brush pressure access button.",
+        "image_path": "images/printed_p020_phys_p020_pro_panel_controls_diagram.png",
+        "source_unit_id": "p021_p020_pro_panel_controls_diagram_label_g",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000054",
+        "question": "In the Pro-Panel controls diagram, what does label H indicate?",
+        "answer": "In the Pro-Panel controls diagram, label H indicates Rearview camera button.",
+        "image_path": "images/printed_p020_phys_p020_pro_panel_controls_diagram.png",
+        "source_unit_id": "p021_p020_pro_panel_controls_diagram_label_h",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000055",
+        "question": "In the Pro-Panel controls diagram, what does label I indicate?",
+        "answer": "In the Pro-Panel controls diagram, label I indicates Solution control access button.",
+        "image_path": "images/printed_p020_phys_p020_pro_panel_controls_diagram.png",
+        "source_unit_id": "p021_p020_pro_panel_controls_diagram_label_i",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000018",
+        "question": "In the machine components diagram, what does label R indicate?",
+        "answer": "In the machine components diagram, label R indicates Main brush door.",
+        "image_path": "images/printed_p014_phys_p014_machine_components_diagram.png",
+        "source_unit_id": "p015_p014_machine_components_diagram_label_r",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000014",
+        "question": "In the machine components diagram, what does label N indicate?",
+        "answer": "In the machine components diagram, label N indicates Operator seat.",
+        "image_path": "images/printed_p014_phys_p014_machine_components_diagram.png",
+        "source_unit_id": "p015_p014_machine_components_diagram_label_n",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000040",
+        "question": "In the standard touch panel diagram, what does label O indicate?",
+        "answer": "In the standard touch panel diagram, label O indicates Scrubbing vacuum fan/squeegee button.",
+        "image_path": "images/printed_p018_phys_p018_standard_touch_panel_diagram.png",
+        "source_unit_id": "p019_p018_standard_touch_panel_diagram_label_o",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "train_000021",
+        "question": "In the machine components diagram, what does label U indicate?",
+        "answer": "In the machine components diagram, label U indicates Overhead guard (Option).",
+        "image_path": "images/printed_p014_phys_p014_machine_components_diagram.png",
+        "source_unit_id": "p015_p014_machine_components_diagram_label_u",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      }
+    ],
+    "eval_samples": [
+      {
+        "sample_id": "eval_000001",
+        "question": "In the instruments and controls diagram, what does label A indicate?",
+        "answer": "In the instruments and controls diagram, label A indicates Steering wheel.",
+        "image_path": "images/printed_p016_phys_p016_instruments_and_controls_diagram.png",
+        "source_unit_id": "p017_p016_instruments_controls_diagram_label_a",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "eval_000002",
+        "question": "In the instruments and controls diagram, what does label B indicate?",
+        "answer": "In the instruments and controls diagram, label B indicates Standard touch panel.",
+        "image_path": "images/printed_p016_phys_p016_instruments_and_controls_diagram.png",
+        "source_unit_id": "p017_p016_instruments_controls_diagram_label_b",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "eval_000003",
+        "question": "In the instruments and controls diagram, what does label C indicate?",
+        "answer": "In the instruments and controls diagram, label C indicates Pro-Panel.",
+        "image_path": "images/printed_p016_phys_p016_instruments_and_controls_diagram.png",
+        "source_unit_id": "p017_p016_instruments_controls_diagram_label_c",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "eval_000004",
+        "question": "In the instruments and controls diagram, what does label D indicate?",
+        "answer": "In the instruments and controls diagram, label D indicates Parking brake pedal.",
+        "image_path": "images/printed_p016_phys_p016_instruments_and_controls_diagram.png",
+        "source_unit_id": "p017_p016_instruments_controls_diagram_label_d",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "eval_000005",
+        "question": "In the instruments and controls diagram, what does label E indicate?",
+        "answer": "In the instruments and controls diagram, label E indicates Brake pedal.",
+        "image_path": "images/printed_p016_phys_p016_instruments_and_controls_diagram.png",
+        "source_unit_id": "p017_p016_instruments_controls_diagram_label_e",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "eval_000006",
+        "question": "In the instruments and controls diagram, what does label F indicate?",
+        "answer": "In the instruments and controls diagram, label F indicates the propel pedal.",
+        "image_path": "images/printed_p016_phys_p016_instruments_and_controls_diagram.png",
+        "source_unit_id": "p017_p016_instruments_controls_diagram_label_f",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template. Minor wording issue: answer says \"the propel pedal\" while the label map uses \"Propel pedal\"."
+      },
+      {
+        "sample_id": "eval_000007",
+        "question": "In the instruments and controls diagram, what does label G indicate?",
+        "answer": "In the instruments and controls diagram, label G indicates Spray nozzle switch (option).",
+        "image_path": "images/printed_p016_phys_p016_instruments_and_controls_diagram.png",
+        "source_unit_id": "p017_p016_instruments_controls_diagram_label_g",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "eval_000008",
+        "question": "In the instruments and controls diagram, what does label H indicate?",
+        "answer": "In the instruments and controls diagram, label H indicates Scrubbing side brush switch (option)/ Sweeping side brush switch (option)/ Pre-Sweep switch (option).",
+        "image_path": "images/printed_p016_phys_p016_instruments_and_controls_diagram.png",
+        "source_unit_id": "p017_p016_instruments_controls_diagram_label_h",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "eval_000009",
+        "question": "In the instruments and controls diagram, what does label I indicate?",
+        "answer": "In the instruments and controls diagram, label I indicates Severe environment switch.",
+        "image_path": "images/printed_p016_phys_p016_instruments_and_controls_diagram.png",
+        "source_unit_id": "p017_p016_instruments_controls_diagram_label_i",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "eval_000010",
+        "question": "In the instruments and controls diagram, what does label J indicate?",
+        "answer": "In the instruments and controls diagram, label J indicates Operating lights/hazard lights switch (option).",
+        "image_path": "images/printed_p016_phys_p016_instruments_and_controls_diagram.png",
+        "source_unit_id": "p017_p016_instruments_controls_diagram_label_j",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "eval_000011",
+        "question": "In the instruments and controls diagram, what does label K indicate?",
+        "answer": "In the instruments and controls diagram, label K indicates Key switch.",
+        "image_path": "images/printed_p016_phys_p016_instruments_and_controls_diagram.png",
+        "source_unit_id": "p017_p016_instruments_controls_diagram_label_k",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "eval_000012",
+        "question": "In the instruments and controls diagram, what does label L indicate?",
+        "answer": "In the instruments and controls diagram, label L indicates Directional switch.",
+        "image_path": "images/printed_p016_phys_p016_instruments_and_controls_diagram.png",
+        "source_unit_id": "p017_p016_instruments_controls_diagram_label_l",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "eval_000013",
+        "question": "In the instruments and controls diagram, what does label M indicate?",
+        "answer": "In the instruments and controls diagram, label M indicates Emergency shut-off button Standard Control Panel (S/N 013000- ).",
+        "image_path": "images/printed_p016_phys_p016_instruments_and_controls_diagram.png",
+        "source_unit_id": "p017_p016_instruments_controls_diagram_label_m",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "eval_000014",
+        "question": "In the instruments and controls diagram, what does label N indicate?",
+        "answer": "In the instruments and controls diagram, label N indicates Severe environment switch.",
+        "image_path": "images/printed_p016_phys_p016_instruments_and_controls_diagram.png",
+        "source_unit_id": "p017_p016_instruments_controls_diagram_label_n",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      },
+      {
+        "sample_id": "eval_000015",
+        "question": "In the instruments and controls diagram, what does label O indicate?",
+        "answer": "In the instruments and controls diagram, label O indicates Pre-Sweep switch (option).",
+        "image_path": "images/printed_p016_phys_p016_instruments_and_controls_diagram.png",
+        "source_unit_id": "p017_p016_instruments_controls_diagram_label_o",
+        "verdict": "WEAK",
+        "notes": "Image opens, label marker is visible, path/id/message block match, and answer aligns with source label map. WEAK because the crop does not include the textual label legend and the question is a repeated label-template."
+      }
+    ]
+  },
+  "text_qa_spotcheck": {
+    "train_counts": {
+      "PASS": 12,
+      "WEAK": 14,
+      "FIX": 4,
+      "FAIL": 0
+    },
+    "eval_counts": {
+      "PASS": 24,
+      "WEAK": 5,
+      "FIX": 1,
+      "FAIL": 0
+    },
+    "train_samples": [
+      {
+        "sample_id": "train_000056",
+        "question": "What is the height with live wand option and Pro-Panel?",
+        "answer": "The height with live wand option and Pro-Panel is 1766 mm (69.5 in).",
+        "image_path": null,
+        "source_unit_id": "p055_spec_height_live_wand_pro_panel",
+        "verdict": "PASS",
+        "notes": "Question is understandable, answer directly matches gold_context, and source ids/chunks resolve."
+      },
+      {
+        "sample_id": "train_000057",
+        "question": "What is the height with overhead guard?",
+        "answer": "The height with overhead guard is 2096 mm (82.5 in).",
+        "image_path": null,
+        "source_unit_id": "p055_spec_height_overhead_guard",
+        "verdict": "PASS",
+        "notes": "Question is understandable, answer directly matches gold_context, and source ids/chunks resolve."
+      },
+      {
+        "sample_id": "train_000058",
+        "question": "What is the track?",
+        "answer": "The track is 1041 mm (41 in).",
+        "image_path": null,
+        "source_unit_id": "p055_spec_track",
+        "verdict": "WEAK",
+        "notes": "Answer is grounded, but the question \"What is the track?\" is underspecified without the specification table context."
+      },
+      {
+        "sample_id": "train_000059",
+        "question": "What is the disk brush diameter?",
+        "answer": "The disk brush diameter is 510 mm (20 in).",
+        "image_path": null,
+        "source_unit_id": "p055_spec_disk_brush_diameter",
+        "verdict": "PASS",
+        "notes": "Question is understandable, answer directly matches gold_context, and source ids/chunks resolve."
+      },
+      {
+        "sample_id": "train_000060",
+        "question": "What is the cylindrical brush diameter?",
+        "answer": "The cylindrical brush diameter is 230 mm (9 in).",
+        "image_path": null,
+        "source_unit_id": "p055_spec_cylindrical_brush_diameter",
+        "verdict": "PASS",
+        "notes": "Question is understandable, answer directly matches gold_context, and source ids/chunks resolve."
+      },
+      {
+        "sample_id": "train_000061",
+        "question": "What is the cylindrical brush length?",
+        "answer": "The cylindrical brush length is 1015 mm (40 in).",
+        "image_path": null,
+        "source_unit_id": "p055_spec_cylindrical_brush_length",
+        "verdict": "PASS",
+        "notes": "Question is understandable, answer directly matches gold_context, and source ids/chunks resolve."
+      },
+      {
+        "sample_id": "train_000062",
+        "question": "What is the scrubbing path width?",
+        "answer": "The scrubbing path width is 1015 mm (40 in).",
+        "image_path": null,
+        "source_unit_id": "p055_spec_scrubbing_path_width",
+        "verdict": "PASS",
+        "notes": "Question is understandable, answer directly matches gold_context, and source ids/chunks resolve."
+      },
+      {
+        "sample_id": "train_000063",
+        "question": "What is the scrubbing path width with scrubbing side brush?",
+        "answer": "The scrubbing path width with scrubbing side brush is 1320 mm (52 in).",
+        "image_path": null,
+        "source_unit_id": "p055_spec_scrubbing_path_width_side_brush",
+        "verdict": "PASS",
+        "notes": "Question is understandable, answer directly matches gold_context, and source ids/chunks resolve."
+      },
+      {
+        "sample_id": "train_000064",
+        "question": "What is the solution tank capacity?",
+        "answer": "The solution tank capacity is 285 L (75 gallons).",
+        "image_path": null,
+        "source_unit_id": "p055_spec_solution_tank_capacity",
+        "verdict": "PASS",
+        "notes": "Question is understandable, answer directly matches gold_context, and source ids/chunks resolve."
+      },
+      {
+        "sample_id": "train_000065",
+        "question": "What is the recovery tank capacity?",
+        "answer": "The recovery tank capacity is 346 L (91.1 gallons).",
+        "image_path": null,
+        "source_unit_id": "p055_spec_recovery_tank_capacity",
+        "verdict": "PASS",
+        "notes": "Question is understandable, answer directly matches gold_context, and source ids/chunks resolve."
+      },
+      {
+        "sample_id": "train_000203",
+        "question": "In the Replacing Disk Scrub Pads procedure, what is step 4?",
+        "answer": "In Replacing Disk Scrub Pads, step 4: Flip or replace the scrub pad. Center the scrub pad on the pad driver and reinstall the center disk to secure the pad in place on the pad driver.",
+        "image_path": null,
+        "source_unit_id": "p079_phys094_u009",
+        "verdict": "WEAK",
+        "notes": "Grounded answer, but question is mechanical step-number template rather than a natural service question."
+      },
+      {
+        "sample_id": "train_000204",
+        "question": "In the Replacing Disk Scrub Pads procedure, what is step 5?",
+        "answer": "In Replacing Disk Scrub Pads, step 5: Reinstall the pad driver onto the machine.",
+        "image_path": null,
+        "source_unit_id": "p079_phys094_u010",
+        "verdict": "WEAK",
+        "notes": "Grounded answer, but question is mechanical step-number template rather than a natural service question."
+      },
+      {
+        "sample_id": "train_000205",
+        "question": "In the Cylindrical Scrub Brushes procedure, what is step 1?",
+        "answer": "In Cylindrical Scrub Brushes, step 1: Open the main brush access door and side squeegee support door.",
+        "image_path": null,
+        "source_unit_id": "p080_phys095_u004",
+        "verdict": "WEAK",
+        "notes": "Grounded answer, but question is mechanical step-number template rather than a natural service question."
+      },
+      {
+        "sample_id": "train_000206",
+        "question": "In the Cylindrical Scrub Brushes procedure, what is step 2?",
+        "answer": "In Cylindrical Scrub Brushes, step 2: Lift the idler plate retainer handle and unhook the retainer ring from the idler plate hook.",
+        "image_path": null,
+        "source_unit_id": "p080_phys095_u005",
+        "verdict": "WEAK",
+        "notes": "Grounded answer, but question is mechanical step-number template rather than a natural service question."
+      },
+      {
+        "sample_id": "train_000207",
+        "question": "In the Cylindrical Scrub Brushes procedure, what is step 3?",
+        "answer": "In Cylindrical Scrub Brushes, step 3: Remove the idler plate from the scrub head.",
+        "image_path": null,
+        "source_unit_id": "p080_phys095_u006",
+        "verdict": "WEAK",
+        "notes": "Grounded answer, but question is mechanical step-number template rather than a natural service question."
+      },
+      {
+        "sample_id": "train_000208",
+        "question": "In the Cylindrical Scrub Brushes procedure, what is step 4?",
+        "answer": "In Cylindrical Scrub Brushes, step 4: Remove the brush from the scrub head.",
+        "image_path": null,
+        "source_unit_id": "p080_phys095_u007",
+        "verdict": "WEAK",
+        "notes": "Grounded answer, but question is mechanical step-number template rather than a natural service question."
+      },
+      {
+        "sample_id": "train_000209",
+        "question": "In Self-Test Mode - Pro-Panel, what is step 7?",
+        "answer": "In Self-Test Mode - Pro-Panel, step 7: The first service setting to appear will be the Config Mode setting. Touch and release the left arrow button or right arrow button until SELF TEST appears.",
+        "image_path": null,
+        "source_unit_id": "p150_phys150_u007",
+        "verdict": "WEAK",
+        "notes": "Grounded answer, but question is mechanical step-number template rather than a natural service question."
+      },
+      {
+        "sample_id": "train_000210",
+        "question": "In Self-Test Mode - Pro-Panel, what is step 8?",
+        "answer": "In Self-Test Mode - Pro-Panel, step 8: Press the Check button to start the self-test mode. All self-test mode settings will appear on the screen as the particular system is being tested. See the table on the following page for a list of self-tests.",
+        "image_path": null,
+        "source_unit_id": "p150_phys150_u008",
+        "verdict": "WEAK",
+        "notes": "Grounded answer, but question is mechanical step-number template rather than a natural service question."
+      },
+      {
+        "sample_id": "train_000211",
+        "question": "In Self-Test Mode - Pro-Panel, what is step 11?",
+        "answer": "In Self-Test Mode - Pro-Panel, step 11: Turn key switch OFF after self-test is completed.",
+        "image_path": null,
+        "source_unit_id": "p151_phys151_u010",
+        "verdict": "WEAK",
+        "notes": "Grounded answer, but question is mechanical step-number template rather than a natural service question."
+      },
+      {
+        "sample_id": "train_000212",
+        "question": "In Self-Test Mode - Standard Control Panel, what is step 2?",
+        "answer": "In Self-Test Mode - Standard Control Panel, step 2: Press and hold the configuration mode button and turn key switch ON while continuing to hold the configuration mode button. STP001.",
+        "image_path": null,
+        "source_unit_id": "p152_phys152_u002",
+        "verdict": "FIX",
+        "notes": "Needs cleanup: answer includes residual figure/code token STP001."
+      },
+      {
+        "sample_id": "train_000258",
+        "question": "In Testing The Propel Motor, what is test step 5?",
+        "answer": "In Testing The Propel Motor, step 5: Test the resistance between all three motor terminals and the motor case. The ohmmeter should read “O. L.” or open. A shorted winding indicates a faulty motor. PMT004.",
+        "image_path": null,
+        "source_unit_id": "p285_phys285_u001",
+        "verdict": "WEAK",
+        "notes": "Usable but includes figure/code token PMT004 and formatting around O. L.; better as cleaned procedural wording."
+      },
+      {
+        "sample_id": "train_000168",
+        "question": "In the To Charge With Tennant Branded procedure, what is step 6?",
+        "answer": "In To Charge With Tennant Branded, step 6: Reconnect the battery connector to the machine connector.",
+        "image_path": null,
+        "source_unit_id": "p068_phys083_u005",
+        "verdict": "WEAK",
+        "notes": "Grounded answer, but question is mechanical step-number template rather than a natural service question."
+      },
+      {
+        "sample_id": "train_000242",
+        "question": "In Propel Diagnostic Mode - Standard, what is step 3?",
+        "answer": "In Propel Diagnostic Mode - Standard, step 3: Release the configuration mode button when CONFIG MODE appears on the LCD.",
+        "image_path": null,
+        "source_unit_id": "p162_phys162_u003",
+        "verdict": "WEAK",
+        "notes": "Grounded answer, but question is mechanical step-number template rather than a natural service question."
+      },
+      {
+        "sample_id": "train_000157",
+        "question": "In the Setting/Changing The Screen Lock procedure, what is step 1?",
+        "answer": "In Setting/Changing The Screen Lock, step 1: Turn on the machine, login to the main operation screen, and press the setting button to access the supervisor settings screen. See.",
+        "image_path": null,
+        "source_unit_id": "p124_phys073_u002",
+        "verdict": "FIX",
+        "notes": "Needs fix: answer appears truncated and ends with \"See.\"."
+      },
+      {
+        "sample_id": "train_000232",
+        "question": "In Configuration Mode - Standard Control, what is step 7?",
+        "answer": "In Configuration Mode - Standard Control, step 7: Press and release the brush pressure button to enable the change. A “<” symbol will appear on the bottom line of the LCD indicating the configuration utility is now enabled. C5:SE/None 0-1-2-3% Mix Ratio.",
+        "image_path": null,
+        "source_unit_id": "p159_phys159_u007",
+        "verdict": "FIX",
+        "notes": "Needs fix: answer includes residual LCD/config table text after the actual step."
+      },
+      {
+        "sample_id": "train_000335",
+        "question": "What is the maximum high pressure washer solution flow at 2500 psi?",
+        "answer": "The maximum high pressure washer solution flow at 2500 psi is up to 7.57 LPM (2.0 GPM).",
+        "image_path": null,
+        "source_unit_id": "p057_spec_pressure_washer_flow",
+        "verdict": "PASS",
+        "notes": "Question is understandable, answer directly matches gold_context, and source ids/chunks resolve."
+      },
+      {
+        "sample_id": "train_000234",
+        "question": "In Propel Diagnostic Mode - Pro-Panel, what is step 2?",
+        "answer": "In Propel Diagnostic Mode - Pro-Panel, step 2: Touch the Help button to access the Help screen.",
+        "image_path": null,
+        "source_unit_id": "p160_phys160_u002",
+        "verdict": "WEAK",
+        "notes": "Grounded answer, but question is mechanical step-number template rather than a natural service question."
+      },
+      {
+        "sample_id": "train_000253",
+        "question": "In T17 Controller Custom Faults, what is step 1?",
+        "answer": "In T17 Controller Custom Faults, step 1: E-Stop button is Open (Pushed In) and.",
+        "image_path": null,
+        "source_unit_id": "p173_phys173_u004",
+        "verdict": "FIX",
+        "notes": "Needs fix: answer is incomplete and ends with \"and\"."
+      },
+      {
+        "sample_id": "train_000319",
+        "question": "What does fault code 0x0177 indicate?",
+        "answer": "Fault code 0x0177 indicates Pre-Sweep right side brush motor FET short fault.",
+        "image_path": null,
+        "source_unit_id": "p136_phys136_u011",
+        "verdict": "PASS",
+        "notes": "Question is understandable, answer directly matches gold_context, and source ids/chunks resolve."
+      },
+      {
+        "sample_id": "train_000318",
+        "question": "What does fault code 0x0174 indicate?",
+        "answer": "Fault code 0x0174 indicates Pre-Sweep right side brush motor FAULT_1.",
+        "image_path": null,
+        "source_unit_id": "p136_phys136_u010",
+        "verdict": "PASS",
+        "notes": "Question is understandable, answer directly matches gold_context, and source ids/chunks resolve."
+      }
+    ],
+    "eval_samples": [
+      {
+        "sample_id": "eval_000016",
+        "question": "What is the Length for S/N 013000 and later?",
+        "answer": "The Length for S/N 013000 and later is 2245 mm (88.4 in).",
+        "image_path": null,
+        "source_unit_id": "p055_spec_length_sn_013000",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_refined_002645"
+        ],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000017",
+        "question": "What is the Length for S/N 000000-012999?",
+        "answer": "The Length for S/N 000000-012999 is 2230 mm (87.9 in).",
+        "image_path": null,
+        "source_unit_id": "p055_spec_length_sn_000000_012999",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_refined_002644"
+        ],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000018",
+        "question": "What is the Length with Pre-Sweep for S/N 013000 and later?",
+        "answer": "The Length with Pre-Sweep for S/N 013000 and later is 2880 mm (113.4 in).",
+        "image_path": null,
+        "source_unit_id": "p055_spec_length_presweep_sn_013000",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_refined_002643"
+        ],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000019",
+        "question": "What is the Length with Pre-Sweep for S/N 000000-012999?",
+        "answer": "The Length with Pre-Sweep for S/N 000000-012999 is 2870 mm (113 in).",
+        "image_path": null,
+        "source_unit_id": "p055_spec_length_presweep_sn_000000_012999",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_refined_002642"
+        ],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000020",
+        "question": "What is the width less squeegee?",
+        "answer": "The width less squeegee is 1168 mm (46 in).",
+        "image_path": null,
+        "source_unit_id": "p055_spec_width_less_squeegee",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_refined_002654"
+        ],
+        "verdict": "WEAK",
+        "notes": "Grounded, but \"width less squeegee\" is manual/table phrasing and slightly unnatural."
+      },
+      {
+        "sample_id": "eval_000021",
+        "question": "What is the width with squeegee?",
+        "answer": "The width with squeegee is 1245 mm (49 in).",
+        "image_path": null,
+        "source_unit_id": "p055_spec_width_with_squeegee",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_refined_002656"
+        ],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000022",
+        "question": "What is the width with side brush?",
+        "answer": "The width with side brush is 1346 mm (53 in).",
+        "image_path": null,
+        "source_unit_id": "p055_spec_width_with_side_brush",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_refined_002655"
+        ],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000023",
+        "question": "What is the wheel base?",
+        "answer": "The wheel base is 1163 mm (45.8 in).",
+        "image_path": null,
+        "source_unit_id": "p055_spec_wheel_base",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_refined_002653"
+        ],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000024",
+        "question": "What is the height to top of steering wheel?",
+        "answer": "The height to top of steering wheel is 1480 mm (58.25 in).",
+        "image_path": null,
+        "source_unit_id": "p055_spec_height_steering_wheel",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_refined_002641"
+        ],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000025",
+        "question": "What is the height with high pressure washer option?",
+        "answer": "The height with high pressure washer option is 1680 mm (66.2 in).",
+        "image_path": null,
+        "source_unit_id": "p055_spec_height_high_pressure_washer",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_refined_002638"
+        ],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000026",
+        "question": "What does circuit breaker CB1 protect?",
+        "answer": "Circuit breaker CB1 is rated 60A and protects Water pickup module.",
+        "image_path": null,
+        "source_unit_id": "p076_circuit_breaker_cb1",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_refined_002678"
+        ],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000027",
+        "question": "What does circuit breaker CB2 protect?",
+        "answer": "Circuit breaker CB2 is rated 50A and protects Pre-Sweep module (Option).",
+        "image_path": null,
+        "source_unit_id": "p076_circuit_breaker_cb2",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_refined_002686"
+        ],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000028",
+        "question": "What does circuit breaker CB3A protect?",
+        "answer": "Circuit breaker CB3A is rated 20A and protects Side brush sweep module (Option).",
+        "image_path": null,
+        "source_unit_id": "p076_circuit_breaker_cb3a",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_refined_002687"
+        ],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000059",
+        "question": "In Self-Test Mode - Pro-Panel, what is step 3?",
+        "answer": "In Self-Test Mode - Pro-Panel, step 3: Touch the Login button to go to the Login screen.",
+        "image_path": null,
+        "source_unit_id": "p150_phys150_u003",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_001034"
+        ],
+        "verdict": "WEAK",
+        "notes": "RAG fields resolve and answer is supported, but question is a mechanical step-number template."
+      },
+      {
+        "sample_id": "eval_000060",
+        "question": "In Self-Test Mode - Pro-Panel, what is step 4?",
+        "answer": "In Self-Test Mode - Pro-Panel, step 4: Use the keypad to enter the Service login number into the display above the keypad. Press the enter button when finished entering the supervisor login number.",
+        "image_path": null,
+        "source_unit_id": "p150_phys150_u004",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_001035"
+        ],
+        "verdict": "WEAK",
+        "notes": "RAG fields resolve and answer is supported, but question is a mechanical step-number template."
+      },
+      {
+        "sample_id": "eval_000034",
+        "question": "How does the manual define WARNING?",
+        "answer": "WARNING is used to warn of hazards or unsafe practices that could result in severe personal injury or death.",
+        "image_path": null,
+        "source_unit_id": "p008_phys008_u002",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_000112"
+        ],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000072",
+        "question": "What does fault code 0xFF21 indicate?",
+        "answer": "Fault code 0xFF21 indicates Water Pickup CAN Communication Fault.",
+        "image_path": null,
+        "source_unit_id": "p133_phys133_u011",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_000762"
+        ],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000055",
+        "question": "In the Entering The Supervisor Mode procedure, what is step 3?",
+        "answer": "In Entering The Supervisor Mode, step 3: The supervisor machine operation screen should appear in the display. Press the settings button to access the supervisor settings screen.",
+        "image_path": null,
+        "source_unit_id": "p111_phys060_u003",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_000289"
+        ],
+        "verdict": "WEAK",
+        "notes": "RAG fields resolve and answer is supported, but question is a mechanical step-number template."
+      },
+      {
+        "sample_id": "eval_000032",
+        "question": "What does circuit breaker CB6 protect?",
+        "answer": "Circuit breaker CB6 is rated 2.5A and protects Scrub module.",
+        "image_path": null,
+        "source_unit_id": "p076_circuit_breaker_cb6",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_refined_002691"
+        ],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000079",
+        "question": "For an ec-H2O CAN communication problem, what cause and circuit-breaker-related remedy should be checked?",
+        "answer": "The table lists the cause as the ec-H2O Module not communicating properly; the remedy includes checking the circuit breaker supplying power to the ec-H2O Module.",
+        "image_path": null,
+        "source_unit_id": "p139_phys139_u002",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_000913",
+          "chunk_000916"
+        ],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000080",
+        "question": "What is the Wi-Fi password for the service diagnostics tool?",
+        "answer": "The provided manual does not specify a Wi-Fi password for the service diagnostics tool.",
+        "image_path": null,
+        "source_unit_id": null,
+        "eval_type": "unanswerable",
+        "gold_chunk_ids": [],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000081",
+        "question": "What is the Bluetooth pairing code for the T17 machine?",
+        "answer": "The provided manual does not specify a Bluetooth pairing code for the T17 machine.",
+        "image_path": null,
+        "source_unit_id": null,
+        "eval_type": "unanswerable",
+        "gold_chunk_ids": [],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000082",
+        "question": "What cloud API endpoint should be used to upload T17 diagnostic logs?",
+        "answer": "The provided manual does not specify a cloud API endpoint for uploading T17 diagnostic logs.",
+        "image_path": null,
+        "source_unit_id": null,
+        "eval_type": "unanswerable",
+        "gold_chunk_ids": [],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000083",
+        "question": "Which smartphone app is required to calibrate the T17 touch panel?",
+        "answer": "The provided manual does not specify a smartphone app for calibrating the T17 touch panel.",
+        "image_path": null,
+        "source_unit_id": null,
+        "eval_type": "unanswerable",
+        "gold_chunk_ids": [],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000084",
+        "question": "What is the administrator email address for Tennant IRIS account recovery?",
+        "answer": "The provided manual does not specify an administrator email address for Tennant IRIS account recovery.",
+        "image_path": null,
+        "source_unit_id": null,
+        "eval_type": "unanswerable",
+        "gold_chunk_ids": [],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000076",
+        "question": "When is the ec-H2O module flush procedure required, and how long must the module run to reset the indicator light and alarm?",
+        "answer": "The ec-H2O module flush procedure is required when the red indicator light flashes and an audible alarm occurs. The module must run the full approximately 7-minute flush cycle to reset the system indicator light and alarm.",
+        "image_path": null,
+        "source_unit_id": "p102_phys117_u001",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_000644",
+          "chunk_000654"
+        ],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000077",
+        "question": "When should the ec-H2O system be primed, and how long should water be allowed to drain during priming?",
+        "answer": "Prime the ec-H2O system if the machine has been stored for a long period with no water in the solution tank or ec-H2O system. During priming, allow the system to drain water into the container for 2 minutes.",
+        "image_path": null,
+        "source_unit_id": "p108_phys123_u001",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_000701",
+          "chunk_000710"
+        ],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000075",
+        "question": "What does fault code 0xFF26 indicate?",
+        "answer": "Fault code 0xFF26 indicates Propel CAN Communication Fault.",
+        "image_path": null,
+        "source_unit_id": "p134_phys134_u001",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_000780"
+        ],
+        "verdict": "PASS",
+        "notes": "RAG answerable/unanswerable fields are coherent, answer matches ground_truth, and supporting ids resolve."
+      },
+      {
+        "sample_id": "eval_000066",
+        "question": "In Testing The Solution Tank Level Sensor, what is test step 2?",
+        "answer": "In Testing The Solution Tank Level Sensor, step 2: Use a voltmeter to back probe solution tank level sensor connector terminals A and B. The voltmeter should display 10-12 volts.",
+        "image_path": null,
+        "source_unit_id": "p282_phys282_u002",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_002047"
+        ],
+        "verdict": "WEAK",
+        "notes": "RAG fields resolve and answer is supported, but question is a mechanical step-number template."
+      },
+      {
+        "sample_id": "eval_000063",
+        "question": "In Testing The Recovery Tank Level Sensor, what is test step 1?",
+        "answer": "In Testing The Recovery Tank Level Sensor, step 1: Use and ohmmeter to test the resistance of the recovery tank level sensor. The tank level switch should test as “O. L.” or open. RLT001.",
+        "image_path": null,
+        "source_unit_id": "p280_phys280_u002",
+        "eval_type": "answerable",
+        "gold_chunk_ids": [
+          "chunk_002043"
+        ],
+        "verdict": "FIX",
+        "notes": "Needs cleanup: OCR typo \"Use and ohmmeter\" and residual RLT001 token appear in answer/ground truth."
+      }
+    ]
+  },
+  "rag_eval_suitability": {
+    "answerable_structural_errors": 0,
+    "unanswerable_structural_errors": 0,
+    "contexts_field_present": 0,
+    "missing_gold_chunk_ids": 0,
+    "missing_gold_source_unit_ids": 0,
+    "conclusion": "Eval RAG structure is valid: answerable samples include gold_context(s), gold_source_unit_ids, gold_chunk_ids, rag_suitable=true; unanswerable samples have null/empty gold fields. Main weakness is query/question naturalness and generic answer_keywords."
+  },
+  "asset_preservation": {
+    "manifest_file_missing_count": 0,
+    "manifest_file_missing_examples": [],
+    "actual_files_not_in_manifest_count": 0,
+    "actual_files_not_in_manifest_examples": [],
+    "manifest_missing_required_fields_count": 0,
+    "manifest_missing_required_fields_examples": [],
+    "extraction_method_counts": {
+      "rendered_visual_crop_for_vector_or_context": 9,
+      "pdf_raster_image_block_from_page_text_dict": 792,
+      "full_page_render_for_vlm_context": 385
+    },
+    "crop_source_counts": {
+      "page_render": 9,
+      "pdf_image_block": 792,
+      "full_page_render": 385
+    },
+    "visual_type_counts": {
+      "labeled_component_diagram": 1,
+      "labeled_control_diagram": 1,
+      "labeled_panel_diagram": 2,
+      "symbol_table": 4,
+      "maintenance_diagram": 1,
+      "manual_photo_or_diagram": 210,
+      "labeled_component_or_control_visual": 251,
+      "icon_or_symbol": 25,
+      "maintenance_photo_or_diagram": 205,
+      "jacking_point_photo_or_diagram": 4,
+      "troubleshooting_photo_or_diagram": 97,
+      "full_pdf_page_render": 385
+    },
+    "zero_byte_files": [
+      "images/pdf_image_blocks/pdfblk_phys_p094_printed_p079_img_004_512x333.png"
+    ],
+    "page_renders_expected": 385,
+    "page_renders_actual": 385,
+    "conclusion": "Manifest paths correspond to files and page_renders count is 385, but one raster image file is zero bytes and byte_size metadata is stale for many pdf_image_block assets."
+  },
+  "issues_by_severity": {
+    "CRITICAL": [],
+    "HIGH": [
+      {
+        "severity": "HIGH",
+        "issue_id": "H-001",
+        "sample_id": null,
+        "question": null,
+        "answer": null,
+        "image_path": "images/pdf_image_blocks/pdfblk_phys_p094_printed_p079_img_004_512x333.png",
+        "source_unit_id": null,
+        "problem": "Manifested image asset is a zero-byte PNG although image_manifest.byte_size says 424503 bytes.",
+        "recommendation": "Regenerate or remove this raster image block and refresh image_manifest byte_size."
+      },
+      {
+        "severity": "HIGH",
+        "issue_id": "H-002",
+        "sample_id": "train_000157",
+        "question": "In the Setting/Changing The Screen Lock procedure, what is step 1?",
+        "answer": "In Setting/Changing The Screen Lock, step 1: Turn on the machine, login to the main operation screen, and press the setting button to access the supervisor settings screen. See.",
+        "image_path": null,
+        "source_unit_id": "p124_phys073_u002",
+        "problem": "Answer is truncated and ends with \"See.\".",
+        "recommendation": "Replace with the complete referenced step or drop the sample."
+      },
+      {
+        "severity": "HIGH",
+        "issue_id": "H-003",
+        "sample_id": "train_000253",
+        "question": "In T17 Controller Custom Faults, what is step 1?",
+        "answer": "In T17 Controller Custom Faults, step 1: E-Stop button is Open (Pushed In) and.",
+        "image_path": null,
+        "source_unit_id": "p173_phys173_u004",
+        "problem": "Answer is incomplete and ends with \"and\".",
+        "recommendation": "Recover the complete T17 controller custom fault entry or remove this QA."
+      },
+      {
+        "severity": "HIGH",
+        "issue_id": "H-004",
+        "sample_id": "eval_000063",
+        "question": "In Testing The Recovery Tank Level Sensor, what is test step 1?",
+        "answer": "In Testing The Recovery Tank Level Sensor, step 1: Use and ohmmeter to test the resistance of the recovery tank level sensor. The tank level switch should test as “O. L.” or open. RLT001.",
+        "image_path": null,
+        "source_unit_id": "p280_phys280_u002",
+        "problem": "OCR typo and residual figure token: \"Use and ohmmeter\" plus RLT001.",
+        "recommendation": "Correct to \"Use an ohmmeter\" and remove figure code from answer/ground_truth/gold_context if not semantically needed."
+      }
+    ],
+    "MEDIUM": [
+      {
+        "severity": "MEDIUM",
+        "issue_id": "M-001",
+        "sample_id": "all_spotchecked_image_qa",
+        "question": "In the ... diagram, what does label X indicate?",
+        "answer": null,
+        "image_path": "4 rendered diagram crops",
+        "source_unit_id": null,
+        "problem": "All spotchecked image QA uses a repeated label-template; crops show labels but not the text legend, so answers rely on source label maps not visible in the message image.",
+        "recommendation": "Either include/crop the adjacent legend when available, or diversify questions to ask about visible controls/icons/locations."
+      },
+      {
+        "severity": "MEDIUM",
+        "issue_id": "M-002",
+        "sample_id": "train/eval step-template group",
+        "question": "In [procedure], what is step N?",
+        "answer": null,
+        "image_path": null,
+        "source_unit_id": null,
+        "problem": "Mechanical step-number templates dominate procedure QA: train 187, eval 20.",
+        "recommendation": "Rewrite high-value items into concrete service-user questions and keep only a limited number of step lookup samples."
+      },
+      {
+        "severity": "MEDIUM",
+        "issue_id": "M-003",
+        "sample_id": "train_000212",
+        "question": "In Self-Test Mode - Standard Control Panel, what is step 2?",
+        "answer": "In Self-Test Mode - Standard Control Panel, step 2: Press and hold the configuration mode button and turn key switch ON while continuing to hold the configuration mode button. STP001.",
+        "image_path": null,
+        "source_unit_id": "p152_phys152_u002",
+        "problem": "Answer includes residual figure/code token STP001.",
+        "recommendation": "Remove figure code or move it to metadata."
+      },
+      {
+        "severity": "MEDIUM",
+        "issue_id": "M-004",
+        "sample_id": "train_000232",
+        "question": "In Configuration Mode - Standard Control, what is step 7?",
+        "answer": "In Configuration Mode - Standard Control, step 7: Press and release the brush pressure button to enable the change. A “<” symbol will appear on the bottom line of the LCD indicating the configuration utility is now enabled. C5:SE/None 0-1-2-3% Mix Ratio.",
+        "image_path": null,
+        "source_unit_id": "p159_phys159_u007",
+        "problem": "Answer includes residual LCD/config text after the actual instruction.",
+        "recommendation": "Trim answer to the semantic step or split the config value into a separate QA."
+      },
+      {
+        "severity": "MEDIUM",
+        "issue_id": "M-005",
+        "sample_id": "eval answer_keywords group",
+        "question": null,
+        "answer": null,
+        "image_path": null,
+        "source_unit_id": null,
+        "problem": "answer_keywords are often generic first words, e.g. eval image QA keywords [\"In\",\"the\",\"instruments\",\"and\",\"controls\",\"diagram\"].",
+        "recommendation": "Use discriminative keywords such as Steering wheel, Standard touch panel, 60A, Water pickup module."
+      },
+      {
+        "severity": "MEDIUM",
+        "issue_id": "M-006",
+        "sample_id": "image_manifest byte_size group",
+        "question": null,
+        "answer": null,
+        "image_path": "images/pdf_image_blocks/*.png",
+        "source_unit_id": null,
+        "problem": "792 pdf_image_block manifest byte_size values do not match current file sizes, suggesting re-encoding or stale manifest metadata.",
+        "recommendation": "Refresh byte_size fields after final asset repair."
+      },
+      {
+        "severity": "MEDIUM",
+        "issue_id": "M-007",
+        "sample_id": "train_000058",
+        "question": "What is the track?",
+        "answer": "The track is 1041 mm (41 in).",
+        "image_path": null,
+        "source_unit_id": "p055_spec_track",
+        "problem": "Question \"What is the track?\" is grounded but underspecified for users.",
+        "recommendation": "Rewrite as \"What is the machine track width?\" or include the specification category."
+      }
+    ],
+    "LOW": [
+      {
+        "severity": "LOW",
+        "issue_id": "L-001",
+        "sample_id": "eval_000006",
+        "question": "In the instruments and controls diagram, what does label F indicate?",
+        "answer": "In the instruments and controls diagram, label F indicates the propel pedal.",
+        "image_path": "images/printed_p016_phys_p016_instruments_and_controls_diagram.png",
+        "source_unit_id": "p017_p016_instruments_controls_diagram_label_f",
+        "problem": "Minor answer wording/capitalization issue: \"the propel pedal\" instead of label-map style \"Propel pedal\".",
+        "recommendation": "Normalize visual label answers."
+      },
+      {
+        "severity": "LOW",
+        "issue_id": "L-002",
+        "sample_id": "train metadata group",
+        "question": null,
+        "answer": null,
+        "image_path": null,
+        "source_unit_id": null,
+        "problem": "Some train metadata.source_pdf strings show mojibake, although QA content is English and usable.",
+        "recommendation": "Normalize metadata.source_pdf before release."
+      }
+    ]
+  },
+  "issue_counts": {
+    "CRITICAL": 0,
+    "HIGH": 4,
+    "MEDIUM": 7,
+    "LOW": 2
+  },
+  "representative_problem_samples": [
+    {
+      "severity": "HIGH",
+      "issue_id": "H-001",
+      "sample_id": null,
+      "question": null,
+      "answer": null,
+      "image_path": "images/pdf_image_blocks/pdfblk_phys_p094_printed_p079_img_004_512x333.png",
+      "source_unit_id": null,
+      "problem": "Manifested image asset is a zero-byte PNG although image_manifest.byte_size says 424503 bytes.",
+      "recommendation": "Regenerate or remove this raster image block and refresh image_manifest byte_size."
+    },
+    {
+      "severity": "HIGH",
+      "issue_id": "H-002",
+      "sample_id": "train_000157",
+      "question": "In the Setting/Changing The Screen Lock procedure, what is step 1?",
+      "answer": "In Setting/Changing The Screen Lock, step 1: Turn on the machine, login to the main operation screen, and press the setting button to access the supervisor settings screen. See.",
+      "image_path": null,
+      "source_unit_id": "p124_phys073_u002",
+      "problem": "Answer is truncated and ends with \"See.\".",
+      "recommendation": "Replace with the complete referenced step or drop the sample."
+    },
+    {
+      "severity": "HIGH",
+      "issue_id": "H-003",
+      "sample_id": "train_000253",
+      "question": "In T17 Controller Custom Faults, what is step 1?",
+      "answer": "In T17 Controller Custom Faults, step 1: E-Stop button is Open (Pushed In) and.",
+      "image_path": null,
+      "source_unit_id": "p173_phys173_u004",
+      "problem": "Answer is incomplete and ends with \"and\".",
+      "recommendation": "Recover the complete T17 controller custom fault entry or remove this QA."
+    },
+    {
+      "severity": "HIGH",
+      "issue_id": "H-004",
+      "sample_id": "eval_000063",
+      "question": "In Testing The Recovery Tank Level Sensor, what is test step 1?",
+      "answer": "In Testing The Recovery Tank Level Sensor, step 1: Use and ohmmeter to test the resistance of the recovery tank level sensor. The tank level switch should test as “O. L.” or open. RLT001.",
+      "image_path": null,
+      "source_unit_id": "p280_phys280_u002",
+      "problem": "OCR typo and residual figure token: \"Use and ohmmeter\" plus RLT001.",
+      "recommendation": "Correct to \"Use an ohmmeter\" and remove figure code from answer/ground_truth/gold_context if not semantically needed."
+    },
+    {
+      "severity": "MEDIUM",
+      "issue_id": "M-001",
+      "sample_id": "all_spotchecked_image_qa",
+      "question": "In the ... diagram, what does label X indicate?",
+      "answer": null,
+      "image_path": "4 rendered diagram crops",
+      "source_unit_id": null,
+      "problem": "All spotchecked image QA uses a repeated label-template; crops show labels but not the text legend, so answers rely on source label maps not visible in the message image.",
+      "recommendation": "Either include/crop the adjacent legend when available, or diversify questions to ask about visible controls/icons/locations."
+    },
+    {
+      "severity": "MEDIUM",
+      "issue_id": "M-002",
+      "sample_id": "train/eval step-template group",
+      "question": "In [procedure], what is step N?",
+      "answer": null,
+      "image_path": null,
+      "source_unit_id": null,
+      "problem": "Mechanical step-number templates dominate procedure QA: train 187, eval 20.",
+      "recommendation": "Rewrite high-value items into concrete service-user questions and keep only a limited number of step lookup samples."
+    },
+    {
+      "severity": "MEDIUM",
+      "issue_id": "M-003",
+      "sample_id": "train_000212",
+      "question": "In Self-Test Mode - Standard Control Panel, what is step 2?",
+      "answer": "In Self-Test Mode - Standard Control Panel, step 2: Press and hold the configuration mode button and turn key switch ON while continuing to hold the configuration mode button. STP001.",
+      "image_path": null,
+      "source_unit_id": "p152_phys152_u002",
+      "problem": "Answer includes residual figure/code token STP001.",
+      "recommendation": "Remove figure code or move it to metadata."
+    },
+    {
+      "severity": "MEDIUM",
+      "issue_id": "M-004",
+      "sample_id": "train_000232",
+      "question": "In Configuration Mode - Standard Control, what is step 7?",
+      "answer": "In Configuration Mode - Standard Control, step 7: Press and release the brush pressure button to enable the change. A “<” symbol will appear on the bottom line of the LCD indicating the configuration utility is now enabled. C5:SE/None 0-1-2-3% Mix Ratio.",
+      "image_path": null,
+      "source_unit_id": "p159_phys159_u007",
+      "problem": "Answer includes residual LCD/config text after the actual instruction.",
+      "recommendation": "Trim answer to the semantic step or split the config value into a separate QA."
+    },
+    {
+      "severity": "MEDIUM",
+      "issue_id": "M-005",
+      "sample_id": "eval answer_keywords group",
+      "question": null,
+      "answer": null,
+      "image_path": null,
+      "source_unit_id": null,
+      "problem": "answer_keywords are often generic first words, e.g. eval image QA keywords [\"In\",\"the\",\"instruments\",\"and\",\"controls\",\"diagram\"].",
+      "recommendation": "Use discriminative keywords such as Steering wheel, Standard touch panel, 60A, Water pickup module."
+    },
+    {
+      "severity": "MEDIUM",
+      "issue_id": "M-006",
+      "sample_id": "image_manifest byte_size group",
+      "question": null,
+      "answer": null,
+      "image_path": "images/pdf_image_blocks/*.png",
+      "source_unit_id": null,
+      "problem": "792 pdf_image_block manifest byte_size values do not match current file sizes, suggesting re-encoding or stale manifest metadata.",
+      "recommendation": "Refresh byte_size fields after final asset repair."
+    },
+    {
+      "severity": "MEDIUM",
+      "issue_id": "M-007",
+      "sample_id": "train_000058",
+      "question": "What is the track?",
+      "answer": "The track is 1041 mm (41 in).",
+      "image_path": null,
+      "source_unit_id": "p055_spec_track",
+      "problem": "Question \"What is the track?\" is grounded but underspecified for users.",
+      "recommendation": "Rewrite as \"What is the machine track width?\" or include the specification category."
+    },
+    {
+      "severity": "LOW",
+      "issue_id": "L-001",
+      "sample_id": "eval_000006",
+      "question": "In the instruments and controls diagram, what does label F indicate?",
+      "answer": "In the instruments and controls diagram, label F indicates the propel pedal.",
+      "image_path": "images/printed_p016_phys_p016_instruments_and_controls_diagram.png",
+      "source_unit_id": "p017_p016_instruments_controls_diagram_label_f",
+      "problem": "Minor answer wording/capitalization issue: \"the propel pedal\" instead of label-map style \"Propel pedal\".",
+      "recommendation": "Normalize visual label answers."
+    },
+    {
+      "severity": "LOW",
+      "issue_id": "L-002",
+      "sample_id": "train metadata group",
+      "question": null,
+      "answer": null,
+      "image_path": null,
+      "source_unit_id": null,
+      "problem": "Some train metadata.source_pdf strings show mojibake, although QA content is English and usable.",
+      "recommendation": "Normalize metadata.source_pdf before release."
+    }
+  ],
+  "final_submission_status": "Not ready for final submission until HIGH issues are fixed and image/text QA weakness is accepted or remediated.",
+  "fix_priority": [
+    "Regenerate the zero-byte image asset and refresh manifest byte_size metadata.",
+    "Fix truncated/OCR-contaminated QA answers: train_000157, train_000253, eval_000063, and similar residual-code samples.",
+    "Decide whether visual-label QA should include the label legend; if not, mark it as weak visual grounding and diversify image questions.",
+    "Rewrite a subset of mechanical step-number questions into concrete service/RAG user queries.",
+    "Replace generic eval answer_keywords with discriminative terms."
+  ]
+}

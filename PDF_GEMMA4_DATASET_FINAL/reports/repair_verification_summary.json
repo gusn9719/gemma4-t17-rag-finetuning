@@ -1,0 +1,26 @@
+{
+  "counts": {
+    "train": 360,
+    "eval": 84,
+    "corpus": 2703,
+    "source_units": 2703,
+    "manifest": 1186,
+    "images": 801,
+    "page_renders": 385
+  },
+  "parse_errors": {
+    "trainErr": [],
+    "evalErr": [],
+    "corpusErr": []
+  },
+  "problem_count": 0,
+  "problem_examples": [],
+  "zero_files": [],
+  "size_mismatch_count": 0,
+  "overlaps": {
+    "question_overlap": 0,
+    "answer_overlap": 0,
+    "image_id_overlap": 0,
+    "source_unit_id_overlap": 0
+  }
+}

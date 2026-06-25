@@ -1,0 +1,11 @@
+{
+  "eval_dataset": "eval_dataset.jsonl",
+  "retrieval_corpus": "retrieval_corpus.jsonl",
+  "top_k": 5,
+  "metrics": [
+    "Recall@5",
+    "answer_accuracy"
+  ],
+  "gold_context_field": "gold_contexts",
+  "retrieved_contexts_output_field": "retrieved_contexts"
+}

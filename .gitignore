@@ -61,3 +61,12 @@ build/
 
 # Claude internal
 .claude/
+
+# Local-only reports / submission extras
+보고서.md
+시험_요구사항.md
+컨테이너_실행_확인.png
+README_old.md
+
+# Source PDF is not required in GitHub repository
+S T17 영문 서비스 매뉴얼.pdf

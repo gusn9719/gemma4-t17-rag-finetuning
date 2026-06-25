@@ -1,0 +1,9 @@
+{
+  "question_overlap_count": 0,
+  "answer_overlap_count": 0,
+  "qa_pair_overlap_count": 0,
+  "question_overlap_examples": [],
+  "answer_overlap_examples": [],
+  "qa_pair_overlap_examples": [],
+  "status": "PASS"
+}

@@ -1,0 +1,41 @@
+{
+  "source_pdf": "S T17 영문 서비스 매뉴얼.pdf",
+  "pdf_total_pages": 385,
+  "pages_with_pdf_image_blocks": 166,
+  "pdf_image_block_count": 792,
+  "rendered_visual_crop_count": 9,
+  "full_page_render_count": 385,
+  "image_manifest_count": 1186,
+  "image_manifest_by_crop_source": {
+    "page_render": 9,
+    "pdf_image_block": 792,
+    "full_page_render": 385
+  },
+  "image_manifest_by_visual_type_top20": {
+    "full_pdf_page_render": 385,
+    "labeled_component_or_control_visual": 251,
+    "manual_photo_or_diagram": 210,
+    "maintenance_photo_or_diagram": 205,
+    "troubleshooting_photo_or_diagram": 97,
+    "icon_or_symbol": 25,
+    "symbol_table": 4,
+    "jacking_point_photo_or_diagram": 4,
+    "labeled_panel_diagram": 2,
+    "labeled_component_diagram": 1,
+    "labeled_control_diagram": 1,
+    "maintenance_diagram": 1
+  },
+  "train_rows": 405,
+  "eval_rows": 87,
+  "original_train_image_rows": 35,
+  "original_eval_image_rows": 8,
+  "vlm_train_rows": 405,
+  "vlm_eval_rows": 87,
+  "vlm_train_image_rows": 405,
+  "vlm_eval_image_rows": 81,
+  "vlm_train_missing_images": [],
+  "vlm_eval_missing_images": [],
+  "manifest_missing_files_count": 0,
+  "manifest_missing_files_sample": [],
+  "passed": true
+}

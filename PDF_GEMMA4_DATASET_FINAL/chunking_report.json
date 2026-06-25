@@ -1,0 +1,41 @@
+{
+  "total_chunk_count": 2703,
+  "average_chunk_length_chars": 146.77,
+  "source_type_chunk_counts": {
+    "image_label": 100,
+    "text": 179,
+    "procedure": 268,
+    "safety_text": 97,
+    "control_symbol_text": 16,
+    "schematic_text": 28,
+    "table": 26,
+    "troubleshooting_text": 744,
+    "fault_code_table": 280,
+    "service_mode_text": 303,
+    "component_testing_text": 91,
+    "service_procedure_text": 498,
+    "table_row": 73
+  },
+  "knowledge_unit_chunk_counts": {
+    "controls_and_symbols": 116,
+    "front_matter": 10,
+    "safety": 97,
+    "schematics": 28,
+    "specifications": 73,
+    "supervisor_controls": 91,
+    "maintenance": 372,
+    "troubleshooting_matrix": 37,
+    "fault_codes": 280,
+    "service_modes": 303,
+    "system_troubleshooting": 707,
+    "component_testing": 91,
+    "service_procedures": 405,
+    "options_and_lithium_service": 93
+  },
+  "table_aware_chunk_count": 379,
+  "procedure_aware_chunk_count": 766,
+  "fault_code_chunk_count": 280,
+  "image_linked_chunk_count": 100,
+  "source_unit_linking": "Each chunk stores source_unit_ids and preserves source_group_id/section metadata. QA gold_chunk_ids point back to this corpus.",
+  "strategy": "source-unit-aware chunks; table rows, procedure steps, fault-code rows, and image label units are kept as retrievable atomic evidence."
+}

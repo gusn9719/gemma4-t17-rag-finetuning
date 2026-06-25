@@ -1,0 +1,11 @@
+{
+  "image_manifest_count": 1186,
+  "actual_image_file_count_recursive": 801,
+  "page_render_count": 385,
+  "train_requires_image_count": 55,
+  "eval_requires_image_count": 15,
+  "image_path_missing_count": 0,
+  "image_id_missing_from_manifest_count": 0,
+  "train_eval_image_id_overlap_count": 0,
+  "status": "PASS"
+}

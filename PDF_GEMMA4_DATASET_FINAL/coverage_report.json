@@ -1,0 +1,82 @@
+{
+  "pdf_total_pages": 385,
+  "printed_page_coverage_count": 95,
+  "physical_page_coverage_count": 95,
+  "knowledge_unit_train_counts": {
+    "controls_and_symbols": 55,
+    "specifications": 37,
+    "maintenance": 103,
+    "safety": 5,
+    "supervisor_controls": 45,
+    "service_modes": 45,
+    "component_testing": 35,
+    "fault_codes": 35
+  },
+  "knowledge_unit_eval_counts": {
+    "controls_and_symbols": 15,
+    "specifications": 10,
+    "maintenance": 18,
+    "safety": 6,
+    "supervisor_controls": 10,
+    "service_modes": 5,
+    "component_testing": 5,
+    "fault_codes": 10,
+    "unanswerable": 5
+  },
+  "sample_type_train_counts": {
+    "visual_label_qa": 55,
+    "specification_qa": 37,
+    "table_lookup_qa": 18,
+    "safety_qa": 5,
+    "maintenance_qa": 10,
+    "procedure_qa": 115,
+    "service_mode_qa": 45,
+    "component_testing_qa": 35,
+    "fault_code_qa": 35,
+    "supervisor_control_qa": 5
+  },
+  "sample_type_eval_counts": {
+    "visual_label_qa": 15,
+    "specification_qa": 10,
+    "table_lookup_qa": 8,
+    "safety_qa": 6,
+    "maintenance_qa": 8,
+    "procedure_qa": 10,
+    "service_mode_qa": 5,
+    "component_testing_qa": 5,
+    "fault_code_qa": 8,
+    "multi_hop_qa": 4,
+    "unanswerable_qa": 5
+  },
+  "source_type_counts": {
+    "image_label": 70,
+    "table_row": 73,
+    "safety_text": 11,
+    "text": 23,
+    "procedure": 125,
+    "service_mode_text": 50,
+    "component_testing_text": 40,
+    "fault_code_table": 43,
+    "multi_source_text": 4,
+    "none": 5
+  },
+  "page_range_coverage": {
+    "1_100": {
+      "train": 200,
+      "eval": 47
+    },
+    "101_200": {
+      "train": 125,
+      "eval": 27
+    },
+    "201_300": {
+      "train": 35,
+      "eval": 5
+    },
+    "301_385": {
+      "train": 0,
+      "eval": 0
+    }
+  },
+  "status": "PASS"
+}

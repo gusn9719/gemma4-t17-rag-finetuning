@@ -1,0 +1,3082 @@
+[
+  {
+    "physical_page": 1,
+    "pdf_index_zero_based": 0,
+    "printed_page": null,
+    "detected_section": "*9020167*",
+    "knowledge_unit": "front_matter",
+    "page_render_path": "page_renders/phys_p001_printed_pnull.png"
+  },
+  {
+    "physical_page": 2,
+    "pdf_index_zero_based": 1,
+    "printed_page": null,
+    "detected_section": "Intended Use",
+    "knowledge_unit": "front_matter",
+    "page_render_path": "page_renders/phys_p002_printed_pnull.png"
+  },
+  {
+    "physical_page": 3,
+    "pdf_index_zero_based": 2,
+    "printed_page": 3,
+    "detected_section": "Front Matter",
+    "knowledge_unit": "front_matter",
+    "page_render_path": "page_renders/phys_p003_printed_p3.png"
+  },
+  {
+    "physical_page": 4,
+    "pdf_index_zero_based": 3,
+    "printed_page": 4,
+    "detected_section": "Front Matter",
+    "knowledge_unit": "front_matter",
+    "page_render_path": "page_renders/phys_p004_printed_p4.png"
+  },
+  {
+    "physical_page": 5,
+    "pdf_index_zero_based": 4,
+    "printed_page": 5,
+    "detected_section": "(S/N 014000- ) ..........................224",
+    "knowledge_unit": "front_matter",
+    "page_render_path": "page_renders/phys_p005_printed_p5.png"
+  },
+  {
+    "physical_page": 6,
+    "pdf_index_zero_based": 5,
+    "printed_page": 6,
+    "detected_section": "Front Matter",
+    "knowledge_unit": "front_matter",
+    "page_render_path": "page_renders/phys_p006_printed_p6.png"
+  },
+  {
+    "physical_page": 7,
+    "pdf_index_zero_based": 6,
+    "printed_page": 7,
+    "detected_section": "Front Matter",
+    "knowledge_unit": "front_matter",
+    "page_render_path": "page_renders/phys_p007_printed_p7.png"
+  },
+  {
+    "physical_page": 8,
+    "pdf_index_zero_based": 7,
+    "printed_page": 8,
+    "detected_section": "- Save These Instructions",
+    "knowledge_unit": "safety",
+    "page_render_path": "page_renders/phys_p008_printed_p8.png"
+  },
+  {
+    "physical_page": 9,
+    "pdf_index_zero_based": 8,
+    "printed_page": 9,
+    "detected_section": "Safety",
+    "knowledge_unit": "safety",
+    "page_render_path": "page_renders/phys_p009_printed_p9.png"
+  },
+  {
+    "physical_page": 10,
+    "pdf_index_zero_based": 9,
+    "printed_page": 10,
+    "detected_section": "Safety",
+    "knowledge_unit": "safety",
+    "page_render_path": "page_renders/phys_p010_printed_p10.png"
+  },
+  {
+    "physical_page": 11,
+    "pdf_index_zero_based": 10,
+    "printed_page": 11,
+    "detected_section": "Safety",
+    "knowledge_unit": "safety",
+    "page_render_path": "page_renders/phys_p011_printed_p11.png"
+  },
+  {
+    "physical_page": 12,
+    "pdf_index_zero_based": 11,
+    "printed_page": 12,
+    "detected_section": "Safety",
+    "knowledge_unit": "safety",
+    "page_render_path": "page_renders/phys_p012_printed_p12.png"
+  },
+  {
+    "physical_page": 13,
+    "pdf_index_zero_based": 12,
+    "printed_page": 13,
+    "detected_section": "Safety",
+    "knowledge_unit": "safety",
+    "page_render_path": "page_renders/phys_p013_printed_p13.png"
+  },
+  {
+    "physical_page": 14,
+    "pdf_index_zero_based": 13,
+    "printed_page": 14,
+    "detected_section": "Machine Components",
+    "knowledge_unit": "controls_and_symbols",
+    "page_render_path": "page_renders/phys_p014_printed_p14.png"
+  },
+  {
+    "physical_page": 15,
+    "pdf_index_zero_based": 14,
+    "printed_page": 15,
+    "detected_section": "General Information",
+    "knowledge_unit": "controls_and_symbols",
+    "page_render_path": "page_renders/phys_p015_printed_p15.png"
+  },
+  {
+    "physical_page": 16,
+    "pdf_index_zero_based": 15,
+    "printed_page": 16,
+    "detected_section": "Instruments And Controls",
+    "knowledge_unit": "controls_and_symbols",
+    "page_render_path": "page_renders/phys_p016_printed_p16.png"
+  },
+  {
+    "physical_page": 17,
+    "pdf_index_zero_based": 16,
+    "printed_page": 17,
+    "detected_section": "General Information",
+    "knowledge_unit": "controls_and_symbols",
+    "page_render_path": "page_renders/phys_p017_printed_p17.png"
+  },
+  {
+    "physical_page": 18,
+    "pdf_index_zero_based": 17,
+    "printed_page": 18,
+    "detected_section": "Standard Touch Panel",
+    "knowledge_unit": "controls_and_symbols",
+    "page_render_path": "page_renders/phys_p018_printed_p18.png"
+  },
+  {
+    "physical_page": 19,
+    "pdf_index_zero_based": 18,
+    "printed_page": 19,
+    "detected_section": "General Information",
+    "knowledge_unit": "controls_and_symbols",
+    "page_render_path": "page_renders/phys_p019_printed_p19.png"
+  },
+  {
+    "physical_page": 20,
+    "pdf_index_zero_based": 19,
+    "printed_page": 20,
+    "detected_section": "Pro-Panel Controls",
+    "knowledge_unit": "controls_and_symbols",
+    "page_render_path": "page_renders/phys_p020_printed_p20.png"
+  },
+  {
+    "physical_page": 21,
+    "pdf_index_zero_based": 20,
+    "printed_page": 21,
+    "detected_section": "General Information",
+    "knowledge_unit": "controls_and_symbols",
+    "page_render_path": "page_renders/phys_p021_printed_p21.png"
+  },
+  {
+    "physical_page": 22,
+    "pdf_index_zero_based": 21,
+    "printed_page": 22,
+    "detected_section": "Symbol Definitions",
+    "knowledge_unit": "controls_and_symbols",
+    "page_render_path": "page_renders/phys_p022_printed_p22.png"
+  },
+  {
+    "physical_page": 23,
+    "pdf_index_zero_based": 22,
+    "printed_page": 23,
+    "detected_section": "General Information",
+    "knowledge_unit": "controls_and_symbols",
+    "page_render_path": "page_renders/phys_p023_printed_p23.png"
+  },
+  {
+    "physical_page": 24,
+    "pdf_index_zero_based": 23,
+    "printed_page": 24,
+    "detected_section": "General Information",
+    "knowledge_unit": "controls_and_symbols",
+    "page_render_path": "page_renders/phys_p024_printed_p24.png"
+  },
+  {
+    "physical_page": 25,
+    "pdf_index_zero_based": 24,
+    "printed_page": 25,
+    "detected_section": "General Information",
+    "knowledge_unit": "controls_and_symbols",
+    "page_render_path": "page_renders/phys_p025_printed_p25.png"
+  },
+  {
+    "physical_page": 26,
+    "pdf_index_zero_based": 25,
+    "printed_page": 26,
+    "detected_section": "Electrical Schematic (000000-010999)",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p026_printed_p26.png"
+  },
+  {
+    "physical_page": 27,
+    "pdf_index_zero_based": 26,
+    "printed_page": 27,
+    "detected_section": "Electrical Schematic (000000-010999) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p027_printed_p27.png"
+  },
+  {
+    "physical_page": 28,
+    "pdf_index_zero_based": 27,
+    "printed_page": 28,
+    "detected_section": "Electrical Schematic (000000-010999) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p028_printed_p28.png"
+  },
+  {
+    "physical_page": 29,
+    "pdf_index_zero_based": 28,
+    "printed_page": 29,
+    "detected_section": "Electrical Schematic (000000-010999) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p029_printed_p29.png"
+  },
+  {
+    "physical_page": 30,
+    "pdf_index_zero_based": 29,
+    "printed_page": 30,
+    "detected_section": "Electrical Schematic (000000-010999) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p030_printed_p30.png"
+  },
+  {
+    "physical_page": 31,
+    "pdf_index_zero_based": 30,
+    "printed_page": 31,
+    "detected_section": "Electrical Schematic (000000-010999) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p031_printed_p31.png"
+  },
+  {
+    "physical_page": 32,
+    "pdf_index_zero_based": 31,
+    "printed_page": 32,
+    "detected_section": "Electrical Schematic (011000-012999) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p032_printed_p32.png"
+  },
+  {
+    "physical_page": 33,
+    "pdf_index_zero_based": 32,
+    "printed_page": 33,
+    "detected_section": "Electrical Schematic (011000-012999) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p033_printed_p33.png"
+  },
+  {
+    "physical_page": 34,
+    "pdf_index_zero_based": 33,
+    "printed_page": 34,
+    "detected_section": "Electrical Schematic (012000-011999) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p034_printed_p34.png"
+  },
+  {
+    "physical_page": 35,
+    "pdf_index_zero_based": 34,
+    "printed_page": 35,
+    "detected_section": "Electrical Schematic (011000-012999) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p035_printed_p35.png"
+  },
+  {
+    "physical_page": 36,
+    "pdf_index_zero_based": 35,
+    "printed_page": 36,
+    "detected_section": "Electrical Schematic (011000-012999) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p036_printed_p36.png"
+  },
+  {
+    "physical_page": 37,
+    "pdf_index_zero_based": 36,
+    "printed_page": 37,
+    "detected_section": "Electrical Schematic (011000-012999) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p037_printed_p37.png"
+  },
+  {
+    "physical_page": 38,
+    "pdf_index_zero_based": 37,
+    "printed_page": 38,
+    "detected_section": "Electrical Schematic (013000-013999) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p038_printed_p38.png"
+  },
+  {
+    "physical_page": 39,
+    "pdf_index_zero_based": 38,
+    "printed_page": 39,
+    "detected_section": "Electrical Schematic (013000-013999) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p039_printed_p39.png"
+  },
+  {
+    "physical_page": 40,
+    "pdf_index_zero_based": 39,
+    "printed_page": 40,
+    "detected_section": "Electrical Schematic (013000-013999) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p040_printed_p40.png"
+  },
+  {
+    "physical_page": 41,
+    "pdf_index_zero_based": 40,
+    "printed_page": 41,
+    "detected_section": "Electrical Schematic (013000-013999) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p041_printed_p41.png"
+  },
+  {
+    "physical_page": 42,
+    "pdf_index_zero_based": 41,
+    "printed_page": 42,
+    "detected_section": "Electrical Schematic (013000-013999) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p042_printed_p42.png"
+  },
+  {
+    "physical_page": 43,
+    "pdf_index_zero_based": 42,
+    "printed_page": 43,
+    "detected_section": "Electrical Schematic (013000-013999) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p043_printed_p43.png"
+  },
+  {
+    "physical_page": 44,
+    "pdf_index_zero_based": 43,
+    "printed_page": 44,
+    "detected_section": "Electrical Schematic (013000-013999) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p044_printed_p44.png"
+  },
+  {
+    "physical_page": 45,
+    "pdf_index_zero_based": 44,
+    "printed_page": 45,
+    "detected_section": "General Information",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p045_printed_p45.png"
+  },
+  {
+    "physical_page": 46,
+    "pdf_index_zero_based": 45,
+    "printed_page": 46,
+    "detected_section": "Electrical Schematic (014000- ) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p046_printed_p46.png"
+  },
+  {
+    "physical_page": 47,
+    "pdf_index_zero_based": 46,
+    "printed_page": 47,
+    "detected_section": "Electrical Schematic (014000- ) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p047_printed_p47.png"
+  },
+  {
+    "physical_page": 48,
+    "pdf_index_zero_based": 47,
+    "printed_page": 48,
+    "detected_section": "Electrical Schematic (014000- ) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p048_printed_p48.png"
+  },
+  {
+    "physical_page": 49,
+    "pdf_index_zero_based": 48,
+    "printed_page": 49,
+    "detected_section": "Electrical Schematic (014000- ) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p049_printed_p49.png"
+  },
+  {
+    "physical_page": 50,
+    "pdf_index_zero_based": 49,
+    "printed_page": 50,
+    "detected_section": "Electrical Schematic (014000- ) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p050_printed_p50.png"
+  },
+  {
+    "physical_page": 51,
+    "pdf_index_zero_based": 50,
+    "printed_page": 51,
+    "detected_section": "Electrical Schematic (014000- ) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p051_printed_p51.png"
+  },
+  {
+    "physical_page": 52,
+    "pdf_index_zero_based": 51,
+    "printed_page": 52,
+    "detected_section": "Electrical Schematic (014000- ) -",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p052_printed_p52.png"
+  },
+  {
+    "physical_page": 53,
+    "pdf_index_zero_based": 52,
+    "printed_page": 53,
+    "detected_section": "Electrical Schematic Symbols",
+    "knowledge_unit": "schematics",
+    "page_render_path": "page_renders/phys_p053_printed_p53.png"
+  },
+  {
+    "physical_page": 54,
+    "pdf_index_zero_based": 53,
+    "printed_page": 54,
+    "detected_section": "Sae (Standard)",
+    "knowledge_unit": "specifications",
+    "page_render_path": "page_renders/phys_p054_printed_p54.png"
+  },
+  {
+    "physical_page": 55,
+    "pdf_index_zero_based": 54,
+    "printed_page": 55,
+    "detected_section": "Capabilities",
+    "knowledge_unit": "specifications",
+    "page_render_path": "page_renders/phys_p055_printed_p55.png"
+  },
+  {
+    "physical_page": 56,
+    "pdf_index_zero_based": 55,
+    "printed_page": 56,
+    "detected_section": "General Information",
+    "knowledge_unit": "specifications",
+    "page_render_path": "page_renders/phys_p056_printed_p56.png"
+  },
+  {
+    "physical_page": 57,
+    "pdf_index_zero_based": 56,
+    "printed_page": 57,
+    "detected_section": "Power Type",
+    "knowledge_unit": "specifications",
+    "page_render_path": "page_renders/phys_p057_printed_p57.png"
+  },
+  {
+    "physical_page": 58,
+    "pdf_index_zero_based": 57,
+    "printed_page": 58,
+    "detected_section": "6\u00121\u0003\u0013\u0013\u0013\u0013\u0013\u0013\u0010\u0013\u0014\u0015",
+    "knowledge_unit": "specifications",
+    "page_render_path": "page_renders/phys_p058_printed_p58.png"
+  },
+  {
+    "physical_page": 59,
+    "pdf_index_zero_based": 58,
+    "printed_page": 110,
+    "detected_section": "Pro-Panel Supervisor Controls",
+    "knowledge_unit": "supervisor_controls",
+    "page_render_path": "page_renders/phys_p059_printed_p110.png"
+  },
+  {
+    "physical_page": 60,
+    "pdf_index_zero_based": 59,
+    "printed_page": 111,
+    "detected_section": "Entering The Supervisor Mode",
+    "knowledge_unit": "supervisor_controls",
+    "page_render_path": "page_renders/phys_p060_printed_p111.png"
+  },
+  {
+    "physical_page": 61,
+    "pdf_index_zero_based": 60,
+    "printed_page": 112,
+    "detected_section": "Icons",
+    "knowledge_unit": "supervisor_controls",
+    "page_render_path": "page_renders/phys_p061_printed_p112.png"
+  },
+  {
+    "physical_page": 62,
+    "pdf_index_zero_based": 61,
+    "printed_page": 113,
+    "detected_section": "Entering The Supervisor Mode.",
+    "knowledge_unit": "supervisor_controls",
+    "page_render_path": "page_renders/phys_p062_printed_p113.png"
+  },
+  {
+    "physical_page": 63,
+    "pdf_index_zero_based": 62,
+    "printed_page": 114,
+    "detected_section": "Supervisor Controls",
+    "knowledge_unit": "supervisor_controls",
+    "page_render_path": "page_renders/phys_p063_printed_p114.png"
+  },
+  {
+    "physical_page": 64,
+    "pdf_index_zero_based": 63,
+    "printed_page": 115,
+    "detected_section": "Entering The Supervisor Mode.",
+    "knowledge_unit": "supervisor_controls",
+    "page_render_path": "page_renders/phys_p064_printed_p115.png"
+  },
+  {
+    "physical_page": 65,
+    "pdf_index_zero_based": 64,
+    "printed_page": 116,
+    "detected_section": "Entering The Supervisor Mode.",
+    "knowledge_unit": "supervisor_controls",
+    "page_render_path": "page_renders/phys_p065_printed_p116.png"
+  },
+  {
+    "physical_page": 66,
+    "pdf_index_zero_based": 65,
+    "printed_page": 117,
+    "detected_section": "Entering The Supervisor Mode.",
+    "knowledge_unit": "supervisor_controls",
+    "page_render_path": "page_renders/phys_p066_printed_p117.png"
+  },
+  {
+    "physical_page": 67,
+    "pdf_index_zero_based": 66,
+    "printed_page": 118,
+    "detected_section": "Entering The Supervisor Mode.",
+    "knowledge_unit": "supervisor_controls",
+    "page_render_path": "page_renders/phys_p067_printed_p118.png"
+  },
+  {
+    "physical_page": 68,
+    "pdf_index_zero_based": 67,
+    "printed_page": 119,
+    "detected_section": "Entering The Supervisor Mode.",
+    "knowledge_unit": "supervisor_controls",
+    "page_render_path": "page_renders/phys_p068_printed_p119.png"
+  },
+  {
+    "physical_page": 69,
+    "pdf_index_zero_based": 68,
+    "printed_page": 120,
+    "detected_section": "Checklist",
+    "knowledge_unit": "supervisor_controls",
+    "page_render_path": "page_renders/phys_p069_printed_p120.png"
+  },
+  {
+    "physical_page": 70,
+    "pdf_index_zero_based": 69,
+    "printed_page": 121,
+    "detected_section": "Entering The Supervisor Mode.",
+    "knowledge_unit": "supervisor_controls",
+    "page_render_path": "page_renders/phys_p070_printed_p121.png"
+  },
+  {
+    "physical_page": 71,
+    "pdf_index_zero_based": 70,
+    "printed_page": 122,
+    "detected_section": "Supervisor Controls",
+    "knowledge_unit": "supervisor_controls",
+    "page_render_path": "page_renders/phys_p071_printed_p122.png"
+  },
+  {
+    "physical_page": 72,
+    "pdf_index_zero_based": 71,
+    "printed_page": 123,
+    "detected_section": "Entering The Supervisor Mode.",
+    "knowledge_unit": "supervisor_controls",
+    "page_render_path": "page_renders/phys_p072_printed_p123.png"
+  },
+  {
+    "physical_page": 73,
+    "pdf_index_zero_based": 72,
+    "printed_page": 124,
+    "detected_section": "Entering The Supervisor Mode",
+    "knowledge_unit": "supervisor_controls",
+    "page_render_path": "page_renders/phys_p073_printed_p124.png"
+  },
+  {
+    "physical_page": 74,
+    "pdf_index_zero_based": 73,
+    "printed_page": 59,
+    "detected_section": "Maintenance",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p074_printed_p59.png"
+  },
+  {
+    "physical_page": 75,
+    "pdf_index_zero_based": 74,
+    "printed_page": 60,
+    "detected_section": "Maintenance Chart",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p075_printed_p60.png"
+  },
+  {
+    "physical_page": 76,
+    "pdf_index_zero_based": 75,
+    "printed_page": 61,
+    "detected_section": "Maintenance",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p076_printed_p61.png"
+  },
+  {
+    "physical_page": 77,
+    "pdf_index_zero_based": 76,
+    "printed_page": 62,
+    "detected_section": "Steering Gear Chain",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p077_printed_p62.png"
+  },
+  {
+    "physical_page": 78,
+    "pdf_index_zero_based": 77,
+    "printed_page": 63,
+    "detected_section": "High Pressure Washer Oil",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p078_printed_p63.png"
+  },
+  {
+    "physical_page": 79,
+    "pdf_index_zero_based": 78,
+    "printed_page": 64,
+    "detected_section": "Battery",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p079_printed_p64.png"
+  },
+  {
+    "physical_page": 80,
+    "pdf_index_zero_based": 79,
+    "printed_page": 65,
+    "detected_section": "Lithium-Ion Battery Pack",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p080_printed_p65.png"
+  },
+  {
+    "physical_page": 81,
+    "pdf_index_zero_based": 80,
+    "printed_page": 66,
+    "detected_section": "Charging The Battery",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p081_printed_p66.png"
+  },
+  {
+    "physical_page": 82,
+    "pdf_index_zero_based": 81,
+    "printed_page": 67,
+    "detected_section": "Charger",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p082_printed_p67.png"
+  },
+  {
+    "physical_page": 83,
+    "pdf_index_zero_based": 82,
+    "printed_page": 68,
+    "detected_section": "Maintenance",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p083_printed_p68.png"
+  },
+  {
+    "physical_page": 84,
+    "pdf_index_zero_based": 83,
+    "printed_page": 69,
+    "detected_section": "Charger",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p084_printed_p69.png"
+  },
+  {
+    "physical_page": 85,
+    "pdf_index_zero_based": 84,
+    "printed_page": 70,
+    "detected_section": "Maintenance",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p085_printed_p70.png"
+  },
+  {
+    "physical_page": 86,
+    "pdf_index_zero_based": 85,
+    "printed_page": 71,
+    "detected_section": "Opportunity Charging (Option)",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p086_printed_p71.png"
+  },
+  {
+    "physical_page": 87,
+    "pdf_index_zero_based": 86,
+    "printed_page": 72,
+    "detected_section": "Weekly Equalization Charge",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p087_printed_p72.png"
+  },
+  {
+    "physical_page": 88,
+    "pdf_index_zero_based": 87,
+    "printed_page": 73,
+    "detected_section": "Maintenance",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p088_printed_p73.png"
+  },
+  {
+    "physical_page": 89,
+    "pdf_index_zero_based": 88,
+    "printed_page": 74,
+    "detected_section": "Charging The Batteries.",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p089_printed_p74.png"
+  },
+  {
+    "physical_page": 90,
+    "pdf_index_zero_based": 89,
+    "printed_page": 75,
+    "detected_section": "Fuel Cell Battery (Option)",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p090_printed_p75.png"
+  },
+  {
+    "physical_page": 91,
+    "pdf_index_zero_based": 90,
+    "printed_page": 76,
+    "detected_section": "Circuit Breakers",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p091_printed_p76.png"
+  },
+  {
+    "physical_page": 92,
+    "pdf_index_zero_based": 91,
+    "printed_page": 77,
+    "detected_section": "100A",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p092_printed_p77.png"
+  },
+  {
+    "physical_page": 93,
+    "pdf_index_zero_based": 92,
+    "printed_page": 78,
+    "detected_section": "Disk Brushes And Pads",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p093_printed_p78.png"
+  },
+  {
+    "physical_page": 94,
+    "pdf_index_zero_based": 93,
+    "printed_page": 79,
+    "detected_section": "Replacing Disk Scrub Pads",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p094_printed_p79.png"
+  },
+  {
+    "physical_page": 95,
+    "pdf_index_zero_based": 94,
+    "printed_page": 80,
+    "detected_section": "Replacing Cylindrical Scrub Brushes",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p095_printed_p80.png"
+  },
+  {
+    "physical_page": 96,
+    "pdf_index_zero_based": 95,
+    "printed_page": 81,
+    "detected_section": "Maintenance",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p096_printed_p81.png"
+  },
+  {
+    "physical_page": 97,
+    "pdf_index_zero_based": 96,
+    "printed_page": 82,
+    "detected_section": "Replacing The Scrubbing Side Brush",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p097_printed_p82.png"
+  },
+  {
+    "physical_page": 98,
+    "pdf_index_zero_based": 97,
+    "printed_page": 83,
+    "detected_section": "Replacing The Sweeping Side Brushes",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p098_printed_p83.png"
+  },
+  {
+    "physical_page": 99,
+    "pdf_index_zero_based": 98,
+    "printed_page": 84,
+    "detected_section": "Replacing The Pre-Sweep Side Brushes",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p099_printed_p84.png"
+  },
+  {
+    "physical_page": 100,
+    "pdf_index_zero_based": 99,
+    "printed_page": 85,
+    "detected_section": "Brush",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p100_printed_p85.png"
+  },
+  {
+    "physical_page": 101,
+    "pdf_index_zero_based": 100,
+    "printed_page": 86,
+    "detected_section": "Maintenance",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p101_printed_p86.png"
+  },
+  {
+    "physical_page": 102,
+    "pdf_index_zero_based": 101,
+    "printed_page": 87,
+    "detected_section": "Squeegee Blades",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p102_printed_p87.png"
+  },
+  {
+    "physical_page": 103,
+    "pdf_index_zero_based": 102,
+    "printed_page": 88,
+    "detected_section": "Maintenance",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p103_printed_p88.png"
+  },
+  {
+    "physical_page": 104,
+    "pdf_index_zero_based": 103,
+    "printed_page": 89,
+    "detected_section": "Maintenance",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p104_printed_p89.png"
+  },
+  {
+    "physical_page": 105,
+    "pdf_index_zero_based": 104,
+    "printed_page": 90,
+    "detected_section": "Maintenance",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p105_printed_p90.png"
+  },
+  {
+    "physical_page": 106,
+    "pdf_index_zero_based": 105,
+    "printed_page": 91,
+    "detected_section": "Leveling The Rear Squeegee",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p106_printed_p91.png"
+  },
+  {
+    "physical_page": 107,
+    "pdf_index_zero_based": 106,
+    "printed_page": 92,
+    "detected_section": "Rear Squeegee.",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p107_printed_p92.png"
+  },
+  {
+    "physical_page": 108,
+    "pdf_index_zero_based": 107,
+    "printed_page": 93,
+    "detected_section": "Squeegee Blades",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p108_printed_p93.png"
+  },
+  {
+    "physical_page": 109,
+    "pdf_index_zero_based": 108,
+    "printed_page": 94,
+    "detected_section": "Squeegee Blades (Option)",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p109_printed_p94.png"
+  },
+  {
+    "physical_page": 110,
+    "pdf_index_zero_based": 109,
+    "printed_page": 95,
+    "detected_section": "Maintenance",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p110_printed_p95.png"
+  },
+  {
+    "physical_page": 111,
+    "pdf_index_zero_based": 110,
+    "printed_page": 96,
+    "detected_section": "Live Wand Vacuum Seals (Option)",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p111_printed_p96.png"
+  },
+  {
+    "physical_page": 112,
+    "pdf_index_zero_based": 111,
+    "printed_page": 97,
+    "detected_section": "Pre-Sweep Skirts (Option)",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p112_printed_p97.png"
+  },
+  {
+    "physical_page": 113,
+    "pdf_index_zero_based": 112,
+    "printed_page": 98,
+    "detected_section": "Brakes",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p113_printed_p98.png"
+  },
+  {
+    "physical_page": 114,
+    "pdf_index_zero_based": 113,
+    "printed_page": 99,
+    "detected_section": "Transporting The Machine",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p114_printed_p99.png"
+  },
+  {
+    "physical_page": 115,
+    "pdf_index_zero_based": 114,
+    "printed_page": 100,
+    "detected_section": "Maintenance",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p115_printed_p100.png"
+  },
+  {
+    "physical_page": 116,
+    "pdf_index_zero_based": 115,
+    "printed_page": 101,
+    "detected_section": "Machine Jacking",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p116_printed_p101.png"
+  },
+  {
+    "physical_page": 117,
+    "pdf_index_zero_based": 116,
+    "printed_page": 102,
+    "detected_section": "Maintenance",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p117_printed_p102.png"
+  },
+  {
+    "physical_page": 118,
+    "pdf_index_zero_based": 117,
+    "printed_page": 103,
+    "detected_section": "Maintenance",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p118_printed_p103.png"
+  },
+  {
+    "physical_page": 119,
+    "pdf_index_zero_based": 118,
+    "printed_page": 104,
+    "detected_section": "Storage Information",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p119_printed_p104.png"
+  },
+  {
+    "physical_page": 120,
+    "pdf_index_zero_based": 119,
+    "printed_page": 105,
+    "detected_section": "Maintenance",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p120_printed_p105.png"
+  },
+  {
+    "physical_page": 121,
+    "pdf_index_zero_based": 120,
+    "printed_page": 106,
+    "detected_section": "Draining And Cleaning The Solution",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p121_printed_p106.png"
+  },
+  {
+    "physical_page": 122,
+    "pdf_index_zero_based": 121,
+    "printed_page": 107,
+    "detected_section": "Maintenance",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p122_printed_p107.png"
+  },
+  {
+    "physical_page": 123,
+    "pdf_index_zero_based": 122,
+    "printed_page": 108,
+    "detected_section": "Maintenance",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p123_printed_p108.png"
+  },
+  {
+    "physical_page": 124,
+    "pdf_index_zero_based": 123,
+    "printed_page": 109,
+    "detected_section": "Maintenance",
+    "knowledge_unit": "maintenance",
+    "page_render_path": "page_renders/phys_p124_printed_p109.png"
+  },
+  {
+    "physical_page": 125,
+    "pdf_index_zero_based": 124,
+    "printed_page": 125,
+    "detected_section": "Troubleshooting Matrix",
+    "knowledge_unit": "troubleshooting_matrix",
+    "page_render_path": "page_renders/phys_p125_printed_p125.png"
+  },
+  {
+    "physical_page": 126,
+    "pdf_index_zero_based": 125,
+    "printed_page": 126,
+    "detected_section": "J4-10, J4-14",
+    "knowledge_unit": "troubleshooting_matrix",
+    "page_render_path": "page_renders/phys_p126_printed_p126.png"
+  },
+  {
+    "physical_page": 127,
+    "pdf_index_zero_based": 126,
+    "printed_page": 127,
+    "detected_section": "J4-17, Cb-6",
+    "knowledge_unit": "troubleshooting_matrix",
+    "page_render_path": "page_renders/phys_p127_printed_p127.png"
+  },
+  {
+    "physical_page": 128,
+    "pdf_index_zero_based": 127,
+    "printed_page": 128,
+    "detected_section": "Note: 45",
+    "knowledge_unit": "troubleshooting_matrix",
+    "page_render_path": "page_renders/phys_p128_printed_p128.png"
+  },
+  {
+    "physical_page": 129,
+    "pdf_index_zero_based": 128,
+    "printed_page": 129,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "troubleshooting_matrix",
+    "page_render_path": "page_renders/phys_p129_printed_p129.png"
+  },
+  {
+    "physical_page": 130,
+    "pdf_index_zero_based": 129,
+    "printed_page": 130,
+    "detected_section": "J1-6 ≈ 0.2-5 Vdc",
+    "knowledge_unit": "troubleshooting_matrix",
+    "page_render_path": "page_renders/phys_p130_printed_p130.png"
+  },
+  {
+    "physical_page": 131,
+    "pdf_index_zero_based": 130,
+    "printed_page": 131,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "troubleshooting_matrix",
+    "page_render_path": "page_renders/phys_p131_printed_p131.png"
+  },
+  {
+    "physical_page": 132,
+    "pdf_index_zero_based": 131,
+    "printed_page": 132,
+    "detected_section": "(S/N 000000-012999)",
+    "knowledge_unit": "troubleshooting_matrix",
+    "page_render_path": "page_renders/phys_p132_printed_p132.png"
+  },
+  {
+    "physical_page": 133,
+    "pdf_index_zero_based": 132,
+    "printed_page": 133,
+    "detected_section": "Standard Panel)",
+    "knowledge_unit": "fault_codes",
+    "page_render_path": "page_renders/phys_p133_printed_p133.png"
+  },
+  {
+    "physical_page": 134,
+    "pdf_index_zero_based": 133,
+    "printed_page": 134,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "fault_codes",
+    "page_render_path": "page_renders/phys_p134_printed_p134.png"
+  },
+  {
+    "physical_page": 135,
+    "pdf_index_zero_based": 134,
+    "printed_page": 135,
+    "detected_section": "Voltage_Loss",
+    "knowledge_unit": "fault_codes",
+    "page_render_path": "page_renders/phys_p135_printed_p135.png"
+  },
+  {
+    "physical_page": 136,
+    "pdf_index_zero_based": 135,
+    "printed_page": 136,
+    "detected_section": "Generic",
+    "knowledge_unit": "fault_codes",
+    "page_render_path": "page_renders/phys_p136_printed_p136.png"
+  },
+  {
+    "physical_page": 137,
+    "pdf_index_zero_based": 136,
+    "printed_page": 137,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "fault_codes",
+    "page_render_path": "page_renders/phys_p137_printed_p137.png"
+  },
+  {
+    "physical_page": 138,
+    "pdf_index_zero_based": 137,
+    "printed_page": 138,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "fault_codes",
+    "page_render_path": "page_renders/phys_p138_printed_p138.png"
+  },
+  {
+    "physical_page": 139,
+    "pdf_index_zero_based": 138,
+    "printed_page": 139,
+    "detected_section": "Ec-H2O Can",
+    "knowledge_unit": "fault_codes",
+    "page_render_path": "page_renders/phys_p139_printed_p139.png"
+  },
+  {
+    "physical_page": 140,
+    "pdf_index_zero_based": 139,
+    "printed_page": 140,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "fault_codes",
+    "page_render_path": "page_renders/phys_p140_printed_p140.png"
+  },
+  {
+    "physical_page": 141,
+    "pdf_index_zero_based": 140,
+    "printed_page": 141,
+    "detected_section": "Standard Panel)",
+    "knowledge_unit": "fault_codes",
+    "page_render_path": "page_renders/phys_p141_printed_p141.png"
+  },
+  {
+    "physical_page": 142,
+    "pdf_index_zero_based": 141,
+    "printed_page": 142,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "fault_codes",
+    "page_render_path": "page_renders/phys_p142_printed_p142.png"
+  },
+  {
+    "physical_page": 143,
+    "pdf_index_zero_based": 142,
+    "printed_page": 143,
+    "detected_section": "Standard Panel)",
+    "knowledge_unit": "fault_codes",
+    "page_render_path": "page_renders/phys_p143_printed_p143.png"
+  },
+  {
+    "physical_page": 144,
+    "pdf_index_zero_based": 143,
+    "printed_page": 144,
+    "detected_section": "Fault_Lpbms_",
+    "knowledge_unit": "fault_codes",
+    "page_render_path": "page_renders/phys_p144_printed_p144.png"
+  },
+  {
+    "physical_page": 145,
+    "pdf_index_zero_based": 144,
+    "printed_page": 145,
+    "detected_section": "Hwtv_Cvsens",
+    "knowledge_unit": "fault_codes",
+    "page_render_path": "page_renders/phys_p145_printed_p145.png"
+  },
+  {
+    "physical_page": 146,
+    "pdf_index_zero_based": 145,
+    "printed_page": 146,
+    "detected_section": "Prot_2",
+    "knowledge_unit": "fault_codes",
+    "page_render_path": "page_renders/phys_p146_printed_p146.png"
+  },
+  {
+    "physical_page": 147,
+    "pdf_index_zero_based": 146,
+    "printed_page": 147,
+    "detected_section": "Protection",
+    "knowledge_unit": "fault_codes",
+    "page_render_path": "page_renders/phys_p147_printed_p147.png"
+  },
+  {
+    "physical_page": 148,
+    "pdf_index_zero_based": 147,
+    "printed_page": 148,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "fault_codes",
+    "page_render_path": "page_renders/phys_p148_printed_p148.png"
+  },
+  {
+    "physical_page": 149,
+    "pdf_index_zero_based": 148,
+    "printed_page": 149,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "fault_codes",
+    "page_render_path": "page_renders/phys_p149_printed_p149.png"
+  },
+  {
+    "physical_page": 150,
+    "pdf_index_zero_based": 149,
+    "printed_page": 150,
+    "detected_section": "Self-Test Mode - Pro-Panel",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p150_printed_p150.png"
+  },
+  {
+    "physical_page": 151,
+    "pdf_index_zero_based": 150,
+    "printed_page": 151,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p151_printed_p151.png"
+  },
+  {
+    "physical_page": 152,
+    "pdf_index_zero_based": 151,
+    "printed_page": 152,
+    "detected_section": "Stp002",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p152_printed_p152.png"
+  },
+  {
+    "physical_page": 153,
+    "pdf_index_zero_based": 152,
+    "printed_page": 153,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p153_printed_p153.png"
+  },
+  {
+    "physical_page": 154,
+    "pdf_index_zero_based": 153,
+    "printed_page": 154,
+    "detected_section": "Configuration Mode - Pro-Panel",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p154_printed_p154.png"
+  },
+  {
+    "physical_page": 155,
+    "pdf_index_zero_based": 154,
+    "printed_page": 155,
+    "detected_section": "Description",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p155_printed_p155.png"
+  },
+  {
+    "physical_page": 156,
+    "pdf_index_zero_based": 155,
+    "printed_page": 156,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p156_printed_p156.png"
+  },
+  {
+    "physical_page": 157,
+    "pdf_index_zero_based": 156,
+    "printed_page": 157,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p157_printed_p157.png"
+  },
+  {
+    "physical_page": 158,
+    "pdf_index_zero_based": 157,
+    "printed_page": 158,
+    "detected_section": "Stp002",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p158_printed_p158.png"
+  },
+  {
+    "physical_page": 159,
+    "pdf_index_zero_based": 158,
+    "printed_page": 159,
+    "detected_section": "Description",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p159_printed_p159.png"
+  },
+  {
+    "physical_page": 160,
+    "pdf_index_zero_based": 159,
+    "printed_page": 160,
+    "detected_section": "Propel Diagnostic Mode - Pro-Panel",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p160_printed_p160.png"
+  },
+  {
+    "physical_page": 161,
+    "pdf_index_zero_based": 160,
+    "printed_page": 161,
+    "detected_section": "Pdm004",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p161_printed_p161.png"
+  },
+  {
+    "physical_page": 162,
+    "pdf_index_zero_based": 161,
+    "printed_page": 162,
+    "detected_section": "Stp002",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p162_printed_p162.png"
+  },
+  {
+    "physical_page": 163,
+    "pdf_index_zero_based": 162,
+    "printed_page": 163,
+    "detected_section": "Pdm004",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p163_printed_p163.png"
+  },
+  {
+    "physical_page": 164,
+    "pdf_index_zero_based": 163,
+    "printed_page": 164,
+    "detected_section": "Phase B",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p164_printed_p164.png"
+  },
+  {
+    "physical_page": 165,
+    "pdf_index_zero_based": 164,
+    "printed_page": 165,
+    "detected_section": "Set/Clear Conditions",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p165_printed_p165.png"
+  },
+  {
+    "physical_page": 166,
+    "pdf_index_zero_based": 165,
+    "printed_page": 166,
+    "detected_section": "Set/Clear Conditions",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p166_printed_p166.png"
+  },
+  {
+    "physical_page": 167,
+    "pdf_index_zero_based": 166,
+    "printed_page": 167,
+    "detected_section": "Set/Clear Conditions",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p167_printed_p167.png"
+  },
+  {
+    "physical_page": 168,
+    "pdf_index_zero_based": 167,
+    "printed_page": 168,
+    "detected_section": "Set/Clear Conditions",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p168_printed_p168.png"
+  },
+  {
+    "physical_page": 169,
+    "pdf_index_zero_based": 168,
+    "printed_page": 169,
+    "detected_section": "Set/Clear Conditions",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p169_printed_p169.png"
+  },
+  {
+    "physical_page": 170,
+    "pdf_index_zero_based": 169,
+    "printed_page": 170,
+    "detected_section": "Set/Clear Conditions",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p170_printed_p170.png"
+  },
+  {
+    "physical_page": 171,
+    "pdf_index_zero_based": 170,
+    "printed_page": 171,
+    "detected_section": "(Continued)",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p171_printed_p171.png"
+  },
+  {
+    "physical_page": 172,
+    "pdf_index_zero_based": 171,
+    "printed_page": 172,
+    "detected_section": "Set/Clear Conditions",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p172_printed_p172.png"
+  },
+  {
+    "physical_page": 173,
+    "pdf_index_zero_based": 172,
+    "printed_page": 173,
+    "detected_section": "T17 Controller Custom Faults",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p173_printed_p173.png"
+  },
+  {
+    "physical_page": 174,
+    "pdf_index_zero_based": 173,
+    "printed_page": 174,
+    "detected_section": "Input Display Mode - Pro-Panel",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p174_printed_p174.png"
+  },
+  {
+    "physical_page": 175,
+    "pdf_index_zero_based": 174,
+    "printed_page": 175,
+    "detected_section": "Message",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p175_printed_p175.png"
+  },
+  {
+    "physical_page": 176,
+    "pdf_index_zero_based": 175,
+    "printed_page": 176,
+    "detected_section": "Stp002",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p176_printed_p176.png"
+  },
+  {
+    "physical_page": 177,
+    "pdf_index_zero_based": 176,
+    "printed_page": 177,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p177_printed_p177.png"
+  },
+  {
+    "physical_page": 178,
+    "pdf_index_zero_based": 177,
+    "printed_page": 178,
+    "detected_section": "Manual Mode - Pro-Panel",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p178_printed_p178.png"
+  },
+  {
+    "physical_page": 179,
+    "pdf_index_zero_based": 178,
+    "printed_page": 179,
+    "detected_section": "Message",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p179_printed_p179.png"
+  },
+  {
+    "physical_page": 180,
+    "pdf_index_zero_based": 179,
+    "printed_page": 180,
+    "detected_section": "Stp002",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p180_printed_p180.png"
+  },
+  {
+    "physical_page": 181,
+    "pdf_index_zero_based": 180,
+    "printed_page": 181,
+    "detected_section": "Xxa Xx.Xrpm",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p181_printed_p181.png"
+  },
+  {
+    "physical_page": 182,
+    "pdf_index_zero_based": 181,
+    "printed_page": 182,
+    "detected_section": "Motors Mode - Pro-Panel",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p182_printed_p182.png"
+  },
+  {
+    "physical_page": 183,
+    "pdf_index_zero_based": 182,
+    "printed_page": 183,
+    "detected_section": "Message",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p183_printed_p183.png"
+  },
+  {
+    "physical_page": 184,
+    "pdf_index_zero_based": 183,
+    "printed_page": 184,
+    "detected_section": "Motors Mode",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p184_printed_p184.png"
+  },
+  {
+    "physical_page": 185,
+    "pdf_index_zero_based": 184,
+    "printed_page": 185,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p185_printed_p185.png"
+  },
+  {
+    "physical_page": 186,
+    "pdf_index_zero_based": 185,
+    "printed_page": 186,
+    "detected_section": "Membrane Test - Pro-Panel",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p186_printed_p186.png"
+  },
+  {
+    "physical_page": 187,
+    "pdf_index_zero_based": 186,
+    "printed_page": 187,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p187_printed_p187.png"
+  },
+  {
+    "physical_page": 188,
+    "pdf_index_zero_based": 187,
+    "printed_page": 188,
+    "detected_section": "Membrane Test",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p188_printed_p188.png"
+  },
+  {
+    "physical_page": 189,
+    "pdf_index_zero_based": 188,
+    "printed_page": 189,
+    "detected_section": "Power Steering Status Led (Option)",
+    "knowledge_unit": "service_modes",
+    "page_render_path": "page_renders/phys_p189_printed_p189.png"
+  },
+  {
+    "physical_page": 190,
+    "pdf_index_zero_based": 189,
+    "printed_page": 190,
+    "detected_section": "150A",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p190_printed_p190.png"
+  },
+  {
+    "physical_page": 191,
+    "pdf_index_zero_based": 190,
+    "printed_page": 191,
+    "detected_section": "Backup Alarm/Light Failed To Turn On",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p191_printed_p191.png"
+  },
+  {
+    "physical_page": 192,
+    "pdf_index_zero_based": 191,
+    "printed_page": 192,
+    "detected_section": "M1B Contacts",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p192_printed_p192.png"
+  },
+  {
+    "physical_page": 193,
+    "pdf_index_zero_based": 192,
+    "printed_page": 193,
+    "detected_section": "Lights Fail To Turn On",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p193_printed_p193.png"
+  },
+  {
+    "physical_page": 194,
+    "pdf_index_zero_based": 193,
+    "printed_page": 194,
+    "detected_section": "32/Brn",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p194_printed_p194.png"
+  },
+  {
+    "physical_page": 195,
+    "pdf_index_zero_based": 194,
+    "printed_page": 195,
+    "detected_section": "Main Scrub Brushes Fail To Turn On",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p195_printed_p195.png"
+  },
+  {
+    "physical_page": 196,
+    "pdf_index_zero_based": 195,
+    "printed_page": 196,
+    "detected_section": "32/Brn",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p196_printed_p196.png"
+  },
+  {
+    "physical_page": 197,
+    "pdf_index_zero_based": 196,
+    "printed_page": 197,
+    "detected_section": "Main Scrub Brushes Fail To Turn On",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p197_printed_p197.png"
+  },
+  {
+    "physical_page": 198,
+    "pdf_index_zero_based": 197,
+    "printed_page": 198,
+    "detected_section": "Can- J2-2",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p198_printed_p198.png"
+  },
+  {
+    "physical_page": 199,
+    "pdf_index_zero_based": 198,
+    "printed_page": 199,
+    "detected_section": "Side Scrub Brush Fails To Turn On/Lower",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p199_printed_p199.png"
+  },
+  {
+    "physical_page": 200,
+    "pdf_index_zero_based": 199,
+    "printed_page": 200,
+    "detected_section": "Can Gnd",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p200_printed_p200.png"
+  },
+  {
+    "physical_page": 201,
+    "pdf_index_zero_based": 200,
+    "printed_page": 201,
+    "detected_section": "Machine Fails To Power Up",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p201_printed_p201.png"
+  },
+  {
+    "physical_page": 202,
+    "pdf_index_zero_based": 201,
+    "printed_page": 202,
+    "detected_section": "Can Gnd",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p202_printed_p202.png"
+  },
+  {
+    "physical_page": 203,
+    "pdf_index_zero_based": 202,
+    "printed_page": 203,
+    "detected_section": "Machine Fails To Power Up",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p203_printed_p203.png"
+  },
+  {
+    "physical_page": 204,
+    "pdf_index_zero_based": 203,
+    "printed_page": 204,
+    "detected_section": "150A",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p204_printed_p204.png"
+  },
+  {
+    "physical_page": 205,
+    "pdf_index_zero_based": 204,
+    "printed_page": 205,
+    "detected_section": "Machine Fails To Propel",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p205_printed_p205.png"
+  },
+  {
+    "physical_page": 206,
+    "pdf_index_zero_based": 205,
+    "printed_page": 206,
+    "detected_section": "J6-18 Sqge Act 1",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p206_printed_p206.png"
+  },
+  {
+    "physical_page": 207,
+    "pdf_index_zero_based": 206,
+    "printed_page": 207,
+    "detected_section": "Squeegee Fails To Raise/Lower",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p207_printed_p207.png"
+  },
+  {
+    "physical_page": 208,
+    "pdf_index_zero_based": 207,
+    "printed_page": 208,
+    "detected_section": "Can(+) J1-1",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p208_printed_p208.png"
+  },
+  {
+    "physical_page": 209,
+    "pdf_index_zero_based": 208,
+    "printed_page": 209,
+    "detected_section": "Scrub Head Fails To Raise/Lower",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p209_printed_p209.png"
+  },
+  {
+    "physical_page": 210,
+    "pdf_index_zero_based": 209,
+    "printed_page": 210,
+    "detected_section": "Fuse 2",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p210_printed_p210.png"
+  },
+  {
+    "physical_page": 211,
+    "pdf_index_zero_based": 210,
+    "printed_page": 211,
+    "detected_section": "Scrub Head Fails To Raise/Lower",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p211_printed_p211.png"
+  },
+  {
+    "physical_page": 212,
+    "pdf_index_zero_based": 211,
+    "printed_page": 212,
+    "detected_section": "Side Sweep Brushes On (Option)",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p212_printed_p212.png"
+  },
+  {
+    "physical_page": 213,
+    "pdf_index_zero_based": 212,
+    "printed_page": 213,
+    "detected_section": "Side Sweep Brushes Fail To Turn On",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p213_printed_p213.png"
+  },
+  {
+    "physical_page": 214,
+    "pdf_index_zero_based": 213,
+    "printed_page": 214,
+    "detected_section": "(Option)",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p214_printed_p214.png"
+  },
+  {
+    "physical_page": 215,
+    "pdf_index_zero_based": 214,
+    "printed_page": 215,
+    "detected_section": "Lower",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p215_printed_p215.png"
+  },
+  {
+    "physical_page": 216,
+    "pdf_index_zero_based": 215,
+    "printed_page": 216,
+    "detected_section": "Side Sweep Brush(Es) Retract/Up, Off",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p216_printed_p216.png"
+  },
+  {
+    "physical_page": 217,
+    "pdf_index_zero_based": 216,
+    "printed_page": 217,
+    "detected_section": "Raise",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p217_printed_p217.png"
+  },
+  {
+    "physical_page": 218,
+    "pdf_index_zero_based": 217,
+    "printed_page": 218,
+    "detected_section": "16/Blu",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p218_printed_p218.png"
+  },
+  {
+    "physical_page": 219,
+    "pdf_index_zero_based": 218,
+    "printed_page": 219,
+    "detected_section": "Main Brush (Conventional)",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p219_printed_p219.png"
+  },
+  {
+    "physical_page": 220,
+    "pdf_index_zero_based": 219,
+    "printed_page": 220,
+    "detected_section": "2/Red-Tan",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p220_printed_p220.png"
+  },
+  {
+    "physical_page": 221,
+    "pdf_index_zero_based": 220,
+    "printed_page": 221,
+    "detected_section": "Main Brush (Conventional)",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p221_printed_p221.png"
+  },
+  {
+    "physical_page": 222,
+    "pdf_index_zero_based": 221,
+    "printed_page": 222,
+    "detected_section": "2/Red-Tan",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p222_printed_p222.png"
+  },
+  {
+    "physical_page": 223,
+    "pdf_index_zero_based": 222,
+    "printed_page": 223,
+    "detected_section": "Side Brush (Conventional)",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p223_printed_p223.png"
+  },
+  {
+    "physical_page": 224,
+    "pdf_index_zero_based": 223,
+    "printed_page": 224,
+    "detected_section": "2/Red-Tan",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p224_printed_p224.png"
+  },
+  {
+    "physical_page": 225,
+    "pdf_index_zero_based": 224,
+    "printed_page": 225,
+    "detected_section": "Side Brush (Conventional)",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p225_printed_p225.png"
+  },
+  {
+    "physical_page": 226,
+    "pdf_index_zero_based": 225,
+    "printed_page": 226,
+    "detected_section": "N.O.",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p226_printed_p226.png"
+  },
+  {
+    "physical_page": 227,
+    "pdf_index_zero_based": 226,
+    "printed_page": 227,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p227_printed_p227.png"
+  },
+  {
+    "physical_page": 228,
+    "pdf_index_zero_based": 227,
+    "printed_page": 228,
+    "detected_section": "8/Gry",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p228_printed_p228.png"
+  },
+  {
+    "physical_page": 229,
+    "pdf_index_zero_based": 228,
+    "printed_page": 229,
+    "detected_section": "To Turn On",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p229_printed_p229.png"
+  },
+  {
+    "physical_page": 230,
+    "pdf_index_zero_based": 229,
+    "printed_page": 230,
+    "detected_section": "16/Blu",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p230_printed_p230.png"
+  },
+  {
+    "physical_page": 231,
+    "pdf_index_zero_based": 230,
+    "printed_page": 231,
+    "detected_section": "To Turn On",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p231_printed_p231.png"
+  },
+  {
+    "physical_page": 232,
+    "pdf_index_zero_based": 231,
+    "printed_page": 232,
+    "detected_section": "Es Detergent Pump (S/N 000000-010999)",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p232_printed_p232.png"
+  },
+  {
+    "physical_page": 233,
+    "pdf_index_zero_based": 232,
+    "printed_page": 233,
+    "detected_section": "Es Detergent Pump Fails To Turn On",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p233_printed_p233.png"
+  },
+  {
+    "physical_page": 234,
+    "pdf_index_zero_based": 233,
+    "printed_page": 234,
+    "detected_section": "Es Detergent Pump (S/N 014000- )",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p234_printed_p234.png"
+  },
+  {
+    "physical_page": 235,
+    "pdf_index_zero_based": 234,
+    "printed_page": 235,
+    "detected_section": "Es Detergent Pump Fails To Turn On",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p235_printed_p235.png"
+  },
+  {
+    "physical_page": 236,
+    "pdf_index_zero_based": 235,
+    "printed_page": 236,
+    "detected_section": "J6-13 Es Pump (+)",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p236_printed_p236.png"
+  },
+  {
+    "physical_page": 237,
+    "pdf_index_zero_based": 236,
+    "printed_page": 237,
+    "detected_section": "Es Water Pump Fails To Turn On",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p237_printed_p237.png"
+  },
+  {
+    "physical_page": 238,
+    "pdf_index_zero_based": 237,
+    "printed_page": 238,
+    "detected_section": "63/Ora",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p238_printed_p238.png"
+  },
+  {
+    "physical_page": 239,
+    "pdf_index_zero_based": 238,
+    "printed_page": 239,
+    "detected_section": "Spray Nozzle Fails To Turn On (Option)",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p239_printed_p239.png"
+  },
+  {
+    "physical_page": 240,
+    "pdf_index_zero_based": 239,
+    "printed_page": 240,
+    "detected_section": "Can (-) J3-2",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p240_printed_p240.png"
+  },
+  {
+    "physical_page": 241,
+    "pdf_index_zero_based": 240,
+    "printed_page": 241,
+    "detected_section": "Scrub Vacuum Fan(S) Fail(S) To Turn On",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p241_printed_p241.png"
+  },
+  {
+    "physical_page": 242,
+    "pdf_index_zero_based": 241,
+    "printed_page": 242,
+    "detected_section": "Can (-) J5-2",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p242_printed_p242.png"
+  },
+  {
+    "physical_page": 243,
+    "pdf_index_zero_based": 242,
+    "printed_page": 243,
+    "detected_section": "Sweep Vacuum Fan(S) Fail(S) To Turn On",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p243_printed_p243.png"
+  },
+  {
+    "physical_page": 244,
+    "pdf_index_zero_based": 243,
+    "printed_page": 244,
+    "detected_section": "Mtr30",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p244_printed_p244.png"
+  },
+  {
+    "physical_page": 245,
+    "pdf_index_zero_based": 244,
+    "printed_page": 245,
+    "detected_section": "Dry Vacuum Wand Fails To Turn On",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p245_printed_p245.png"
+  },
+  {
+    "physical_page": 246,
+    "pdf_index_zero_based": 245,
+    "printed_page": 246,
+    "detected_section": "2/Red-Tan",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p246_printed_p246.png"
+  },
+  {
+    "physical_page": 247,
+    "pdf_index_zero_based": 246,
+    "printed_page": 247,
+    "detected_section": "(Option)",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p247_printed_p247.png"
+  },
+  {
+    "physical_page": 248,
+    "pdf_index_zero_based": 247,
+    "printed_page": 248,
+    "detected_section": "Connector Fully Seated",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p248_printed_p248.png"
+  },
+  {
+    "physical_page": 249,
+    "pdf_index_zero_based": 248,
+    "printed_page": 249,
+    "detected_section": "Can -",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p249_printed_p249.png"
+  },
+  {
+    "physical_page": 250,
+    "pdf_index_zero_based": 249,
+    "printed_page": 250,
+    "detected_section": "Initial Can Troubleshooting",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p250_printed_p250.png"
+  },
+  {
+    "physical_page": 251,
+    "pdf_index_zero_based": 250,
+    "printed_page": 251,
+    "detected_section": "2.5A",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p251_printed_p251.png"
+  },
+  {
+    "physical_page": 252,
+    "pdf_index_zero_based": 251,
+    "printed_page": 252,
+    "detected_section": "Front",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p252_printed_p252.png"
+  },
+  {
+    "physical_page": 253,
+    "pdf_index_zero_based": 252,
+    "printed_page": 253,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p253_printed_p253.png"
+  },
+  {
+    "physical_page": 254,
+    "pdf_index_zero_based": 253,
+    "printed_page": 254,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p254_printed_p254.png"
+  },
+  {
+    "physical_page": 255,
+    "pdf_index_zero_based": 254,
+    "printed_page": 255,
+    "detected_section": "16/Blu",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p255_printed_p255.png"
+  },
+  {
+    "physical_page": 256,
+    "pdf_index_zero_based": 255,
+    "printed_page": 256,
+    "detected_section": "16/Blu",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p256_printed_p256.png"
+  },
+  {
+    "physical_page": 257,
+    "pdf_index_zero_based": 256,
+    "printed_page": 257,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p257_printed_p257.png"
+  },
+  {
+    "physical_page": 258,
+    "pdf_index_zero_based": 257,
+    "printed_page": 258,
+    "detected_section": "Front",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p258_printed_p258.png"
+  },
+  {
+    "physical_page": 259,
+    "pdf_index_zero_based": 258,
+    "printed_page": 259,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p259_printed_p259.png"
+  },
+  {
+    "physical_page": 260,
+    "pdf_index_zero_based": 259,
+    "printed_page": 260,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p260_printed_p260.png"
+  },
+  {
+    "physical_page": 261,
+    "pdf_index_zero_based": 260,
+    "printed_page": 261,
+    "detected_section": "Can (+) J3-1",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p261_printed_p261.png"
+  },
+  {
+    "physical_page": 262,
+    "pdf_index_zero_based": 261,
+    "printed_page": 262,
+    "detected_section": "Front",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p262_printed_p262.png"
+  },
+  {
+    "physical_page": 263,
+    "pdf_index_zero_based": 262,
+    "printed_page": 263,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p263_printed_p263.png"
+  },
+  {
+    "physical_page": 264,
+    "pdf_index_zero_based": 263,
+    "printed_page": 264,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p264_printed_p264.png"
+  },
+  {
+    "physical_page": 265,
+    "pdf_index_zero_based": 264,
+    "printed_page": 265,
+    "detected_section": "13/Blk",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p265_printed_p265.png"
+  },
+  {
+    "physical_page": 266,
+    "pdf_index_zero_based": 265,
+    "printed_page": 266,
+    "detected_section": "Front",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p266_printed_p266.png"
+  },
+  {
+    "physical_page": 267,
+    "pdf_index_zero_based": 266,
+    "printed_page": 267,
+    "detected_section": "Front",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p267_printed_p267.png"
+  },
+  {
+    "physical_page": 268,
+    "pdf_index_zero_based": 267,
+    "printed_page": 268,
+    "detected_section": "2.5A",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p268_printed_p268.png"
+  },
+  {
+    "physical_page": 269,
+    "pdf_index_zero_based": 268,
+    "printed_page": 269,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p269_printed_p269.png"
+  },
+  {
+    "physical_page": 270,
+    "pdf_index_zero_based": 269,
+    "printed_page": 270,
+    "detected_section": "Front",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p270_printed_p270.png"
+  },
+  {
+    "physical_page": 271,
+    "pdf_index_zero_based": 270,
+    "printed_page": 271,
+    "detected_section": "Controller Diagnostic Led Operation",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p271_printed_p271.png"
+  },
+  {
+    "physical_page": 272,
+    "pdf_index_zero_based": 271,
+    "printed_page": 272,
+    "detected_section": "Troubleshooting The Standard Pod",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p272_printed_p272.png"
+  },
+  {
+    "physical_page": 273,
+    "pdf_index_zero_based": 272,
+    "printed_page": 273,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p273_printed_p273.png"
+  },
+  {
+    "physical_page": 274,
+    "pdf_index_zero_based": 273,
+    "printed_page": 274,
+    "detected_section": "Troubleshooting The Pro-Panel Pod",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p274_printed_p274.png"
+  },
+  {
+    "physical_page": 275,
+    "pdf_index_zero_based": 274,
+    "printed_page": 275,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p275_printed_p275.png"
+  },
+  {
+    "physical_page": 276,
+    "pdf_index_zero_based": 275,
+    "printed_page": 276,
+    "detected_section": "Troubleshooting",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p276_printed_p276.png"
+  },
+  {
+    "physical_page": 277,
+    "pdf_index_zero_based": 276,
+    "printed_page": 277,
+    "detected_section": "Horn Does Not Sound",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p277_printed_p277.png"
+  },
+  {
+    "physical_page": 278,
+    "pdf_index_zero_based": 277,
+    "printed_page": 278,
+    "detected_section": "Pod Issue",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p278_printed_p278.png"
+  },
+  {
+    "physical_page": 279,
+    "pdf_index_zero_based": 278,
+    "printed_page": 279,
+    "detected_section": "Button) Pod Issue",
+    "knowledge_unit": "system_troubleshooting",
+    "page_render_path": "page_renders/phys_p279_printed_p279.png"
+  },
+  {
+    "physical_page": 280,
+    "pdf_index_zero_based": 279,
+    "printed_page": 280,
+    "detected_section": "Rlt002",
+    "knowledge_unit": "component_testing",
+    "page_render_path": "page_renders/phys_p280_printed_p280.png"
+  },
+  {
+    "physical_page": 281,
+    "pdf_index_zero_based": 280,
+    "printed_page": 281,
+    "detected_section": "Rlt003",
+    "knowledge_unit": "component_testing",
+    "page_render_path": "page_renders/phys_p281_printed_p281.png"
+  },
+  {
+    "physical_page": 282,
+    "pdf_index_zero_based": 281,
+    "printed_page": 282,
+    "detected_section": "37/Pur",
+    "knowledge_unit": "component_testing",
+    "page_render_path": "page_renders/phys_p282_printed_p282.png"
+  },
+  {
+    "physical_page": 283,
+    "pdf_index_zero_based": 282,
+    "printed_page": 283,
+    "detected_section": "5 Bars - Full",
+    "knowledge_unit": "component_testing",
+    "page_render_path": "page_renders/phys_p283_printed_p283.png"
+  },
+  {
+    "physical_page": 284,
+    "pdf_index_zero_based": 283,
+    "printed_page": 284,
+    "detected_section": "Pmt002",
+    "knowledge_unit": "component_testing",
+    "page_render_path": "page_renders/phys_p284_printed_p284.png"
+  },
+  {
+    "physical_page": 285,
+    "pdf_index_zero_based": 284,
+    "printed_page": 285,
+    "detected_section": "Pmt004",
+    "knowledge_unit": "component_testing",
+    "page_render_path": "page_renders/phys_p285_printed_p285.png"
+  },
+  {
+    "physical_page": 286,
+    "pdf_index_zero_based": 285,
+    "printed_page": 286,
+    "detected_section": "Pmt002",
+    "knowledge_unit": "component_testing",
+    "page_render_path": "page_renders/phys_p286_printed_p286.png"
+  },
+  {
+    "physical_page": 287,
+    "pdf_index_zero_based": 286,
+    "printed_page": 287,
+    "detected_section": "Pmt008",
+    "knowledge_unit": "component_testing",
+    "page_render_path": "page_renders/phys_p287_printed_p287.png"
+  },
+  {
+    "physical_page": 288,
+    "pdf_index_zero_based": 287,
+    "printed_page": 288,
+    "detected_section": "Tbs001",
+    "knowledge_unit": "component_testing",
+    "page_render_path": "page_renders/phys_p288_printed_p288.png"
+  },
+  {
+    "physical_page": 289,
+    "pdf_index_zero_based": 288,
+    "printed_page": 289,
+    "detected_section": "Tbs003",
+    "knowledge_unit": "component_testing",
+    "page_render_path": "page_renders/phys_p289_printed_p289.png"
+  },
+  {
+    "physical_page": 290,
+    "pdf_index_zero_based": 289,
+    "printed_page": 290,
+    "detected_section": "Rsla001",
+    "knowledge_unit": "component_testing",
+    "page_render_path": "page_renders/phys_p290_printed_p290.png"
+  },
+  {
+    "physical_page": 291,
+    "pdf_index_zero_based": 290,
+    "printed_page": 291,
+    "detected_section": "Msla001",
+    "knowledge_unit": "component_testing",
+    "page_render_path": "page_renders/phys_p291_printed_p291.png"
+  },
+  {
+    "physical_page": 292,
+    "pdf_index_zero_based": 291,
+    "printed_page": 292,
+    "detected_section": "Rsla005",
+    "knowledge_unit": "component_testing",
+    "page_render_path": "page_renders/phys_p292_printed_p292.png"
+  },
+  {
+    "physical_page": 293,
+    "pdf_index_zero_based": 292,
+    "printed_page": 293,
+    "detected_section": "Vfm003",
+    "knowledge_unit": "component_testing",
+    "page_render_path": "page_renders/phys_p293_printed_p293.png"
+  },
+  {
+    "physical_page": 294,
+    "pdf_index_zero_based": 293,
+    "printed_page": 294,
+    "detected_section": "Sbm001",
+    "knowledge_unit": "component_testing",
+    "page_render_path": "page_renders/phys_p294_printed_p294.png"
+  },
+  {
+    "physical_page": 295,
+    "pdf_index_zero_based": 294,
+    "printed_page": 295,
+    "detected_section": "Ecp002",
+    "knowledge_unit": "component_testing",
+    "page_render_path": "page_renders/phys_p295_printed_p295.png"
+  },
+  {
+    "physical_page": 296,
+    "pdf_index_zero_based": 295,
+    "printed_page": 296,
+    "detected_section": "Ecp001",
+    "knowledge_unit": "component_testing",
+    "page_render_path": "page_renders/phys_p296_printed_p296.png"
+  },
+  {
+    "physical_page": 297,
+    "pdf_index_zero_based": 296,
+    "printed_page": 297,
+    "detected_section": "Device",
+    "knowledge_unit": "component_testing",
+    "page_render_path": "page_renders/phys_p297_printed_p297.png"
+  },
+  {
+    "physical_page": 298,
+    "pdf_index_zero_based": 297,
+    "printed_page": 298,
+    "detected_section": "Service Diagnostics Tool",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p298_printed_p298.png"
+  },
+  {
+    "physical_page": 299,
+    "pdf_index_zero_based": 298,
+    "printed_page": 299,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p299_printed_p299.png"
+  },
+  {
+    "physical_page": 300,
+    "pdf_index_zero_based": 299,
+    "printed_page": 300,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p300_printed_p300.png"
+  },
+  {
+    "physical_page": 301,
+    "pdf_index_zero_based": 300,
+    "printed_page": 301,
+    "detected_section": "Updating The Machine Firmware",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p301_printed_p301.png"
+  },
+  {
+    "physical_page": 302,
+    "pdf_index_zero_based": 301,
+    "printed_page": 302,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p302_printed_p302.png"
+  },
+  {
+    "physical_page": 303,
+    "pdf_index_zero_based": 302,
+    "printed_page": 303,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p303_printed_p303.png"
+  },
+  {
+    "physical_page": 304,
+    "pdf_index_zero_based": 303,
+    "printed_page": 304,
+    "detected_section": "Hardware/Option Installation",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p304_printed_p304.png"
+  },
+  {
+    "physical_page": 305,
+    "pdf_index_zero_based": 304,
+    "printed_page": 305,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p305_printed_p305.png"
+  },
+  {
+    "physical_page": 306,
+    "pdf_index_zero_based": 305,
+    "printed_page": 306,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p306_printed_p306.png"
+  },
+  {
+    "physical_page": 307,
+    "pdf_index_zero_based": 306,
+    "printed_page": 307,
+    "detected_section": "Personnel Only)",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p307_printed_p307.png"
+  },
+  {
+    "physical_page": 308,
+    "pdf_index_zero_based": 307,
+    "printed_page": 308,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p308_printed_p308.png"
+  },
+  {
+    "physical_page": 309,
+    "pdf_index_zero_based": 308,
+    "printed_page": 309,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p309_printed_p309.png"
+  },
+  {
+    "physical_page": 310,
+    "pdf_index_zero_based": 309,
+    "printed_page": 310,
+    "detected_section": "36 Vdc",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p310_printed_p310.png"
+  },
+  {
+    "physical_page": 311,
+    "pdf_index_zero_based": 310,
+    "printed_page": 311,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p311_printed_p311.png"
+  },
+  {
+    "physical_page": 312,
+    "pdf_index_zero_based": 311,
+    "printed_page": 312,
+    "detected_section": "Rear Squeegee Linkage Rod Adjustment",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p312_printed_p312.png"
+  },
+  {
+    "physical_page": 313,
+    "pdf_index_zero_based": 312,
+    "printed_page": 313,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p313_printed_p313.png"
+  },
+  {
+    "physical_page": 314,
+    "pdf_index_zero_based": 313,
+    "printed_page": 314,
+    "detected_section": "Front",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p314_printed_p314.png"
+  },
+  {
+    "physical_page": 315,
+    "pdf_index_zero_based": 314,
+    "printed_page": 315,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p315_printed_p315.png"
+  },
+  {
+    "physical_page": 316,
+    "pdf_index_zero_based": 315,
+    "printed_page": 316,
+    "detected_section": "Removing/Installing The Recovery Tank",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p316_printed_p316.png"
+  },
+  {
+    "physical_page": 317,
+    "pdf_index_zero_based": 316,
+    "printed_page": 317,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p317_printed_p317.png"
+  },
+  {
+    "physical_page": 318,
+    "pdf_index_zero_based": 317,
+    "printed_page": 318,
+    "detected_section": "Front",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p318_printed_p318.png"
+  },
+  {
+    "physical_page": 319,
+    "pdf_index_zero_based": 318,
+    "printed_page": 319,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p319_printed_p319.png"
+  },
+  {
+    "physical_page": 320,
+    "pdf_index_zero_based": 319,
+    "printed_page": 320,
+    "detected_section": "Front",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p320_printed_p320.png"
+  },
+  {
+    "physical_page": 321,
+    "pdf_index_zero_based": 320,
+    "printed_page": 321,
+    "detected_section": "36 Vdc",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p321_printed_p321.png"
+  },
+  {
+    "physical_page": 322,
+    "pdf_index_zero_based": 321,
+    "printed_page": 322,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p322_printed_p322.png"
+  },
+  {
+    "physical_page": 323,
+    "pdf_index_zero_based": 322,
+    "printed_page": 323,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p323_printed_p323.png"
+  },
+  {
+    "physical_page": 324,
+    "pdf_index_zero_based": 323,
+    "printed_page": 324,
+    "detected_section": "Front",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p324_printed_p324.png"
+  },
+  {
+    "physical_page": 325,
+    "pdf_index_zero_based": 324,
+    "printed_page": 325,
+    "detected_section": "Front",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p325_printed_p325.png"
+  },
+  {
+    "physical_page": 326,
+    "pdf_index_zero_based": 325,
+    "printed_page": 326,
+    "detected_section": "Remove Scrub Cylindrical Brush",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p326_printed_p326.png"
+  },
+  {
+    "physical_page": 327,
+    "pdf_index_zero_based": 326,
+    "printed_page": 327,
+    "detected_section": "Motor(S)",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p327_printed_p327.png"
+  },
+  {
+    "physical_page": 328,
+    "pdf_index_zero_based": 327,
+    "printed_page": 328,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p328_printed_p328.png"
+  },
+  {
+    "physical_page": 329,
+    "pdf_index_zero_based": 328,
+    "printed_page": 329,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p329_printed_p329.png"
+  },
+  {
+    "physical_page": 330,
+    "pdf_index_zero_based": 329,
+    "printed_page": 330,
+    "detected_section": "Brush Pattern",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p330_printed_p330.png"
+  },
+  {
+    "physical_page": 331,
+    "pdf_index_zero_based": 330,
+    "printed_page": 331,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p331_printed_p331.png"
+  },
+  {
+    "physical_page": 332,
+    "pdf_index_zero_based": 331,
+    "printed_page": 332,
+    "detected_section": "36 Vdc",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p332_printed_p332.png"
+  },
+  {
+    "physical_page": 333,
+    "pdf_index_zero_based": 332,
+    "printed_page": 333,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p333_printed_p333.png"
+  },
+  {
+    "physical_page": 334,
+    "pdf_index_zero_based": 333,
+    "printed_page": 334,
+    "detected_section": "Assembly",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p334_printed_p334.png"
+  },
+  {
+    "physical_page": 335,
+    "pdf_index_zero_based": 334,
+    "printed_page": 335,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p335_printed_p335.png"
+  },
+  {
+    "physical_page": 336,
+    "pdf_index_zero_based": 335,
+    "printed_page": 336,
+    "detected_section": "36 Vdc",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p336_printed_p336.png"
+  },
+  {
+    "physical_page": 337,
+    "pdf_index_zero_based": 336,
+    "printed_page": 337,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p337_printed_p337.png"
+  },
+  {
+    "physical_page": 338,
+    "pdf_index_zero_based": 337,
+    "printed_page": 338,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p338_printed_p338.png"
+  },
+  {
+    "physical_page": 339,
+    "pdf_index_zero_based": 338,
+    "printed_page": 339,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p339_printed_p339.png"
+  },
+  {
+    "physical_page": 340,
+    "pdf_index_zero_based": 339,
+    "printed_page": 340,
+    "detected_section": "Front",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p340_printed_p340.png"
+  },
+  {
+    "physical_page": 341,
+    "pdf_index_zero_based": 340,
+    "printed_page": 341,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p341_printed_p341.png"
+  },
+  {
+    "physical_page": 342,
+    "pdf_index_zero_based": 341,
+    "printed_page": 342,
+    "detected_section": "Front",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p342_printed_p342.png"
+  },
+  {
+    "physical_page": 343,
+    "pdf_index_zero_based": 342,
+    "printed_page": 343,
+    "detected_section": "Standard Panel Pod",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p343_printed_p343.png"
+  },
+  {
+    "physical_page": 344,
+    "pdf_index_zero_based": 343,
+    "printed_page": 344,
+    "detected_section": "Front",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p344_printed_p344.png"
+  },
+  {
+    "physical_page": 345,
+    "pdf_index_zero_based": 344,
+    "printed_page": 345,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p345_printed_p345.png"
+  },
+  {
+    "physical_page": 346,
+    "pdf_index_zero_based": 345,
+    "printed_page": 346,
+    "detected_section": "Calibrating The Power Steering (Option)",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p346_printed_p346.png"
+  },
+  {
+    "physical_page": 347,
+    "pdf_index_zero_based": 346,
+    "printed_page": 347,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p347_printed_p347.png"
+  },
+  {
+    "physical_page": 348,
+    "pdf_index_zero_based": 347,
+    "printed_page": 348,
+    "detected_section": "Front",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p348_printed_p348.png"
+  },
+  {
+    "physical_page": 349,
+    "pdf_index_zero_based": 348,
+    "printed_page": 349,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p349_printed_p349.png"
+  },
+  {
+    "physical_page": 350,
+    "pdf_index_zero_based": 349,
+    "printed_page": 350,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p350_printed_p350.png"
+  },
+  {
+    "physical_page": 351,
+    "pdf_index_zero_based": 350,
+    "printed_page": 351,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p351_printed_p351.png"
+  },
+  {
+    "physical_page": 352,
+    "pdf_index_zero_based": 351,
+    "printed_page": 352,
+    "detected_section": "Front",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p352_printed_p352.png"
+  },
+  {
+    "physical_page": 353,
+    "pdf_index_zero_based": 352,
+    "printed_page": 353,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p353_printed_p353.png"
+  },
+  {
+    "physical_page": 354,
+    "pdf_index_zero_based": 353,
+    "printed_page": 354,
+    "detected_section": "Reconfiguring The Machine After New",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p354_printed_p354.png"
+  },
+  {
+    "physical_page": 355,
+    "pdf_index_zero_based": 354,
+    "printed_page": 355,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p355_printed_p355.png"
+  },
+  {
+    "physical_page": 356,
+    "pdf_index_zero_based": 355,
+    "printed_page": 356,
+    "detected_section": "Front",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p356_printed_p356.png"
+  },
+  {
+    "physical_page": 357,
+    "pdf_index_zero_based": 356,
+    "printed_page": 357,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p357_printed_p357.png"
+  },
+  {
+    "physical_page": 358,
+    "pdf_index_zero_based": 357,
+    "printed_page": 358,
+    "detected_section": "Reconfiguring The Machine After New",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p358_printed_p358.png"
+  },
+  {
+    "physical_page": 359,
+    "pdf_index_zero_based": 358,
+    "printed_page": 359,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p359_printed_p359.png"
+  },
+  {
+    "physical_page": 360,
+    "pdf_index_zero_based": 359,
+    "printed_page": 360,
+    "detected_section": "Front",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p360_printed_p360.png"
+  },
+  {
+    "physical_page": 361,
+    "pdf_index_zero_based": 360,
+    "printed_page": 361,
+    "detected_section": "Hardware/Option Installation.",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p361_printed_p361.png"
+  },
+  {
+    "physical_page": 362,
+    "pdf_index_zero_based": 361,
+    "printed_page": 362,
+    "detected_section": "36 Vdc",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p362_printed_p362.png"
+  },
+  {
+    "physical_page": 363,
+    "pdf_index_zero_based": 362,
+    "printed_page": 363,
+    "detected_section": "Front",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p363_printed_p363.png"
+  },
+  {
+    "physical_page": 364,
+    "pdf_index_zero_based": 363,
+    "printed_page": 364,
+    "detected_section": "Front",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p364_printed_p364.png"
+  },
+  {
+    "physical_page": 365,
+    "pdf_index_zero_based": 364,
+    "printed_page": 365,
+    "detected_section": "Front",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p365_printed_p365.png"
+  },
+  {
+    "physical_page": 366,
+    "pdf_index_zero_based": 365,
+    "printed_page": 366,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p366_printed_p366.png"
+  },
+  {
+    "physical_page": 367,
+    "pdf_index_zero_based": 366,
+    "printed_page": 367,
+    "detected_section": "Removing The Drive Wheel",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p367_printed_p367.png"
+  },
+  {
+    "physical_page": 368,
+    "pdf_index_zero_based": 367,
+    "printed_page": 368,
+    "detected_section": "Changing The Drive Wheel Assembly Oil",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p368_printed_p368.png"
+  },
+  {
+    "physical_page": 369,
+    "pdf_index_zero_based": 368,
+    "printed_page": 369,
+    "detected_section": "Installing Drive Wheel",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p369_printed_p369.png"
+  },
+  {
+    "physical_page": 370,
+    "pdf_index_zero_based": 369,
+    "printed_page": 370,
+    "detected_section": "Front",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p370_printed_p370.png"
+  },
+  {
+    "physical_page": 371,
+    "pdf_index_zero_based": 370,
+    "printed_page": 371,
+    "detected_section": "Service",
+    "knowledge_unit": "service_procedures",
+    "page_render_path": "page_renders/phys_p371_printed_p371.png"
+  },
+  {
+    "physical_page": 372,
+    "pdf_index_zero_based": 371,
+    "printed_page": 372,
+    "detected_section": "Front",
+    "knowledge_unit": "options_and_lithium_service",
+    "page_render_path": "page_renders/phys_p372_printed_p372.png"
+  },
+  {
+    "physical_page": 373,
+    "pdf_index_zero_based": 372,
+    "printed_page": 373,
+    "detected_section": "Drive Belt",
+    "knowledge_unit": "options_and_lithium_service",
+    "page_render_path": "page_renders/phys_p373_printed_p373.png"
+  },
+  {
+    "physical_page": 374,
+    "pdf_index_zero_based": 373,
+    "printed_page": 374,
+    "detected_section": "Replacing The Pre-Sweep Brush Drive",
+    "knowledge_unit": "options_and_lithium_service",
+    "page_render_path": "page_renders/phys_p374_printed_p374.png"
+  },
+  {
+    "physical_page": 375,
+    "pdf_index_zero_based": 374,
+    "printed_page": 375,
+    "detected_section": "Front",
+    "knowledge_unit": "options_and_lithium_service",
+    "page_render_path": "page_renders/phys_p375_printed_p375.png"
+  },
+  {
+    "physical_page": 376,
+    "pdf_index_zero_based": 375,
+    "printed_page": 376,
+    "detected_section": "36Vdc",
+    "knowledge_unit": "options_and_lithium_service",
+    "page_render_path": "page_renders/phys_p376_printed_p376.png"
+  },
+  {
+    "physical_page": 377,
+    "pdf_index_zero_based": 376,
+    "printed_page": 377,
+    "detected_section": "Service",
+    "knowledge_unit": "options_and_lithium_service",
+    "page_render_path": "page_renders/phys_p377_printed_p377.png"
+  },
+  {
+    "physical_page": 378,
+    "pdf_index_zero_based": 377,
+    "printed_page": 378,
+    "detected_section": "Removing/Installing The Pre-Sweep",
+    "knowledge_unit": "options_and_lithium_service",
+    "page_render_path": "page_renders/phys_p378_printed_p378.png"
+  },
+  {
+    "physical_page": 379,
+    "pdf_index_zero_based": 378,
+    "printed_page": 379,
+    "detected_section": "Front",
+    "knowledge_unit": "options_and_lithium_service",
+    "page_render_path": "page_renders/phys_p379_printed_p379.png"
+  },
+  {
+    "physical_page": 380,
+    "pdf_index_zero_based": 379,
+    "printed_page": 380,
+    "detected_section": "Pressure Washer Or Live Wand)",
+    "knowledge_unit": "options_and_lithium_service",
+    "page_render_path": "page_renders/phys_p380_printed_p380.png"
+  },
+  {
+    "physical_page": 381,
+    "pdf_index_zero_based": 380,
+    "printed_page": 381,
+    "detected_section": "Service",
+    "knowledge_unit": "options_and_lithium_service",
+    "page_render_path": "page_renders/phys_p381_printed_p381.png"
+  },
+  {
+    "physical_page": 382,
+    "pdf_index_zero_based": 381,
+    "printed_page": 382,
+    "detected_section": "System (Bms)",
+    "knowledge_unit": "options_and_lithium_service",
+    "page_render_path": "page_renders/phys_p382_printed_p382.png"
+  },
+  {
+    "physical_page": 383,
+    "pdf_index_zero_based": 382,
+    "printed_page": 383,
+    "detected_section": "Service",
+    "knowledge_unit": "options_and_lithium_service",
+    "page_render_path": "page_renders/phys_p383_printed_p383.png"
+  },
+  {
+    "physical_page": 384,
+    "pdf_index_zero_based": 383,
+    "printed_page": 384,
+    "detected_section": "Service",
+    "knowledge_unit": "options_and_lithium_service",
+    "page_render_path": "page_renders/phys_p384_printed_p384.png"
+  },
+  {
+    "physical_page": 385,
+    "pdf_index_zero_based": 384,
+    "printed_page": 385,
+    "detected_section": "Service",
+    "knowledge_unit": "options_and_lithium_service",
+    "page_render_path": "page_renders/phys_p385_printed_p385.png"
+  }
+]

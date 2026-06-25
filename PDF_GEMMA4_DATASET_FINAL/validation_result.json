@@ -1,0 +1,10 @@
+{
+  "validation_passed": true,
+  "error_count": 0,
+  "errors": [],
+  "train_count": 360,
+  "eval_count": 84,
+  "sample_type_count": 12,
+  "train_image_count": 55,
+  "eval_image_count": 15
+}
