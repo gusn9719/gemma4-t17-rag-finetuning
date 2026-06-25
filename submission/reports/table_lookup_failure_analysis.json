@@ -1,0 +1,476 @@
+{
+  "source": "submission/rag_results_nojudge_after_fix.json",
+  "failure_count": 6,
+  "failures": [
+    {
+      "id": "eval_000026",
+      "question": "What does circuit breaker CB1 protect?",
+      "gold_chunk_ids": [
+        "chunk_refined_002678"
+      ],
+      "gold_source_unit_ids": [
+        "p076_circuit_breaker_cb1"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_000475",
+        "chunk_001904",
+        "chunk_002018",
+        "chunk_000473",
+        "chunk_000474"
+      ],
+      "retrieved_source_unit_ids": [
+        "p076_phys091_u003",
+        "p259_phys259_u008",
+        "p277_phys277_u002",
+        "p076_phys091_u001",
+        "p076_phys091_u002"
+      ],
+      "extracted_cb_id": "CB1",
+      "corpus_cb_matches": [
+        {
+          "chunk_id": "chunk_000475",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p076_phys091_u003"
+          ],
+          "source_type": "text",
+          "source_group_id": "p076_circuit_breakers",
+          "section": "Circuit Breakers",
+          "text_preview": "Circuit Breakers: electrical components they protect. Circuit Breaker Rating Circuit Protected CB1 60A Water pickup modu"
+        },
+        {
+          "chunk_id": "chunk_001464",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p206_phys206_u001"
+          ],
+          "source_type": "troubleshooting_text",
+          "source_group_id": "p206_j6_18_sqge_act_1",
+          "section": "J6-18 Sqge Act 1",
+          "text_preview": "J6-18 Sqge Act 1: Battery Positive + Battery Negative - Combo Module (Water Pickup) Switched B+ From M1B Battery (-) MTR"
+        },
+        {
+          "chunk_id": "chunk_001773",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p240_phys240_u001"
+          ],
+          "source_type": "troubleshooting_text",
+          "source_group_id": "p240_can_j3_2",
+          "section": "Can (-) J3-2",
+          "text_preview": "Can (-) J3-2: Battery Positive + Battery Negative - Twisted Pair GRN YEL MTR MTR Combo Module (Water Pickup) Switched B+"
+        },
+        {
+          "chunk_id": "chunk_001863",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p250_phys250_u014"
+          ],
+          "source_type": "troubleshooting_text",
+          "source_group_id": "p250_initial_can_troubleshooting",
+          "section": "Initial Can Troubleshooting",
+          "text_preview": "Initial Can Troubleshooting: CB1 60A Water pickup module CB2 - Not used CB3 35A Side scrub brush module (Option) CB4"
+        },
+        {
+          "chunk_id": "chunk_001904",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p259_phys259_u008"
+          ],
+          "source_type": "troubleshooting_text",
+          "source_group_id": "p259_troubleshooting",
+          "section": "Troubleshooting",
+          "text_preview": "Troubleshooting: 8. Ensure wire connections at the 60-Amp circuit breaker circuit breaker (CB1) are secure and undamaged"
+        },
+        {
+          "chunk_id": "chunk_001915",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p261_phys261_u001"
+          ],
+          "source_type": "troubleshooting_text",
+          "source_group_id": "p261_can_j3_1",
+          "section": "Can (+) J3-1",
+          "text_preview": "Can (+) J3-1: Battery Positive + Battery Negative - Twisted Pair GRN YEL M17 Water Pick-Up Module Switched B+ From M1B B"
+        },
+        {
+          "chunk_id": "chunk_refined_002678",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p076_circuit_breaker_cb1"
+          ],
+          "source_type": "table_row",
+          "source_group_id": "p076_circuit_breakers_table",
+          "section": "Maintenance / Circuit Breakers, Fuses, and Relays",
+          "text_preview": "CB1 | 60A | Water pickup module"
+        },
+        {
+          "chunk_id": "chunk_refined_002679",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p076_circuit_breaker_cb10"
+          ],
+          "source_type": "table_row",
+          "source_group_id": "p076_circuit_breakers_table",
+          "section": "Maintenance / Circuit Breakers, Fuses, and Relays",
+          "text_preview": "CB10 | 15A | Spray nozzle (Option) / high pressure washer (Option)"
+        },
+        {
+          "chunk_id": "chunk_refined_002680",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p076_circuit_breaker_cb11"
+          ],
+          "source_type": "table_row",
+          "source_group_id": "p076_circuit_breakers_table",
+          "section": "Maintenance / Circuit Breakers, Fuses, and Relays",
+          "text_preview": "CB11 | 15A | Lights (Option)"
+        },
+        {
+          "chunk_id": "chunk_refined_002681",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p076_circuit_breaker_cb12"
+          ],
+          "source_type": "table_row",
+          "source_group_id": "p076_circuit_breakers_table",
+          "section": "Maintenance / Circuit Breakers, Fuses, and Relays",
+          "text_preview": "CB12 | 2.5A | Headlights / taillights"
+        }
+      ]
+    },
+    {
+      "id": "eval_000028",
+      "question": "What does circuit breaker CB3A protect?",
+      "gold_chunk_ids": [
+        "chunk_refined_002687"
+      ],
+      "gold_source_unit_ids": [
+        "p076_circuit_breaker_cb3a"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_000475",
+        "chunk_002018",
+        "chunk_001904",
+        "chunk_000473",
+        "chunk_002023"
+      ],
+      "retrieved_source_unit_ids": [
+        "p076_phys091_u003",
+        "p277_phys277_u002",
+        "p259_phys259_u008",
+        "p076_phys091_u001",
+        "p277_phys277_u007"
+      ],
+      "extracted_cb_id": "CB3A",
+      "corpus_cb_matches": [
+        {
+          "chunk_id": "chunk_000475",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p076_phys091_u003"
+          ],
+          "source_type": "text",
+          "source_group_id": "p076_circuit_breakers",
+          "section": "Circuit Breakers",
+          "text_preview": "Circuit Breakers: electrical components they protect. Circuit Breaker Rating Circuit Protected CB1 60A Water pickup modu"
+        },
+        {
+          "chunk_id": "chunk_refined_002687",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p076_circuit_breaker_cb3a"
+          ],
+          "source_type": "table_row",
+          "source_group_id": "p076_circuit_breakers_table",
+          "section": "Maintenance / Circuit Breakers, Fuses, and Relays",
+          "text_preview": "CB3A | 20A | Side brush sweep module (Option)"
+        }
+      ]
+    },
+    {
+      "id": "eval_000029",
+      "question": "What does circuit breaker CB3B protect?",
+      "gold_chunk_ids": [
+        "chunk_refined_002688"
+      ],
+      "gold_source_unit_ids": [
+        "p076_circuit_breaker_cb3b"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_000475",
+        "chunk_002018",
+        "chunk_001904",
+        "chunk_002023",
+        "chunk_000473"
+      ],
+      "retrieved_source_unit_ids": [
+        "p076_phys091_u003",
+        "p277_phys277_u002",
+        "p259_phys259_u008",
+        "p277_phys277_u007",
+        "p076_phys091_u001"
+      ],
+      "extracted_cb_id": "CB3B",
+      "corpus_cb_matches": [
+        {
+          "chunk_id": "chunk_000475",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p076_phys091_u003"
+          ],
+          "source_type": "text",
+          "source_group_id": "p076_circuit_breakers",
+          "section": "Circuit Breakers",
+          "text_preview": "Circuit Breakers: electrical components they protect. Circuit Breaker Rating Circuit Protected CB1 60A Water pickup modu"
+        },
+        {
+          "chunk_id": "chunk_001414",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p198_phys198_u001"
+          ],
+          "source_type": "troubleshooting_text",
+          "source_group_id": "p198_can_j2_2",
+          "section": "Can- J2-2",
+          "text_preview": "Can- J2-2: Encoder MTR MTR Side Scrub Brush Actuator Extend Limit Sw. Retract Limit Sw. Side Scrub Module J5-1 B(+) CAN+"
+        },
+        {
+          "chunk_id": "chunk_001611",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p224_phys224_u001"
+          ],
+          "source_type": "troubleshooting_text",
+          "source_group_id": "p224_2_red_tan",
+          "section": "2/Red-Tan",
+          "text_preview": "2/Red-Tan: (CONVENTIONAL) (S/N 014000- ) Battery Positive + Battery Negative - Side Scrub Module J5-1 B(+) CAN+ J2-1 CAN"
+        },
+        {
+          "chunk_id": "chunk_refined_002688",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p076_circuit_breaker_cb3b"
+          ],
+          "source_type": "table_row",
+          "source_group_id": "p076_circuit_breakers_table",
+          "section": "Maintenance / Circuit Breakers, Fuses, and Relays",
+          "text_preview": "CB3B | 35A | Side scrub brush module (Option)"
+        }
+      ]
+    },
+    {
+      "id": "eval_000030",
+      "question": "What does circuit breaker CB4 protect?",
+      "gold_chunk_ids": [
+        "chunk_refined_002689"
+      ],
+      "gold_source_unit_ids": [
+        "p076_circuit_breaker_cb4"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_000475",
+        "chunk_002018",
+        "chunk_001904",
+        "chunk_002023",
+        "chunk_000474"
+      ],
+      "retrieved_source_unit_ids": [
+        "p076_phys091_u003",
+        "p277_phys277_u002",
+        "p259_phys259_u008",
+        "p277_phys277_u007",
+        "p076_phys091_u002"
+      ],
+      "extracted_cb_id": "CB4",
+      "corpus_cb_matches": [
+        {
+          "chunk_id": "chunk_000475",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p076_phys091_u003"
+          ],
+          "source_type": "text",
+          "source_group_id": "p076_circuit_breakers",
+          "section": "Circuit Breakers",
+          "text_preview": "Circuit Breakers: electrical components they protect. Circuit Breaker Rating Circuit Protected CB1 60A Water pickup modu"
+        },
+        {
+          "chunk_id": "chunk_001369",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p194_phys194_u002"
+          ],
+          "source_type": "troubleshooting_text",
+          "source_group_id": "p194_32_brn",
+          "section": "32/Brn",
+          "text_preview": "32/Brn: P2-1 (B-) Post CAN (-) J1-2 CAN + J1-1 CAN GND J1-3 CAN +12V J1-4 CB4"
+        },
+        {
+          "chunk_id": "chunk_001428",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p200_phys200_u001"
+          ],
+          "source_type": "troubleshooting_text",
+          "source_group_id": "p200_can_gnd",
+          "section": "Can Gnd",
+          "text_preview": "Can Gnd: POWER UP ON (S/N 000000-010999) + - E-Stop Switch CAN +12 V J1-4 J1-1 J1-2 J1-3 211/PNK YEL GRN 213/BLK-WHT CAN"
+        },
+        {
+          "chunk_id": "chunk_001437",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p202_phys202_u001"
+          ],
+          "source_type": "troubleshooting_text",
+          "source_group_id": "p202_can_gnd",
+          "section": "Can Gnd",
+          "text_preview": "Can Gnd: POWER UP ON (S/N 014000- ) + - E-Stop Switch CAN +12 V J1-4 J1-1 J1-2 J1-3 211/PNK YEL GRN 213/BLK-WHT CAN + CA"
+        },
+        {
+          "chunk_id": "chunk_001863",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p250_phys250_u014"
+          ],
+          "source_type": "troubleshooting_text",
+          "source_group_id": "p250_initial_can_troubleshooting",
+          "section": "Initial Can Troubleshooting",
+          "text_preview": "Initial Can Troubleshooting: CB1 60A Water pickup module CB2 - Not used CB3 35A Side scrub brush module (Option) CB4"
+        },
+        {
+          "chunk_id": "chunk_001887",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p255_phys255_u001"
+          ],
+          "source_type": "troubleshooting_text",
+          "source_group_id": "p255_16_blu",
+          "section": "16/Blu",
+          "text_preview": "16/Blu: + - M1A E-Stop Switch J1-4 CAN +12 V 211/PNK 213/BLK-WHT J1-3 CAN GND Instrument Panel Assembly CB4"
+        },
+        {
+          "chunk_id": "chunk_001891",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p256_phys256_u001"
+          ],
+          "source_type": "troubleshooting_text",
+          "source_group_id": "p256_16_blu",
+          "section": "16/Blu",
+          "text_preview": "16/Blu: + - M1A E-Stop Switch J1-4 CAN +12 V 211/PNK 213/BLK-WHT J1-3 CAN GND Instrument Panel Assembly CB4"
+        },
+        {
+          "chunk_id": "chunk_refined_002689",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p076_circuit_breaker_cb4"
+          ],
+          "source_type": "table_row",
+          "source_group_id": "p076_circuit_breakers_table",
+          "section": "Maintenance / Circuit Breakers, Fuses, and Relays",
+          "text_preview": "CB4 | 2.5A | Key switch"
+        }
+      ]
+    },
+    {
+      "id": "eval_000031",
+      "question": "What does circuit breaker CB5 protect?",
+      "gold_chunk_ids": [
+        "chunk_refined_002690"
+      ],
+      "gold_source_unit_ids": [
+        "p076_circuit_breaker_cb5"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_000475",
+        "chunk_001906",
+        "chunk_002023",
+        "chunk_002018",
+        "chunk_001904"
+      ],
+      "retrieved_source_unit_ids": [
+        "p076_phys091_u003",
+        "p260_phys260_u001",
+        "p277_phys277_u007",
+        "p277_phys277_u002",
+        "p259_phys259_u008"
+      ],
+      "extracted_cb_id": "CB5",
+      "corpus_cb_matches": [
+        {
+          "chunk_id": "chunk_001906",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p260_phys260_u001"
+          ],
+          "source_type": "troubleshooting_text",
+          "source_group_id": "p260_troubleshooting",
+          "section": "Troubleshooting",
+          "text_preview": "Troubleshooting: 10. Ensure wire connections at the 2.5-Amp circuit breaker (CB5) are secure and undamaged. Secure/ repa"
+        },
+        {
+          "chunk_id": "chunk_refined_002690",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p076_circuit_breaker_cb5"
+          ],
+          "source_type": "table_row",
+          "source_group_id": "p076_circuit_breakers_table",
+          "section": "Maintenance / Circuit Breakers, Fuses, and Relays",
+          "text_preview": "CB5 | 2.5A | Water pick up module"
+        }
+      ]
+    },
+    {
+      "id": "eval_000033",
+      "question": "What does circuit breaker CB7B protect?",
+      "gold_chunk_ids": [
+        "chunk_refined_002692"
+      ],
+      "gold_source_unit_ids": [
+        "p076_circuit_breaker_cb7b"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_000476",
+        "chunk_000475",
+        "chunk_002018",
+        "chunk_002023",
+        "chunk_001904"
+      ],
+      "retrieved_source_unit_ids": [
+        "p076_phys091_u004",
+        "p076_phys091_u003",
+        "p277_phys277_u002",
+        "p277_phys277_u007",
+        "p259_phys259_u008"
+      ],
+      "extracted_cb_id": "CB7B",
+      "corpus_cb_matches": [
+        {
+          "chunk_id": "chunk_000476",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p076_phys091_u004"
+          ],
+          "source_type": "procedure",
+          "source_group_id": "p076_circuit_breakers",
+          "section": "Circuit Breakers",
+          "text_preview": "Circuit Breakers: 2.5A Scrub module CB7A - Not Used CB7B"
+        },
+        {
+          "chunk_id": "chunk_refined_002692",
+          "source_unit_id": "",
+          "source_unit_ids": [
+            "p076_circuit_breaker_cb7b"
+          ],
+          "source_type": "table_row",
+          "source_group_id": "p076_circuit_breakers_table",
+          "section": "Maintenance / Circuit Breakers, Fuses, and Relays",
+          "text_preview": "CB7B | 2.5A | Pre-Sweep module (Option)"
+        }
+      ]
+    }
+  ]
+}

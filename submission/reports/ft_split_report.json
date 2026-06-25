@@ -1,0 +1,12 @@
+{
+  "source_file": "/workspace/PDF_GEMMA4_DATASET_FINAL/train_dataset.jsonl",
+  "total_count": 360,
+  "train_count": 288,
+  "val_count": 72,
+  "seed": 42,
+  "split_ratio": "80%/20%",
+  "eval_dataset_used_for_validation": false,
+  "train_output": "/workspace/working/train_ft.jsonl",
+  "val_output": "/workspace/working/val_ft.jsonl",
+  "created_at": "2026-06-24T12:12:00.566068"
+}

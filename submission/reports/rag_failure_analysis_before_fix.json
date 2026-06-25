@@ -1,0 +1,612 @@
+{
+  "source": "submission/rag_results.json",
+  "overall": {
+    "recall_at_5": 0.5893,
+    "recall_hits": 33,
+    "answerable_samples": 56,
+    "recall_fail_count": 23,
+    "avg_judge_score": 0.4,
+    "judge_fail_count": 36
+  },
+  "recall_fail_by_type": {
+    "table_lookup_qa": 6,
+    "visual_label_qa": 5,
+    "fault_code_qa": 4,
+    "procedure_qa": 3,
+    "service_mode_qa": 2,
+    "component_testing_qa": 2,
+    "multi_hop_qa": 1
+  },
+  "judge_fail_by_type": {
+    "procedure_qa": 7,
+    "visual_label_qa": 6,
+    "fault_code_qa": 5,
+    "table_lookup_qa": 4,
+    "unanswerable_qa": 4,
+    "service_mode_qa": 3,
+    "component_testing_qa": 3,
+    "specification_qa": 1,
+    "safety_qa": 1,
+    "maintenance_qa": 1,
+    "multi_hop_qa": 1
+  },
+  "recall_fail_details": [
+    {
+      "id": "eval_000004",
+      "sample_type": "visual_label_qa",
+      "question": "In the instruments and controls diagram, what does label D indicate?",
+      "gold_chunk_ids": [
+        "chunk_000029"
+      ],
+      "gold_source_unit_ids": [
+        "p017_p016_instruments_controls_diagram_label_d"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_000044",
+        "chunk_000037",
+        "chunk_000049",
+        "chunk_000026",
+        "chunk_000028"
+      ],
+      "retrieved_source_unit_ids": [
+        "p017_p016_instruments_controls_diagram_label_s",
+        "p017_p016_instruments_controls_diagram_label_l",
+        "p017_p016_instruments_controls_diagram_label_x",
+        "p017_p016_instruments_controls_diagram_label_a",
+        "p017_p016_instruments_controls_diagram_label_c"
+      ]
+    },
+    {
+      "id": "eval_000007",
+      "sample_type": "visual_label_qa",
+      "question": "In the instruments and controls diagram, what does label G indicate?",
+      "gold_chunk_ids": [
+        "chunk_000032"
+      ],
+      "gold_source_unit_ids": [
+        "p017_p016_instruments_controls_diagram_label_g"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_000037",
+        "chunk_000044",
+        "chunk_000028",
+        "chunk_000049",
+        "chunk_000026"
+      ],
+      "retrieved_source_unit_ids": [
+        "p017_p016_instruments_controls_diagram_label_l",
+        "p017_p016_instruments_controls_diagram_label_s",
+        "p017_p016_instruments_controls_diagram_label_c",
+        "p017_p016_instruments_controls_diagram_label_x",
+        "p017_p016_instruments_controls_diagram_label_a"
+      ]
+    },
+    {
+      "id": "eval_000008",
+      "sample_type": "visual_label_qa",
+      "question": "In the instruments and controls diagram, what does label H indicate?",
+      "gold_chunk_ids": [
+        "chunk_000033"
+      ],
+      "gold_source_unit_ids": [
+        "p017_p016_instruments_controls_diagram_label_h"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_000037",
+        "chunk_000044",
+        "chunk_000049",
+        "chunk_000048",
+        "chunk_000028"
+      ],
+      "retrieved_source_unit_ids": [
+        "p017_p016_instruments_controls_diagram_label_l",
+        "p017_p016_instruments_controls_diagram_label_s",
+        "p017_p016_instruments_controls_diagram_label_x",
+        "p017_p016_instruments_controls_diagram_label_w",
+        "p017_p016_instruments_controls_diagram_label_c"
+      ]
+    },
+    {
+      "id": "eval_000010",
+      "sample_type": "visual_label_qa",
+      "question": "In the instruments and controls diagram, what does label J indicate?",
+      "gold_chunk_ids": [
+        "chunk_000035"
+      ],
+      "gold_source_unit_ids": [
+        "p017_p016_instruments_controls_diagram_label_j"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_000049",
+        "chunk_000037",
+        "chunk_000036",
+        "chunk_000044",
+        "chunk_000048"
+      ],
+      "retrieved_source_unit_ids": [
+        "p017_p016_instruments_controls_diagram_label_x",
+        "p017_p016_instruments_controls_diagram_label_l",
+        "p017_p016_instruments_controls_diagram_label_k",
+        "p017_p016_instruments_controls_diagram_label_s",
+        "p017_p016_instruments_controls_diagram_label_w"
+      ]
+    },
+    {
+      "id": "eval_000013",
+      "sample_type": "visual_label_qa",
+      "question": "In the instruments and controls diagram, what does label M indicate?",
+      "gold_chunk_ids": [
+        "chunk_000038"
+      ],
+      "gold_source_unit_ids": [
+        "p017_p016_instruments_controls_diagram_label_m"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_000044",
+        "chunk_000037",
+        "chunk_000049",
+        "chunk_000028",
+        "chunk_000013"
+      ],
+      "retrieved_source_unit_ids": [
+        "p017_p016_instruments_controls_diagram_label_s",
+        "p017_p016_instruments_controls_diagram_label_l",
+        "p017_p016_instruments_controls_diagram_label_x",
+        "p017_p016_instruments_controls_diagram_label_c",
+        "p015_p014_machine_components_diagram_label_m"
+      ]
+    },
+    {
+      "id": "eval_000026",
+      "sample_type": "table_lookup_qa",
+      "question": "What does circuit breaker CB1 protect?",
+      "gold_chunk_ids": [
+        "chunk_refined_002678"
+      ],
+      "gold_source_unit_ids": [
+        "p076_circuit_breaker_cb1"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_000475",
+        "chunk_001865",
+        "chunk_001904",
+        "chunk_001949",
+        "chunk_000476"
+      ],
+      "retrieved_source_unit_ids": [
+        "p076_phys091_u003",
+        "p251_phys251_u001",
+        "p259_phys259_u008",
+        "p266_phys266_u008",
+        "p076_phys091_u004"
+      ]
+    },
+    {
+      "id": "eval_000028",
+      "sample_type": "table_lookup_qa",
+      "question": "What does circuit breaker CB3A protect?",
+      "gold_chunk_ids": [
+        "chunk_refined_002687"
+      ],
+      "gold_source_unit_ids": [
+        "p076_circuit_breaker_cb3a"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_000475",
+        "chunk_001865",
+        "chunk_001949",
+        "chunk_001927",
+        "chunk_000476"
+      ],
+      "retrieved_source_unit_ids": [
+        "p076_phys091_u003",
+        "p251_phys251_u001",
+        "p266_phys266_u008",
+        "p263_phys263_u008",
+        "p076_phys091_u004"
+      ]
+    },
+    {
+      "id": "eval_000029",
+      "sample_type": "table_lookup_qa",
+      "question": "What does circuit breaker CB3B protect?",
+      "gold_chunk_ids": [
+        "chunk_refined_002688"
+      ],
+      "gold_source_unit_ids": [
+        "p076_circuit_breaker_cb3b"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_000475",
+        "chunk_001865",
+        "chunk_000476",
+        "chunk_001949",
+        "chunk_001927"
+      ],
+      "retrieved_source_unit_ids": [
+        "p076_phys091_u003",
+        "p251_phys251_u001",
+        "p076_phys091_u004",
+        "p266_phys266_u008",
+        "p263_phys263_u008"
+      ]
+    },
+    {
+      "id": "eval_000030",
+      "sample_type": "table_lookup_qa",
+      "question": "What does circuit breaker CB4 protect?",
+      "gold_chunk_ids": [
+        "chunk_refined_002689"
+      ],
+      "gold_source_unit_ids": [
+        "p076_circuit_breaker_cb4"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_001865",
+        "chunk_000475",
+        "chunk_000476",
+        "chunk_001949",
+        "chunk_001904"
+      ],
+      "retrieved_source_unit_ids": [
+        "p251_phys251_u001",
+        "p076_phys091_u003",
+        "p076_phys091_u004",
+        "p266_phys266_u008",
+        "p259_phys259_u008"
+      ]
+    },
+    {
+      "id": "eval_000031",
+      "sample_type": "table_lookup_qa",
+      "question": "What does circuit breaker CB5 protect?",
+      "gold_chunk_ids": [
+        "chunk_refined_002690"
+      ],
+      "gold_source_unit_ids": [
+        "p076_circuit_breaker_cb5"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_001865",
+        "chunk_000475",
+        "chunk_001949",
+        "chunk_001906",
+        "chunk_000476"
+      ],
+      "retrieved_source_unit_ids": [
+        "p251_phys251_u001",
+        "p076_phys091_u003",
+        "p266_phys266_u008",
+        "p260_phys260_u001",
+        "p076_phys091_u004"
+      ]
+    },
+    {
+      "id": "eval_000033",
+      "sample_type": "table_lookup_qa",
+      "question": "What does circuit breaker CB7B protect?",
+      "gold_chunk_ids": [
+        "chunk_refined_002692"
+      ],
+      "gold_source_unit_ids": [
+        "p076_circuit_breaker_cb7b"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_000476",
+        "chunk_001865",
+        "chunk_000475",
+        "chunk_000477",
+        "chunk_001949"
+      ],
+      "retrieved_source_unit_ids": [
+        "p076_phys091_u004",
+        "p251_phys251_u001",
+        "p076_phys091_u003",
+        "p076_phys091_u005",
+        "p266_phys266_u008"
+      ]
+    },
+    {
+      "id": "eval_000050",
+      "sample_type": "procedure_qa",
+      "question": "In the Pro-Panel Supervisor Controls procedure, what is step 4?",
+      "gold_chunk_ids": [
+        "chunk_000284"
+      ],
+      "gold_source_unit_ids": [
+        "p110_phys059_u007"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_000286",
+        "chunk_000285",
+        "chunk_000278",
+        "chunk_000282",
+        "chunk_000283"
+      ],
+      "retrieved_source_unit_ids": [
+        "p110_phys059_u009",
+        "p110_phys059_u008",
+        "p110_phys059_u001",
+        "p110_phys059_u005",
+        "p110_phys059_u006"
+      ]
+    },
+    {
+      "id": "eval_000054",
+      "sample_type": "procedure_qa",
+      "question": "In the Entering The Supervisor Mode procedure, what is step 2?",
+      "gold_chunk_ids": [
+        "chunk_000288"
+      ],
+      "gold_source_unit_ids": [
+        "p111_phys060_u002"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_000338",
+        "chunk_000332",
+        "chunk_000360",
+        "chunk_000348",
+        "chunk_000324"
+      ],
+      "retrieved_source_unit_ids": [
+        "p119_phys068_u002",
+        "p118_phys067_u002",
+        "p123_phys072_u003",
+        "p121_phys070_u002",
+        "p117_phys066_u004"
+      ]
+    },
+    {
+      "id": "eval_000056",
+      "sample_type": "procedure_qa",
+      "question": "In the Adding/Editing Profiles procedure, what is step 1?",
+      "gold_chunk_ids": [
+        "chunk_000298"
+      ],
+      "gold_source_unit_ids": [
+        "p113_phys062_u001"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_000286",
+        "chunk_000300",
+        "chunk_000299",
+        "chunk_000303",
+        "chunk_001644"
+      ],
+      "retrieved_source_unit_ids": [
+        "p110_phys059_u009",
+        "p113_phys062_u003",
+        "p113_phys062_u002",
+        "p113_phys062_u006",
+        "p227_phys227_u006"
+      ]
+    },
+    {
+      "id": "eval_000059",
+      "sample_type": "service_mode_qa",
+      "question": "In Self-Test Mode - Pro-Panel, what is step 3?",
+      "gold_chunk_ids": [
+        "chunk_001034"
+      ],
+      "gold_source_unit_ids": [
+        "p150_phys150_u003"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_001039",
+        "chunk_001033",
+        "chunk_001040",
+        "chunk_001038",
+        "chunk_001650"
+      ],
+      "retrieved_source_unit_ids": [
+        "p150_phys150_u008",
+        "p150_phys150_u002",
+        "p150_phys150_u009",
+        "p150_phys150_u007",
+        "p227_phys227_u012"
+      ]
+    },
+    {
+      "id": "eval_000060",
+      "sample_type": "service_mode_qa",
+      "question": "In Self-Test Mode - Pro-Panel, what is step 4?",
+      "gold_chunk_ids": [
+        "chunk_001035"
+      ],
+      "gold_source_unit_ids": [
+        "p150_phys150_u004"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_001039",
+        "chunk_001033",
+        "chunk_001040",
+        "chunk_001650",
+        "chunk_001038"
+      ],
+      "retrieved_source_unit_ids": [
+        "p150_phys150_u008",
+        "p150_phys150_u002",
+        "p150_phys150_u009",
+        "p227_phys227_u012",
+        "p150_phys150_u007"
+      ]
+    },
+    {
+      "id": "eval_000065",
+      "sample_type": "component_testing_qa",
+      "question": "In See INPUT DISPLAY MODE, what is test step 3?",
+      "gold_chunk_ids": [
+        "chunk_002045"
+      ],
+      "gold_source_unit_ids": [
+        "p281_phys281_u001"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_002082",
+        "chunk_001039",
+        "chunk_001054",
+        "chunk_001033",
+        "chunk_001034"
+      ],
+      "retrieved_source_unit_ids": [
+        "p289_phys289_u002",
+        "p150_phys150_u008",
+        "p152_phys152_u004",
+        "p150_phys150_u002",
+        "p150_phys150_u003"
+      ]
+    },
+    {
+      "id": "eval_000066",
+      "sample_type": "component_testing_qa",
+      "question": "In Testing The Solution Tank Level Sensor, what is test step 2?",
+      "gold_chunk_ids": [
+        "chunk_002047"
+      ],
+      "gold_source_unit_ids": [
+        "p282_phys282_u002"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_002052",
+        "chunk_002049",
+        "chunk_002044",
+        "chunk_002043",
+        "chunk_002082"
+      ],
+      "retrieved_source_unit_ids": [
+        "p283_phys283_u002",
+        "p282_phys282_u004",
+        "p280_phys280_u003",
+        "p280_phys280_u002",
+        "p289_phys289_u002"
+      ]
+    },
+    {
+      "id": "eval_000069",
+      "sample_type": "fault_code_qa",
+      "question": "What does fault code 0xFF11 indicate?",
+      "gold_chunk_ids": [
+        "chunk_000754"
+      ],
+      "gold_source_unit_ids": [
+        "p133_phys133_u003"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_001016",
+        "chunk_000780",
+        "chunk_000752",
+        "chunk_000974",
+        "chunk_000756"
+      ],
+      "retrieved_source_unit_ids": [
+        "p147_phys147_u001",
+        "p134_phys134_u001",
+        "p133_phys133_u001",
+        "p144_phys144_u001",
+        "p133_phys133_u005"
+      ]
+    },
+    {
+      "id": "eval_000070",
+      "sample_type": "fault_code_qa",
+      "question": "What does fault code 0xFF12 indicate?",
+      "gold_chunk_ids": [
+        "chunk_000755"
+      ],
+      "gold_source_unit_ids": [
+        "p133_phys133_u004"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_001016",
+        "chunk_000780",
+        "chunk_000974",
+        "chunk_000752",
+        "chunk_000748"
+      ],
+      "retrieved_source_unit_ids": [
+        "p147_phys147_u001",
+        "p134_phys134_u001",
+        "p144_phys144_u001",
+        "p133_phys133_u001",
+        "p132_phys132_u003"
+      ]
+    },
+    {
+      "id": "eval_000072",
+      "sample_type": "fault_code_qa",
+      "question": "What does fault code 0xFF21 indicate?",
+      "gold_chunk_ids": [
+        "chunk_000762"
+      ],
+      "gold_source_unit_ids": [
+        "p133_phys133_u011"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_001016",
+        "chunk_000780",
+        "chunk_000756",
+        "chunk_000974",
+        "chunk_000768"
+      ],
+      "retrieved_source_unit_ids": [
+        "p147_phys147_u001",
+        "p134_phys134_u001",
+        "p133_phys133_u005",
+        "p144_phys144_u001",
+        "p133_phys133_u017"
+      ]
+    },
+    {
+      "id": "eval_000074",
+      "sample_type": "fault_code_qa",
+      "question": "What does fault code 0xFF23 indicate?",
+      "gold_chunk_ids": [
+        "chunk_000774"
+      ],
+      "gold_source_unit_ids": [
+        "p133_phys133_u023"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_000780",
+        "chunk_001016",
+        "chunk_000974",
+        "chunk_000805",
+        "chunk_000756"
+      ],
+      "retrieved_source_unit_ids": [
+        "p134_phys134_u001",
+        "p147_phys147_u001",
+        "p144_phys144_u001",
+        "p134_phys134_u026",
+        "p133_phys133_u005"
+      ]
+    },
+    {
+      "id": "eval_000078",
+      "sample_type": "multi_hop_qa",
+      "question": "For fault code 0x0701, what condition does it indicate and what remedy does the table give?",
+      "gold_chunk_ids": [
+        "chunk_000907",
+        "chunk_000908"
+      ],
+      "gold_source_unit_ids": [
+        "p138_phys138_u027",
+        "p138_phys138_u028"
+      ],
+      "retrieved_chunk_ids": [
+        "chunk_001016",
+        "chunk_000748",
+        "chunk_000974",
+        "chunk_000805",
+        "chunk_001004"
+      ],
+      "retrieved_source_unit_ids": [
+        "p147_phys147_u001",
+        "p132_phys132_u003",
+        "p144_phys144_u001",
+        "p134_phys134_u026",
+        "p146_phys146_u001"
+      ]
+    }
+  ]
+}

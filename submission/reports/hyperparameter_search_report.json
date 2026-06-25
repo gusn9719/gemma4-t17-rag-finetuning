@@ -1,0 +1,53 @@
+{
+  "configs_tested": [
+    {
+      "label": "pilot_a_lr2e4_r16",
+      "status": "ok",
+      "final_train_loss": 1.9747,
+      "eval_loss": 1.1173,
+      "loss_is_nan": false,
+      "adapter_saved": true,
+      "peak_gpu_memory_mb": 9714.1,
+      "learning_rate": 0.0002,
+      "lora_r": 16,
+      "lora_alpha": 32,
+      "gradient_accumulation_steps": 4
+    },
+    {
+      "label": "pilot_b_lr3e4_r16",
+      "status": "ok",
+      "final_train_loss": 1.7239,
+      "eval_loss": 1.0143,
+      "loss_is_nan": false,
+      "adapter_saved": true,
+      "peak_gpu_memory_mb": 9714.1,
+      "learning_rate": 0.0003,
+      "lora_r": 16,
+      "lora_alpha": 32,
+      "gradient_accumulation_steps": 4
+    },
+    {
+      "label": "pilot_c_lr2e4_r32",
+      "status": "ok",
+      "final_train_loss": 1.7216,
+      "eval_loss": 1.0325,
+      "loss_is_nan": false,
+      "adapter_saved": true,
+      "peak_gpu_memory_mb": 9980.2,
+      "learning_rate": 0.0002,
+      "lora_r": 32,
+      "lora_alpha": 64,
+      "gradient_accumulation_steps": 4
+    }
+  ],
+  "recommended_config": "pilot_b_lr3e4_r16",
+  "recommendation_reason": "eval_loss 최소: 1.0143 (lora_r=16, lr=0.0003)",
+  "final_training_suggestion": {
+    "learning_rate": 0.0003,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "gradient_accumulation_steps": 4
+  },
+  "gpu_warning": null
+}

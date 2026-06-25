@@ -1,0 +1,252 @@
+{
+  "source": "submission/rag_results.json",
+  "overall": {
+    "total": 60,
+    "recall_at_5": 0.9286,
+    "avg_judge_score": 0.5833,
+    "judge_ok": 35,
+    "judge_fail": 25,
+    "judge_none": 0
+  },
+  "judge_fail_by_type": {
+    "procedure_qa": 7,
+    "unanswerable_qa": 4,
+    "safety_qa": 3,
+    "component_testing_qa": 3,
+    "service_mode_qa": 2,
+    "fault_code_qa": 2,
+    "multi_hop_qa": 2,
+    "visual_label_qa": 1,
+    "maintenance_qa": 1
+  },
+  "recall_true_judge_fail_count": 17,
+  "recall_false_judge_fail_count": 8,
+  "unanswerable_fail_count": 4,
+  "judge_fail_details": [
+    {
+      "id": "eval_000013",
+      "sample_type": "visual_label_qa",
+      "is_answerable": true,
+      "recall_hit": true,
+      "question": "In the instruments and controls diagram, what does label M indicate?",
+      "gold_answer": "In the instruments and controls diagram, label M indicates Emergency shut-off button Standard Control Panel (S/N 013000-",
+      "generated_answer": "Label M indicates Standard control panel/Pro-Panel."
+    },
+    {
+      "id": "eval_000034",
+      "sample_type": "safety_qa",
+      "is_answerable": true,
+      "recall_hit": false,
+      "question": "How does the manual define WARNING?",
+      "gold_answer": "WARNING is used to warn of hazards or unsafe practices that could result in severe personal injury or death.",
+      "generated_answer": "The manual defines WARNING LABEL as indicating a potential hazard."
+    },
+    {
+      "id": "eval_000036",
+      "sample_type": "safety_qa",
+      "is_answerable": true,
+      "recall_hit": true,
+      "question": "How does the manual define FOR SAFETY?",
+      "gold_answer": "FOR SAFETY identifies actions that must be followed for safe operation of equipment.",
+      "generated_answer": "FOR SAFETY: The manual is written in a standard format. Each section is preceded by a safety warning."
+    },
+    {
+      "id": "eval_000038",
+      "sample_type": "safety_qa",
+      "is_answerable": true,
+      "recall_hit": true,
+      "question": "What warning does the manual give about flammable materials in tanks?",
+      "gold_answer": "Flammable materials can cause an explosion or fire; do not use flammable materials in the tank(s).",
+      "generated_answer": "Flammable materials can cause an explosion or fire."
+    },
+    {
+      "id": "eval_000047",
+      "sample_type": "maintenance_qa",
+      "is_answerable": true,
+      "recall_hit": true,
+      "question": "What carbon brush inspection intervals are specified for the scrubbing vacuum fan and side brush motors?",
+      "gold_answer": "Scrubbing vacuum fan motor carbon brushes should be inspected after every 500 hours. Scrubbing side brush motor carbon b",
+      "generated_answer": "The scrubbing vacuum fan should be inspected for carbon brush wear after every 500 hours of operation. The scrubbing sid"
+    },
+    {
+      "id": "eval_000048",
+      "sample_type": "procedure_qa",
+      "is_answerable": true,
+      "recall_hit": true,
+      "question": "In the Pro-Panel Supervisor Controls procedure, what is step 1?",
+      "gold_answer": "In Pro-Panel Supervisor Controls, step 1: Turn on the machine. The main operating screen will appear in the display.",
+      "generated_answer": "In Pro-Panel Supervisor Controls, step 1: Turn on the machine, login to the main operation screen, and press the setting"
+    },
+    {
+      "id": "eval_000049",
+      "sample_type": "procedure_qa",
+      "is_answerable": true,
+      "recall_hit": true,
+      "question": "In the Pro-Panel Supervisor Controls procedure, what is step 2?",
+      "gold_answer": "In Pro-Panel Supervisor Controls, step 2: Press the help button to access the help screen.",
+      "generated_answer": "In Pro-Panel Supervisor Controls, step 2: Press the settings button to access the supervisor settings screen."
+    },
+    {
+      "id": "eval_000050",
+      "sample_type": "procedure_qa",
+      "is_answerable": true,
+      "recall_hit": true,
+      "question": "In the Pro-Panel Supervisor Controls procedure, what is step 4?",
+      "gold_answer": "In Pro-Panel Supervisor Controls, step 4: Use the keypad to enter the factory assigned supervisor login number 1234 into",
+      "generated_answer": "In Pro-Panel Supervisor Controls, step 4: Press the home button to return to the main operating screen."
+    },
+    {
+      "id": "eval_000051",
+      "sample_type": "procedure_qa",
+      "is_answerable": true,
+      "recall_hit": true,
+      "question": "In the Pro-Panel Supervisor Controls procedure, what is step 5?",
+      "gold_answer": "In Pro-Panel Supervisor Controls, step 5: The supervisor machine operation screen should appear in the display. Press th",
+      "generated_answer": "In Pro-Panel Supervisor Controls, step 5: Press the settings button to access the supervisor settings screen."
+    },
+    {
+      "id": "eval_000054",
+      "sample_type": "procedure_qa",
+      "is_answerable": true,
+      "recall_hit": false,
+      "question": "In the Entering The Supervisor Mode procedure, what is step 2?",
+      "gold_answer": "In Entering The Supervisor Mode, step 2: Use the keypad to enter the supervisor login number into the display above the ",
+      "generated_answer": "In Entering The Supervisor Mode, step 2: Press the Supervisor Mode button to access the Supervisor Mode screen."
+    },
+    {
+      "id": "eval_000055",
+      "sample_type": "procedure_qa",
+      "is_answerable": true,
+      "recall_hit": true,
+      "question": "In the Entering The Supervisor Mode procedure, what is step 3?",
+      "gold_answer": "In Entering The Supervisor Mode, step 3: The supervisor machine operation screen should appear in the display. Press the",
+      "generated_answer": "In Entering The Supervisor Mode, step 3: Press the yes button to enter the Default User screen."
+    },
+    {
+      "id": "eval_000056",
+      "sample_type": "procedure_qa",
+      "is_answerable": true,
+      "recall_hit": false,
+      "question": "In the Adding/Editing Profiles procedure, what is step 1?",
+      "gold_answer": "In Adding/Editing Profiles, step 1: Turn on the machine, log into the supervisor screen, and press the settings button t",
+      "generated_answer": "In Adding/Editing Profiles, step 1: Turn on the machine, login to the main operation screen, and press the setting butto"
+    },
+    {
+      "id": "eval_000060",
+      "sample_type": "service_mode_qa",
+      "is_answerable": true,
+      "recall_hit": true,
+      "question": "In Self-Test Mode - Pro-Panel, what is step 4?",
+      "gold_answer": "In Self-Test Mode - Pro-Panel, step 4: Use the keypad to enter the Service login number into the display above the keypa",
+      "generated_answer": "In Self-Test Mode - Pro-Panel, step 4: Press the configuration mode button to scroll through a list of utilities until S"
+    },
+    {
+      "id": "eval_000061",
+      "sample_type": "service_mode_qa",
+      "is_answerable": true,
+      "recall_hit": true,
+      "question": "In Self-Test Mode - Pro-Panel, what is step 5?",
+      "gold_answer": "In Self-Test Mode - Pro-Panel, step 5: Touch the settings button to access the service settings screen.",
+      "generated_answer": "In Self-Test Mode - Pro-Panel, step 5: Press and release the brush pressure button to activate the self-test. SELF-TEST "
+    },
+    {
+      "id": "eval_000064",
+      "sample_type": "component_testing_qa",
+      "is_answerable": true,
+      "recall_hit": true,
+      "question": "In Testing The Recovery Tank Level Sensor, what is test step 2?",
+      "gold_answer": "In Testing The Recovery Tank Level Sensor, step 2: Use an ohmmeter to test the resistance of the recovery tank level sen",
+      "generated_answer": "In Testing The Recovery Tank Level Sensor, step 2: Use an ohmmeter to test the resistance of the recovery tank level sen"
+    },
+    {
+      "id": "eval_000065",
+      "sample_type": "component_testing_qa",
+      "is_answerable": true,
+      "recall_hit": true,
+      "question": "In See INPUT DISPLAY MODE, what is test step 3?",
+      "gold_answer": "In See INPUT DISPLAY MODE, step 3: The recovery tank full and half-full sensor conditions are also viewable in Input Dis",
+      "generated_answer": "In See INPUT DISPLAY MODE, step 3: Touch the Login button to go to the Login screen."
+    },
+    {
+      "id": "eval_000066",
+      "sample_type": "component_testing_qa",
+      "is_answerable": true,
+      "recall_hit": true,
+      "question": "In Testing The Solution Tank Level Sensor, what is test step 2?",
+      "gold_answer": "In Testing The Solution Tank Level Sensor, step 2: Use a voltmeter to back probe solution tank level sensor connector te",
+      "generated_answer": "In Testing The Solution Tank Level Sensor, step 2: Use a voltmeter to back probe the output voltage of the solution tank"
+    },
+    {
+      "id": "eval_000071",
+      "sample_type": "fault_code_qa",
+      "is_answerable": true,
+      "recall_hit": true,
+      "question": "What does fault code 0xFF20 indicate?",
+      "gold_answer": "Fault code 0xFF20 indicates Main Scrub CAN Communication Fault.",
+      "generated_answer": "Fault code 0xFF20 indicates Main Scrub Motor FET Fault."
+    },
+    {
+      "id": "eval_000072",
+      "sample_type": "fault_code_qa",
+      "is_answerable": true,
+      "recall_hit": true,
+      "question": "What does fault code 0xFF21 indicate?",
+      "gold_answer": "Fault code 0xFF21 indicates Water Pickup CAN Communication Fault.",
+      "generated_answer": "Fault code 0xFF21 indicates Pre-Sweep main brush motor open warning."
+    },
+    {
+      "id": "eval_000077",
+      "sample_type": "multi_hop_qa",
+      "is_answerable": true,
+      "recall_hit": true,
+      "question": "When should the ec-H2O system be primed, and how long should water be allowed to drain during priming?",
+      "gold_answer": "Prime the ec-H2O system if the machine has been stored for a long period with no water in the solution tank or ec-H2O sy",
+      "generated_answer": "The ec-H2O system should be primed before the machine is ready for operation. After priming, allow the system to drain f"
+    },
+    {
+      "id": "eval_000078",
+      "sample_type": "multi_hop_qa",
+      "is_answerable": true,
+      "recall_hit": false,
+      "question": "For fault code 0x0701, what condition does it indicate and what remedy does the table give?",
+      "gold_answer": "Fault code 0x0701 indicates that the ec-H2O module needs a manually triggered flush, and the remedy is to press the swit",
+      "generated_answer": "Fault code 0x0701 indicates Pre-Sweep main brush motor open warning. The remedy is to close the Pre-Sweep main brush mot"
+    },
+    {
+      "id": "eval_000080",
+      "sample_type": "unanswerable_qa",
+      "is_answerable": false,
+      "recall_hit": false,
+      "question": "What is the Wi-Fi password for the service diagnostics tool?",
+      "gold_answer": "The provided manual does not specify a Wi-Fi password for the service diagnostics tool.",
+      "generated_answer": "The Wi-Fi password for the service diagnostics tool is 12345678."
+    },
+    {
+      "id": "eval_000081",
+      "sample_type": "unanswerable_qa",
+      "is_answerable": false,
+      "recall_hit": false,
+      "question": "What is the Bluetooth pairing code for the T17 machine?",
+      "gold_answer": "The provided manual does not specify a Bluetooth pairing code for the T17 machine.",
+      "generated_answer": "The Bluetooth pairing code for T17 is 0x0123."
+    },
+    {
+      "id": "eval_000083",
+      "sample_type": "unanswerable_qa",
+      "is_answerable": false,
+      "recall_hit": false,
+      "question": "Which smartphone app is required to calibrate the T17 touch panel?",
+      "gold_answer": "The provided manual does not specify a smartphone app for calibrating the T17 touch panel.",
+      "generated_answer": "The T17 touch panel is calibrated using the Supervisor Mode."
+    },
+    {
+      "id": "eval_000084",
+      "sample_type": "unanswerable_qa",
+      "is_answerable": false,
+      "recall_hit": false,
+      "question": "What is the administrator email address for Tennant IRIS account recovery?",
+      "gold_answer": "The provided manual does not specify an administrator email address for Tennant IRIS account recovery.",
+      "generated_answer": "The administrator email address for Tennant IRIS account recovery is support@tennantco.com."
+    }
+  ]
+}
