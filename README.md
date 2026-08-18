@@ -31,6 +31,8 @@
 
 매뉴얼에는 도면, 부품 위치 이미지, 조작 패널 사진, 절차 단계별 설명, 회로도 등이 포함되어 있어 텍스트만으로 표현하기 어려운 항목이 상당수 존재합니다. 이를 위해 PDF 페이지 렌더링 이미지와 개별 이미지 블록을 별도로 추출·보존하고, 이미지가 필요한 QA는 해당 이미지 경로 또는 페이지 렌더링과 연결되도록 구성했습니다.
 
+이미지 asset과 metadata는 dataset engineering 및 근거 추적을 위해 보존했으며, 현재 QLoRA fine-tuning은 image input을 사용하지 않고 question/answer text만 학습하는 text-only 방식입니다.
+
 최종 목표는 Gemma4 모델이 T17 장비 매뉴얼에 기반한 기술 질의응답에 적합하게 동작하도록 하는 것이며, 이 데이터셋은 파인튜닝 학습과 RAG 파이프라인 평가 양쪽 모두에 활용됩니다.
 
 상세 내용은 [`docs/PROJECT_REPORT.md`](docs/PROJECT_REPORT.md)를 참고하세요.
@@ -45,7 +47,7 @@
 | ---------------------- | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 학습 데이터 수량              | 300쌍 이상                    | **360쌍**                                                                                                                                                  |
 | 평가 데이터 수량              | 60쌍 이상                     | **84쌍** (RAG 평가에 60쌍 고정 사용)                                                                                                                               |
-| 질문 유형                  | 4종 이상                      | **11종** (visual_label, specification, table_lookup, safety, maintenance, procedure, service_mode, component_testing, fault_code, multi_hop, unanswerable) |
+| 질문 유형                  | 4종 이상                      | **12종** (visual_label, specification, table_lookup, safety, maintenance, procedure, service_mode, component_testing, fault_code, supervisor_control, multi_hop, unanswerable) |
 | train/eval 간 QA 중복     | 없어야 함                      | **0건** (question·answer·pair 모두 검사, PASS)                                                                                                                 |
 | source unit 기준 leakage | 없어야 함                      | **0건** (source_unit_id·image_id 교차 검사, PASS)                                                                                                              |
 | RAG 평가용 gold context   | 구성 필요                      | **retrieval_corpus.jsonl 2,703개 청크** + gold_source_unit_ids 포함                                                                                            |
@@ -77,7 +79,7 @@
    └─ 매뉴얼을 의미 단위로 분할, RAG 검색 대상 corpus 구성
 
 6. QA 후보 생성 (train_dataset.jsonl, eval_dataset.jsonl)
-   └─ 11종 질문 유형에 따라 학습·평가 QA 생성
+   └─ 12종 질문 유형에 따라 학습·평가 QA 생성
 
 7. train/eval 분리
    └─ source unit 기준 분리, 동일 단위가 양쪽에 들어가지 않도록 관리
@@ -122,7 +124,7 @@
 
 ### 질문 유형 구성
 
-train과 eval 양쪽에 다음 유형이 포함됩니다.
+train과 eval 전체에 다음 유형이 포함됩니다.
 
 | 유형                      | 설명                | train | eval |
 | ----------------------- | ----------------- | ----: | ---: |
@@ -174,7 +176,7 @@ train과 eval 양쪽에 다음 유형이 포함됩니다.
 ### 자동 검증 항목
 
 * [x] train/eval 개수 확인 (train: 360, eval: 84)
-* [x] 질문 유형 4종 이상 확인 (11종 포함)
+* [x] 질문 유형 4종 이상 확인 (12종 포함)
 * [x] question 중복 검사 → 0건
 * [x] answer 중복 검사 → 0건
 * [x] question+answer pair 중복 검사 → 0건
@@ -184,6 +186,8 @@ train과 eval 양쪽에 다음 유형이 포함됩니다.
 * [x] gold context 존재 여부 검사
 * [x] unanswerable eval의 gold context null 여부 확인
 * [x] retrieval corpus와 eval gold source 연결 여부 확인
+
+`source_unit_id`·`image_id` 기준 overlap은 0건이지만, 상위 `source_group_id`는 train/eval 사이에 8개가 겹치므로 이 결과는 독립 domain holdout을 의미하지 않습니다.
 
 관련 파일:
 
@@ -243,6 +247,8 @@ eval 데이터셋은 단순 질문지가 아니라 검색 성능을 평가하기
 
 너무 쉬운 질문이나 train과 source unit이 겹치는 질문은 평가 의미가 약해집니다. 이를 위해 `unanswerable_qa` 5건을 포함했습니다. 매뉴얼에 근거가 없는 질문에 모델이 “근거 없음”으로 응답하는지 확인하기 위해서입니다.
 
+고정 60문항은 failure analysis와 개선 후 재평가에 반복 사용했으므로, 결과는 independent test가 아니라 development/evaluation set 기준으로 해석해야 합니다.
+
 [⬆ 맨 위로](#top)
 
 ---
@@ -256,7 +262,7 @@ eval 데이터셋은 단순 질문지가 아니라 검색 성능을 평가하기
 | batch size          | GPU 메모리에 맞는지 확인 (RTX A4000 16 GB 기준)     |
 | max sequence length | 긴 매뉴얼 문맥이 잘리지 않는지 확인                     |
 | LoRA rank           | 학습 가능성과 메모리 사용량 균형                       |
-| image input         | visual_label_qa 샘플에서 이미지 경로가 실제 존재하는지 확인 |
+| image reference     | visual_label_qa 샘플에서 이미지 경로가 실제 존재하는지 확인 |
 | eval loading        | 평가셋 포맷이 train과 충돌하지 않는지 확인               |
 
 **E2B smoke test** (`run_smoke_e2b.sh`): peak GPU 약 7,040 MB
